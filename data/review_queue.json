@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-29T03:28:16.347459Z",
+  "generatedAt": "2026-11-29T09:01:45.915800Z",
   "sourceDate": "2026-11-28",
   "sourceWindow": {
     "from": "2026-11-28",
     "to": "2026-11-28"
   },
   "queueMode": "automatic-admission-audit",
-  "candidateCount": 4406,
+  "candidateCount": 4407,
   "candidates": [
     {
       "id": "bm_zig-olympics_86b7be4d",
@@ -727,6 +727,93 @@
           "type": "github",
           "id": "github:sulipl/polish-llm-benchmark-rtx5090",
           "url": "https://github.com/sulipl/polish-llm-benchmark-rtx5090"
+        }
+      ]
+    },
+    {
+      "id": "bm_personal-benchmark_23f49bb6",
+      "familyId": "bmf_dee2b051fe9b",
+      "name": "personal-benchmark",
+      "paperTitle": "personal-benchmark",
+      "aliases": [],
+      "oneLine": "personal-benchmark Build a small AI benchmark from your own legal work # Personal Legal AI Benchmark Last updated November 2026.",
+      "area": "Language & Knowledge",
+      "applicationDomains": [
+        "General AI"
+      ],
+      "primaryDomain": "General AI",
+      "industrySectors": [],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [],
+      "topics": [
+        "cs.AI"
+      ],
+      "construction": "Unknown",
+      "annotation": "Unknown",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/zenzen-sol/personal-benchmark",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-11-29T09:01:28.352962Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-11-28",
+      "firstSeenAt": "2026-11-29",
+      "indexedAt": "2026-11-29T09:01:28.352962Z",
+      "sourceUpdatedAt": "2026-11-29T08:10:56Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "code": "https://github.com/zenzen-sol/personal-benchmark"
+      },
+      "motivation": "personal-benchmark Build a small AI benchmark from your own legal work # Personal Legal AI Benchmark Last updated November 2026.",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:zenzen-sol/personal-benchmark",
+        "url": "https://github.com/zenzen-sol/personal-benchmark",
+        "title": "personal-benchmark",
+        "authors": [
+          "zenzen-sol"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 0
+        }
+      },
+      "evidence": {
+        "snippet": "personal-benchmark Build a small AI benchmark from your own legal work # Personal Legal AI Benchmark Last updated November 2026.",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "personal-benchmark Build a small AI benchmark from your own legal work # Personal Legal AI Benchmark Last updated November 2026. Public leaderboards tell you how models do on someone else's tests. This guide helps you build a small test from your own matters, so that when a new model or tool comes out, you can see whether it does your work better than what you use now. You'll end up with a set of real assignments, the answers you'd accept, and a report that compares setups on the same assignments. You can hand this repo to your AI assistant and ask it to help you build your benchmark. [AGENTS.md](AGENTS.md) tells it what it does, what you decide, and where it has to stop and wait for you. ## Before you start - The benchmark reflects one lawyer's actual work and can be used in any practice area. - The best starting materials are matter folders with .docx and .pdf files, and .eml (saved emails). - If you have a playbook or other guidance that summarizes your preferences, it's useful for drafting tests but it isn't required. - You have an AI assistant, such as Claude or ChatGPT, on a platform you already trust with live client information. I'll let you determine what standards to apply there. This guide isn't legal advice. ABA Formal Opinion 512 (July 2024) is a good starting point for the questions to ask. - Check your firm's policies before you copy matter files out of your document management system or install software on a firm computer. ### Choose a track Steps 1 to 4 are the same for everyone. Step 5 has two tracks. - **Manual track.** You run each test yourself in a fresh chat and record the results in a spreadsheet. You need nothing beyond the chat apps you already use. It works best at about 6 matters and 2 or 3 questions. - **Automated track.** Your assistant uses the simple runner in this repo to run the tests and grade the answers on your computer. This needs a version of your assistant that can run software, such as Claude Code or Codex. You can grow to 20 to 30 matters and rerun everything with one request. This track assumes you're comfortable installing software, or know someone who is, and that your firm allows it. Before you start, multiply your matters by your questions. That's how many answer keys you'll check and how many tests each setup runs. As a rough guide, each key takes 10 to 15 minutes of your time to approve with your assistant. Start either track with a first round of about 3 matters and 2 questions, which is 6 keys and 1 to 2 hours of your time. Grow once that round works: to about 15 tests on the manual track, or toward 20 to 30 matters on the automated track. ### Terms - **Packet:** the files a model gets for one test, limited to what you had when the question came up. - **Answer key:** the points you'd expect a good answer to contain, each tied to the file that supports it. - **Pass rule:** what makes an answer usable on the first try, and which mistakes make it unusable even when the rest is right. - **Assistant:** the AI you already use and trust with client files. It helps you build the benchmark: it de-identifies the files, drafts the answer keys with you, and writes the report. On the automated track, it also operates the runner. It sees everything, including your keys. - **Setup:** what you're testing, meaning a model plus the app or tool you use it through and its settings. The same model can do better or worse in different apps. A setup sees only the packet and the question. - **Judge:** the one model you choose to grade answers against your keys. You check it against your own grades before relying on it. It sees the question, the packet, the key, and one answer, but not which setup wrote it. - **Runner:** the program the automated track uses to send tests to each setup, save the answers, and have the judge grade them. It's a program, not another AI. One model can fill more than one role. Your assistant is often also your baseline setup, for example. Keep each role in its own fresh chat with memory turned off, so nothing one role has seen carries over to another. Your assistant has seen your keys, so if it answers a test in a chat that remembers them, the test isn't fair. ## Steps 1. **Gather a sample.** Pick matters that represent typical examples of your practice, plus a few that are exceptionally complex, subtle or difficult. Mark which are which before you see any results. - Start small. For the first round, pick about 3 matters, including at least 1 hard one. Add more once the first round works. - For each matter folder, keep the files in pretty much the same shape as you left them when you concluded the matter. You want this to represent a realistic scenario, even if it's messy. - I like to keep a clean separation, so I make a copy of the matter folders I'm going to use for my personal benchmark and store those apart from my real working folders. We're going to make some changes to the benchmark copies, and you don't want to corrupt your working folders. Keep the copies out of folders that sync to the cloud, such as iCloud, Dropbox, OneDrive, or Google Drive, unless your firm allows client files there. - For emails, if your assistant can already access your work email, ask it to pull all the messages relating to one of your example matters, and save them as .eml files in an `Emails` subfolder inside the benchmark copy of your matter folder. If your assistant isn't connected to your email, just do it manually: search your email for the matter and/or the people you worked with, and save the emails into your benchmark matter folder. - Set one or two matters aside for trying out your questions and grading before the real comparison. In a 3-matter first round, set aside one. Keep closely related matters together, so a second version of the same deal doesn't end up on both sides. 2. **De-identify the materials.** You'll be sending these files to services you may not have vetted the way you vetted your assistant: other model providers, a gateway, ch",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:zenzen-sol/personal-benchmark",
+          "url": "https://github.com/zenzen-sol/personal-benchmark"
         }
       ]
     },
@@ -268936,6 +269023,11 @@
           "type": "github",
           "id": "github:logicdipesh/ai-benchmark",
           "url": "https://github.com/LogicDipesh/Ai-Benchmark"
+        },
+        {
+          "type": "github",
+          "id": "github:kayock/ai-benchmark-lab-by-kayock",
+          "url": "https://github.com/kayock/AI-Benchmark-Lab-by-Kayock"
         }
       ]
     },
@@ -403229,9 +403321,9 @@
   },
   "automaticAdmission": {
     "policy": "source-evidence-v2",
-    "evaluatedAt": "2026-11-29T03:28:17.596024Z",
+    "evaluatedAt": "2026-11-29T09:01:46.812538Z",
     "publishThreshold": 0.85,
     "promoted": 0,
-    "remainingForAudit": 4406
+    "remainingForAudit": 4407
   }
 }
