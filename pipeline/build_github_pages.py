@@ -125,6 +125,9 @@ def main() -> None:
         digest = hashlib.sha256((OUTPUT / name).read_bytes()).hexdigest()[:12]
         html = re.sub(r'\./' + re.escape(name) + r'(?:\?[^"\s]*)?', './' + name + '?v=' + digest, html)
     page.write_text(html)
+    from detail_views import write_model_view, write_trends_view
+    write_model_view(OUTPUT)
+    write_trends_view(OUTPUT)
     version_trends_assets(OUTPUT)
     library = json.loads((ROOT / "data" / "library_index.json").read_text(encoding="utf-8"))
     write_feed([record for record in library["records"] if visible(record)], library["manifest"]["dataAsOf"])

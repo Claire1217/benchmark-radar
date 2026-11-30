@@ -87,6 +87,13 @@ def main() -> None:
         raise SystemExit("Trends topics empty")
     if not topic_data.get("coverage", {}).get("completeHistories"):
         raise SystemExit("Trends star-history coverage empty")
+    summary = json_script(trends, 'trends-summary')
+    if [t['id'] for t in summary['topics']] != [t['id'] for t in topic_data['topics']]:
+        raise SystemExit('Trends first view does not match the published topics')
+    for topic in summary['topics']:
+        if any('repos' in window or 'releases' in window for window in topic['windows'].values()):
+            raise SystemExit('Trends records unexpectedly embedded in first view')
+        require_local_asset(OUTPUT / 'trends', topic['detailUrl'])
     if not all(rule in styles for rule in (".library-domains{position:sticky", "overflow-y:auto", "overscroll-behavior:contain")):
         raise SystemExit("desktop Library sidebar must scroll independently")
     for name in ("benchmarks_index.json", "library_index.json"):
@@ -124,7 +131,31 @@ def main() -> None:
         raise SystemExit("Model Evals canonical production URL missing")
     if "Model Evals" not in document_title(model_evals):
         raise SystemExit("Model Evals page title missing")
+    matrix = json_script(model_evals, 'preview-data')
+    if not matrix.get('observations') or 'report_comparisons' in matrix:
+        raise SystemExit('Invalid Model Evals first view')
+    views = [matrix]
+    model_dir = OUTPUT / 'model-evals'
+    for url in matrix['companyUrls'].values():
+        views.append(json.loads(require_local_asset(model_dir, url).read_text()))
+    for view in views:
+        for benchmark in view['benchmarks'].values():
+            require_local_asset(model_dir, benchmark['detailUrl'])
     print(f"validated_static_site assets={len(document.scripts) + len(document.styles)} ids={len(document.ids)}")
+
+
+def json_script(html: str, element_id: str) -> dict:
+    match = re.search(r'<script id="' + element_id + r'" type="application/json">(.*?)</script>', html, re.S)
+    if not match:
+        raise SystemExit(f'Missing embedded {element_id}')
+    return json.loads(match[1])
+
+
+def require_local_asset(directory: Path, url: str) -> Path:
+    target = directory / urlsplit(url).path
+    if not target.is_file():
+        raise SystemExit(f'Missing detail asset: {target}')
+    return target
 
 
 def document_title(html: str) -> str:
