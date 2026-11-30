@@ -10,7 +10,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 > This is a discovery index, not an endorsement or quality leaderboard. Ambiguous candidates are held for review, and missing resources remain unknown.
 
-**Snapshot:** 2026-11-29 · **Benchmark releases:** 3144
+**Snapshot:** 2026-12-01 · **Benchmark releases:** 3144
 
 ## Contents
 
@@ -1524,7 +1524,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 - **CypherMAS** (2026-11-24) — We introduce CypherMAS, a synthetic benchmark that isolates communication and routing in fixed multi-agent graphs. [Paper](https://arxiv.org/abs/2611.33242) · [Code](https://github.com/Andoree/CypherMAS)
 - **Coding4Games** (2026-11-24) — We thus introduce Coding4Games, a benchmark for evaluating whether coding agents can develop standalone programs that play modern games through visual observations and standard game inputs. [Paper](https://arxiv.org/abs/2611.31974) · [HF](https://huggingface.co/papers/2611.31974) · [Code](https://github.com/GVCLab/Coding4Games)
-- **RI-Bench** (2026-11-20) — To measure it, we introduce RI-Bench, a behavioral benchmark grounded in the structures and public records of three institutional hierarchies: peer review, appellate adjudication, and parliamentary inquiry. [Paper](https://arxiv.org/abs/2611.27139) · [Code](https://github.com/jxtse/ri-bench)
+- **RI-Bench** (2026-11-20) — To measure it, we introduce RI-Bench, a behavioral benchmark grounded in the structures and public records of three institutional hierarchies: peer review, appellate adjudication, and parliamentary inquiry. [Paper](https://arxiv.org/abs/2611.27139) · [HF](https://huggingface.co/papers/2611.27139) · [Code](https://github.com/jxtse/ri-bench)
 - **PixelBench** (2026-11-16) — We introduce PixelBench, formalizing text-to-image generation and instruction-guided editing for pixel art and providing a benchmark for these tasks. [Paper](https://arxiv.org/abs/2611.20628)
 - **OCTAVE** (2026-11-13) — We present OCTAVE, a benchmark for complete HTML5 game generation organized around eight Capability Dimensions, with 180 tasks and 1,800 Evaluation Requirements drawn from real player requests, commercial-mechanics reco… [Paper](https://arxiv.org/abs/2611.17681)
 - **WorkflowArena** (2026-11-09) — We formalize this capability as workflow orchestration and introduce WorkflowArena, a benchmark of 145 long-horizon tasks spanning 8 professional domains, from software engineering and formal mathematics to legal analys… [Paper](https://arxiv.org/abs/2611.12856) · [HF](https://huggingface.co/papers/2611.12856)
@@ -1610,7 +1610,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Other benchmark tasks
 
-- **MultiVerse** (2026-11-27) — We present MultiVerse, a benchmark for cross-service delegation that simulates 35 real-world services with 809 tools in a self-contained sandbox. [Paper](https://arxiv.org/abs/2611.37957)
+- **MultiVerse** (2026-11-27) — We present MultiVerse, a benchmark for cross-service delegation that simulates 35 real-world services with 809 tools in a self-contained sandbox. [Paper](https://arxiv.org/abs/2611.37957) · [HF](https://huggingface.co/papers/2611.37957)
 - **AutoAlphaBench** (2026-11-27) — We introduce AutoAlphaBench, a benchmark for autonomous research in quantitative factor discovery. [Paper](https://arxiv.org/abs/2611.37610)
 - **AstroBench** (2026-11-27) — We introduce AstroBench, a simulated benchmark in which a fixed-base arm inside a spacecraft cabin captures free-floating objects in zero gravity. [Paper](https://arxiv.org/abs/2611.37278)
 - **VComBench** (2026-11-25) — We introduce VComBench, a benchmark of 380 compositional, multi-requirement tasks spanning text-to-video, image-to-video, and reference-to-video generation. [Paper](https://arxiv.org/abs/2611.34680)
@@ -2648,7 +2648,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 - **ORBIA** (2026-10-14) — Evaluates the 3D consistency of interactive video world models on 720 cases with reference-grounded metrics. [Paper](https://arxiv.org/abs/2610.20693) · [Code](https://github.com/worldbench/Orbia) · [Data](https://huggingface.co/datasets/Orbia/Orbia)
 - **CausalCascade** (2026-10-11) — A simulator-grounded benchmark of causal cascade generation in image-to-video models, using Blender scenes with event graphs, three levels of future-event specification, counterfactual variants, and motion, diagnostic V… [Paper](https://arxiv.org/abs/2610.15562) · [Code](https://github.com/SJTU-DeepDeltaLab/CausalCascade)
 - **MultiWorldBench** (2026-10-08) — We introduce MultiWorldBench, a diagnostic Minecraft benchmark containing 495 case configurations across seven task suites and ten capabilities, including independent control, cross-view motion, shared-state synchroniza… [Paper](https://arxiv.org/abs/2610.11723)
-- **WorldSolver** (2026-10-06) — To this end, we introduce WorldSolver, a benchmark of 168 simulation tasks derived from physical phenomena in 61 classic computer graphics papers, spanning 7 physical domains. [Paper](https://arxiv.org/abs/2610.08720) · [Code](https://github.com/sirujiang/WorldSolver)
+- **WorldSolver** (2026-10-06) — To this end, we introduce WorldSolver, a benchmark of 168 simulation tasks derived from physical phenomena in 61 classic computer graphics papers, spanning 7 physical domains. [Paper](https://arxiv.org/abs/2610.08720) · [HF](https://huggingface.co/papers/2610.08720) · [Code](https://github.com/sirujiang/WorldSolver)
 - **OpenWAM** (2026-10-06) — OPENWAM provides a common testbed for comparing WAM interaction designs and for studying dynamics learning from video data beyond successful demonstrations. [Paper](https://arxiv.org/abs/2610.07922) · [HF](https://huggingface.co/papers/2610.07922) · [Code](https://github.com/OpenWAM/OpenWAM)
 - **Ego2World** (2026-10-02) — We introduce Ego2World, a benchmark that turns annotated cooking activities into executable planning environments under partial observation. [Paper](https://arxiv.org/abs/2610.02715) · [HF](https://huggingface.co/papers/2610.02715)
 - **Ego2Act** (2026-10-01) — We introduce Ego2Act, a goal-directed benchmark featuring 2,640 videos from 110 real-world tasks across day-to-day settings, varying object clutter and multi-step complexity. [Paper](https://arxiv.org/abs/2610.01092) · [HF](https://huggingface.co/papers/2610.01092) · [Code](https://github.com/ego2act/ego2act)
