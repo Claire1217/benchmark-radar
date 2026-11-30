@@ -10,7 +10,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 > This is a discovery index, not an endorsement or quality leaderboard. Ambiguous candidates are held for review, and missing resources remain unknown.
 
-**Snapshot:** 2026-11-29 · **Benchmark releases:** 3133
+**Snapshot:** 2026-11-30 · **Benchmark releases:** 3133
 
 ## Contents
 
@@ -645,8 +645,8 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Computer Use & GUI Agents
 
-- **OS-Omni** (2026-11-25) — We introduce OS-Omni, a live cross-platform benchmark and execution environment for evaluating computer-using agents across Windows, Ubuntu, macOS, iOS, Android, and Web environments. [Paper](https://arxiv.org/abs/2611.34232)
-- **GlassGround** (2026-11-25) — We introduce GlassGround, a new benchmark that pairs native screenshots with wearable camera observations while holding GUI states, instructions, and targets fixed. [Paper](https://arxiv.org/abs/2611.33760) · [Code](https://github.com/yunnw/GlassGround)
+- **OS-Omni** (2026-11-25) — We introduce OS-Omni, a live cross-platform benchmark and execution environment for evaluating computer-using agents across Windows, Ubuntu, macOS, iOS, Android, and Web environments. [Paper](https://arxiv.org/abs/2611.34232) · [HF](https://huggingface.co/papers/2611.34232) · [Code](https://github.com/OS-Copilot/OS-Omni)
+- **GlassGround** (2026-11-25) — We introduce GlassGround, a new benchmark that pairs native screenshots with wearable camera observations while holding GUI states, instructions, and targets fixed. [Paper](https://arxiv.org/abs/2611.33760) · [HF](https://huggingface.co/papers/2611.33760) · [Code](https://github.com/yunnw/GlassGround)
 - **ROSWORLD** (2026-11-20) — We introduce ROSWorld, a benchmark that couples a physically simulated robot workstation to a live OSWorld desktop, so that a robot and a desktop agent pursue the same goals under the same official evaluators. [Paper](https://arxiv.org/abs/2611.27467)
 - **EVIDENT** (2026-11-16) — We introduce EVIDENT, an evidence-driven benchmark for evaluating whether GUI agents ground their decisions in observable web evidence. [Paper](https://arxiv.org/abs/2611.20488) · [HF](https://huggingface.co/papers/2611.20488) · [Code](https://github.com/yerinNam/EVIDENT)
 - **WebArena-Pro** (2026-11-13) — To address these gaps, we introduce WebArena-Pro, a benchmark comprising 300 tasks across 20 self-hosted web applications in six domain categories, spanning distinct interface conventions, workflows, and data models. [Paper](https://arxiv.org/abs/2611.17955) · [HF](https://huggingface.co/papers/2611.17955) · [Code](https://github.com/McGill-NLP/webarena-pro)
@@ -753,7 +753,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 ## Deep Research & Search
 
 - **DRBench Pro** (2026-11-25) — We introduce DRBench Pro, a benchmark that makes structured knowledge coverage the primary evaluation target. [Paper](https://arxiv.org/abs/2611.34852) · [HF](https://huggingface.co/papers/2611.34852) · [Code](https://github.com/ZJU-REAL/DRBenchPro)
-- **CocoonBench** (2026-11-23) — We introduce CocoonBench, a benchmark that evaluates whether multilingual search agents can escape such language information cocoons. [Paper](https://arxiv.org/abs/2611.30727)
+- **CocoonBench** (2026-11-23) — We introduce CocoonBench, a benchmark that evaluates whether multilingual search agents can escape such language information cocoons. [Paper](https://arxiv.org/abs/2611.30727) · [HF](https://huggingface.co/papers/2611.30727)
 - **CompareDR** (2026-11-22) — We introduce CompareDR, a benchmark that combines task-specific pointwise audits with guideline-based pairwise comparisons. [Paper](https://arxiv.org/abs/2611.29549) · [HF](https://huggingface.co/papers/2611.29549)
 - **AutoRAGBench** (2026-11-19) — In this paper, we propose AutoRAGBench, the first benchmark to evaluate how well LLM agents develop RAG systems from scratch in an open code space. [Paper](https://arxiv.org/abs/2611.25582)
 - **TUSI-Bench** (2026-11-16) — To address this gap, we introduce TUSI-Bench, a structured Persian legal benchmark designed for the evaluation of RAG-based systems. [Paper](https://arxiv.org/abs/2611.21823)
@@ -2518,7 +2518,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Video Understanding
 
-- **SVUBench** (2026-11-23) — To systematically evaluate these capabilities, we introduce SVUBench, a comprehensive proactive streaming video benchmark comprising 12,131 questions and 62,881 answer points across ten proactive tasks spanning Percepti… [Paper](https://arxiv.org/abs/2611.30541)
+- **SVUBench** (2026-11-23) — To systematically evaluate these capabilities, we introduce SVUBench, a comprehensive proactive streaming video benchmark comprising 12,131 questions and 62,881 answer points across ten proactive tasks spanning Percepti… [Paper](https://arxiv.org/abs/2611.30541) · [HF](https://huggingface.co/papers/2611.30541)
 - **EgoPass-Bench** (2026-11-18) — We introduce EgoPass-Bench, a benchmark for observer-relative interaction understanding in real-world egocentric video. [Paper](https://arxiv.org/abs/2611.24995)
 - **CineMME** (2026-11-11) — We introduce \textbf{CineMME}, a human-verified benchmark designed to diagnose dialogue-grounded plot understanding, supported by approximately $1,600$ expert person-hours of annotation. [Paper](https://arxiv.org/abs/2611.15161)
 - **EgoActionBench** (2026-11-02) — We introduce EgoActionBench, a benchmark that represents continuous human manipulation as temporally localized atomic actions associated with the left hand, right hand, or both hands. [Paper](http://arxiv.org/abs/2611.03646v1) · [HF](https://huggingface.co/papers/2611.03646)
