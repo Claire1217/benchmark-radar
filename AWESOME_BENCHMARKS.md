@@ -10,7 +10,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 > This is a discovery index, not an endorsement or quality leaderboard. Ambiguous candidates are held for review, and missing resources remain unknown.
 
-**Snapshot:** 2026-11-30 · **Benchmark releases:** 3195
+**Snapshot:** 2026-12-01 · **Benchmark releases:** 3195
 
 ## Contents
 
@@ -140,7 +140,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 ## Abstract Reasoning & Planning
 
 - **JailFlowEval** (2026-11-30) — We present JailFlowEval, a workflow-safety benchmark that reformulates 2,827 seed harmful intents from six benchmark sources into stage-aware subtasks under four recurring workflow contexts: plan, exec, review, and impr… [Paper](https://arxiv.org/abs/2611.41281)
-- **EgoSPARK** (2026-11-30) — We introduce EgoSPARK, a benchmark for grounded causal question answering comprising 29.8K question-video pairs from 13 egocentric datasets, spanning six causal capabilities. [Paper](https://arxiv.org/abs/2611.40737)
+- **EgoSPARK** (2026-11-30) — We introduce EgoSPARK, a benchmark for grounded causal question answering comprising 29.8K question-video pairs from 13 egocentric datasets, spanning six causal capabilities. [Paper](https://arxiv.org/abs/2611.40737) · [HF](https://huggingface.co/papers/2611.40737)
 - **DriveOddsBench** (2026-11-22) — We introduce DriveOddsBench, a pre-registered benchmark that addresses all three. [Paper](https://arxiv.org/abs/2611.29275) · [Code](https://github.com/hhjj233/DriveOddsBench)
 - **BenchMint** (2026-11-22) — We introduce BenchMint, an automated benchmark-construction workflow, and Daily-Life, its collection of 100 selected tasks across 11 real-world domains. [Paper](https://arxiv.org/abs/2611.29367)
 - **LINEAGE** (2026-11-19) — To address this gap, we introduce Lineage, a benchmark for empirical lineage retrieval in AI scientific literature. [Paper](https://arxiv.org/abs/2611.25845)
@@ -836,7 +836,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 ## Document Understanding & OCR
 
 - **MExAS** (2026-11-30) — To address this gap, we introduce MExAS, a benchmark for systematically evaluating the exhaustive search capabilities of agents. [Paper](https://arxiv.org/abs/2611.41869) · [Data](https://huggingface.co/datasets/CogComp/MExAS)
-- **TAE-Bench** (2026-11-28) — We introduce TAE-Bench, a multimodal benchmark with 191 tasks for evaluating final correctness alongside evidence acquisition in long-horizon tasks. [Paper](https://arxiv.org/abs/2611.38972) · [Code](https://github.com/SeerRay-Lab/TAE-Bench)
+- **TAE-Bench** (2026-11-28) — We introduce TAE-Bench, a multimodal benchmark with 191 tasks for evaluating final correctness alongside evidence acquisition in long-horizon tasks. [Paper](https://arxiv.org/abs/2611.38972) · [HF](https://huggingface.co/papers/2611.38972) · [Code](https://github.com/SeerRay-Lab/TAE-Bench)
 - **qlaybench** (2026-11-23) — We introduce qlaybench, a benchmark that tests whether language-model agents can turn microscope images and experimental requirements into device layouts that fit the specimen. [Paper](https://arxiv.org/abs/2611.30043) · [Code](https://github.com/caidish/KlayoutClaw)
 - **LexiDet-OVD** (2026-11-23) — We introduce LexiDet-OVD, a benchmark and metric suite for studying lexical sensitivity in open-vocabulary object detection. [Paper](https://arxiv.org/abs/2611.29851)
 - **NightmareDiscourseBench** (2026-11-20) — In this paper we introduce a new benchmark dataset, NightmareDiscourseBench, for testing NLP pipelines that identify forms of direct discourse in English-language fiction. [Paper](https://arxiv.org/abs/2611.27059)
@@ -925,7 +925,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Factuality & Hallucination
 
-- **SceneWright** (2026-11-30) — We introduce SceneWright, a benchmark of 50 script-built outdoor scenes paired with exact Blender ground truth. [Paper](https://arxiv.org/abs/2611.40692)
+- **SceneWright** (2026-11-30) — We introduce SceneWright, a benchmark of 50 script-built outdoor scenes paired with exact Blender ground truth. [Paper](https://arxiv.org/abs/2611.40692) · [HF](https://huggingface.co/papers/2611.40692)
 - **HalluWord** (2026-11-30) — HalluWord provides training data and an evaluation benchmark of 1,500 shared image--question pairs from five datasets, comprising 9,000 responses across ten question categories with balanced AI-generated and non-AI-gene… [Paper](https://arxiv.org/abs/2611.40884) · [Code](https://github.com/Spell-shi/HalluWord)
 - **VTK-Bench** (2026-11-25) — To differentiate these failure modes, we propose VTK-Bench, a benchmark that explicitly separates three information sources: visual information (V), textual information (T), and prior knowledge (K). [Paper](https://arxiv.org/abs/2611.33725)
 - **PhyCoVE** (2026-11-22) — We introduce PhyCoVE, a benchmark of 533 cases on 110 source videos that covers rigid, elastic, and fluid dynamics in five interaction patterns, with edits that remove an object, change a physical quantity, or insert a… [Paper](https://arxiv.org/abs/2611.29184) · [HF](https://huggingface.co/papers/2611.29184) · [Code](https://github.com/Hammour-steak/PhyCoVE)
@@ -1454,7 +1454,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Instruction Following
 
-- **ClayBench** (2026-11-30) — We introduce ClayBench, an end-to-end diagnostic benchmark that disentangles both stages by scoring the clay videos and the final videos against a unified three-level checklist (Universal, Categorical, and Instance). [Paper](https://arxiv.org/abs/2611.40848)
+- **ClayBench** (2026-11-30) — We introduce ClayBench, an end-to-end diagnostic benchmark that disentangles both stages by scoring the clay videos and the final videos against a unified three-level checklist (Universal, Categorical, and Instance). [Paper](https://arxiv.org/abs/2611.40848) · [HF](https://huggingface.co/papers/2611.40848)
 - **RoboARC** (2026-11-24) — We introduce RoboARC, a benchmark of 90 tasks in six constraint types over rigid and soft materials, on three robots in MuJoCo. [Paper](https://arxiv.org/abs/2611.33390)
 - **RoboInF** (2026-11-23) — We introduce RoboInF, a benchmark measuring how reliably manipulation policies adapt their behavior to changes in an instruction. [Paper](https://arxiv.org/abs/2611.30555)
 - **StateTrack-Bench** (2026-10-22) — StateTrack-Bench evaluates long-horizon dialogue models on retention of persistent constraints across five categories with depth probes and forked recall audits. [Paper](https://arxiv.org/abs/2610.31314) · [Code](https://github.com/xzzvsxd/StateTrack)
@@ -1513,7 +1513,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Math Reasoning
 
-- **OPAL-Bench** (2026-11-30) — Building on it, we release OPAL-Bench, comprising 162 task instances from 18 real-world Lean blueprint projects, together with a sandboxed agent harness. [Paper](https://arxiv.org/abs/2611.40707) · [Code](https://github.com/liuchengwucn/opal)
+- **OPAL-Bench** (2026-11-30) — Building on it, we release OPAL-Bench, comprising 162 task instances from 18 real-world Lean blueprint projects, together with a sandboxed agent harness. [Paper](https://arxiv.org/abs/2611.40707) · [HF](https://huggingface.co/papers/2611.40707) · [Code](https://github.com/liuchengwucn/opal)
 - **Merlin-Bench** (2026-11-25) — To evaluate the underlying, protocol-agnostic ability of LLM agents to construct verifiable proofs-rather than their proficiency with any particular proof language or verification tool, we introduce Merlin-Bench. [Paper](https://arxiv.org/abs/2611.33676)
 - **LeanReviewBench** (2026-11-23) — We introduce LeanReviewBench, a benchmark for project-level semantic alignment review containing 197 versioned inputs collected from 18 real Lean projects, with 87 aligned and 110 misaligned reference judgments. [Paper](https://arxiv.org/abs/2611.30361) · [Code](https://github.com/MechMath/LeanReviewBench)
 - **Terminal-style Mathematical Modeling Bench** (2026-11-05) — We introduce TB-MathModel (the Terminal-style Mathematical Modeling Bench), the first benchmark to make complete contest-style modeling problems agentic, verifiable, and terminal at once, over 18 real CUMCM and MCM prob… [Paper](http://arxiv.org/abs/2611.08237v1) · [HF](https://huggingface.co/papers/2611.08237) · [Code](https://github.com/wxj630/terminal-bench-math-modeling)
@@ -1549,7 +1549,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Multi-Agent & Games
 
-- **AAAWorld** (2026-11-28) — We introduce AAAWorld, a human-grounded benchmark of 1,001 games across 15 primary and 42 secondary genres. [Paper](https://arxiv.org/abs/2611.38800)
+- **AAAWorld** (2026-11-28) — We introduce AAAWorld, a human-grounded benchmark of 1,001 games across 15 primary and 42 secondary genres. [Paper](https://arxiv.org/abs/2611.38800) · [HF](https://huggingface.co/papers/2611.38800) · [Code](https://github.com/InfRec-Cardinal/AAAWorld)
 - **CypherMAS** (2026-11-24) — We introduce CypherMAS, a synthetic benchmark that isolates communication and routing in fixed multi-agent graphs. [Paper](https://arxiv.org/abs/2611.33242) · [Code](https://github.com/Andoree/CypherMAS)
 - **Coding4Games** (2026-11-24) — We thus introduce Coding4Games, a benchmark for evaluating whether coding agents can develop standalone programs that play modern games through visual observations and standard game inputs. [Paper](https://arxiv.org/abs/2611.31974) · [HF](https://huggingface.co/papers/2611.31974) · [Code](https://github.com/GVCLab/Coding4Games)
 - **RI-Bench** (2026-11-20) — To measure it, we introduce RI-Bench, a behavioral benchmark grounded in the structures and public records of three institutional hierarchies: peer review, appellate adjudication, and parliamentary inquiry. [Paper](https://arxiv.org/abs/2611.27139) · [HF](https://huggingface.co/papers/2611.27139) · [Code](https://github.com/jxtse/ri-bench)
@@ -1641,7 +1641,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 - **OmniMemBench** (2026-11-30) — We introduce OmniMemBench, a long-term memory benchmark of multi-session dialogues that interleave images, audio, and video, with 103 characters and 6,655 QAs across eight task types and four context tiers. [Paper](https://arxiv.org/abs/2611.41580) · [Code](https://github.com/jshmshijh/OmniMemBench) · [Data](https://huggingface.co/datasets/jshmsjh/OmniMemBench)
 - **MSIU-Bench** (2026-11-30) — We introduce MSIU-Bench (Multimodal Social Interaction Understanding Benchmark), a dataset and benchmark for evaluating and improving these abilities in multimodal large language models (MLLMs). [Paper](https://arxiv.org/abs/2611.40245)
-- **LiveCraft** (2026-11-30) — To evaluate this capability, we introduce LiveCraft, a benchmark for long-horizon visual agents in real-time open worlds. [Paper](https://arxiv.org/abs/2611.40397)
+- **LiveCraft** (2026-11-30) — To evaluate this capability, we introduce LiveCraft, a benchmark for long-horizon visual agents in real-time open worlds. [Paper](https://arxiv.org/abs/2611.40397) · [HF](https://huggingface.co/papers/2611.40397)
 - **BasketTactics** (2026-11-30) — We introduce BasketTactics, a benchmark comprising 1,968 basketball possessions and 39,954 question-answer pairs. [Paper](https://arxiv.org/abs/2611.40744)
 - **PhysDesignBench** (2026-11-29) — We introduce PhysDesignBench, a benchmark of 26 end-to-end physics-based engineering tasks, comprising 16 open-ended Design tasks and 10 Reimplementation tasks based on published devices. [Paper](https://arxiv.org/abs/2611.40007)
 - **Periphery-Bench** (2026-11-29) — We introduce Periphery-Bench, a benchmark built from procedurally generated household environments viewed from an agent's perspective. [Paper](https://arxiv.org/abs/2611.39243)
@@ -1888,12 +1888,12 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Robotics & Embodied AI
 
-- **VRBench** (2026-11-30) — We introduce VirtualRoboBench (VRBench), an offline benchmark designed to comprehensively evaluate a VLM's robotic manipulation capability through a single task: action-level manipulation planning. [Paper](https://arxiv.org/abs/2611.41460)
-- **PhysiOmniDuplex-Bench** (2026-11-30) — We introduce PhysiOmniDuplex-Bench, a benchmark built around interaction challenges observed in current applications or anticipated in future service scenarios, organized into four task categories: omnimodal perception,… [Paper](https://arxiv.org/abs/2611.40424)
+- **VRBench** (2026-11-30) — We introduce VirtualRoboBench (VRBench), an offline benchmark designed to comprehensively evaluate a VLM's robotic manipulation capability through a single task: action-level manipulation planning. [Paper](https://arxiv.org/abs/2611.41460) · [HF](https://huggingface.co/papers/2611.41460)
+- **PhysiOmniDuplex-Bench** (2026-11-30) — We introduce PhysiOmniDuplex-Bench, a benchmark built around interaction challenges observed in current applications or anticipated in future service scenarios, organized into four task categories: omnimodal perception,… [Paper](https://arxiv.org/abs/2611.40424) · [HF](https://huggingface.co/papers/2611.40424)
 - **LBJ-Bench** (2026-11-30) — We present LBJ-Bench, a closed-loop benchmark of 91 hazardous and 12 safe control household scenes for tabletop manipulation, built on a hazard taxonomy from safety standards and insurance surveys. [Paper](https://arxiv.org/abs/2611.41406) · [Code](https://github.com/TrustAIRLab/LBJ-Bench)
 - **HUMANO** (2026-11-30) — To fill this gap, we present HUMANO, a large-scale benchmark for generalist humanoid loco-manipulation. [Paper](https://arxiv.org/abs/2611.41337)
 - **GWMDriveVLA** (2026-11-30) — We introduce GWMDriveVLA, a unified codebase and benchmark for driving VLAs that natively runs ten VLA families and a world-action reference on NAVSIM, nuScenes, and Bench2Drive, reproduces their reported results, and e… [Paper](https://arxiv.org/abs/2611.40897) · [Code](https://github.com/GWM-Drive-Research/GWMDriveVLA)
-- **DriveStreamBench** (2026-11-30) — To this end, we introduce DriveStreamBench, a driving and streaming video benchmark that organizes this capability spectrum into four cognitive levels constructed from a shared pool of driving events, to support level-w… [Paper](https://arxiv.org/abs/2611.40972) · [Code](https://github.com/AMAP-ML/DriveStreamBench)
+- **DriveStreamBench** (2026-11-30) — To this end, we introduce DriveStreamBench, a driving and streaming video benchmark that organizes this capability spectrum into four cognitive levels constructed from a shared pool of driving events, to support level-w… [Paper](https://arxiv.org/abs/2611.40972) · [HF](https://huggingface.co/papers/2611.40972) · [Code](https://github.com/AMAP-ML/DriveStreamBench)
 - **UAV-CinePilot** (2026-11-29) — To systematically benchmark end-to-end embodied policies on this task, we introduce UAV-CinePilot, a closed-loop aerial cinematography benchmark. [Paper](https://arxiv.org/abs/2611.39384)
 - **DynaDrive-Bench** (2026-11-29) — We introduce DynaDrive-Bench on LivingCity, a data-calibrated, minute-level simulator over real urban road networks. [Paper](https://arxiv.org/abs/2611.39889)
 - **DexWM-Bench** (2026-11-28) — To address this gap, we introduce DexWM-Bench, a dedicated benchmark that evaluates dexterous world models along three complementary dimensions, namely fine-grained control accuracy, interaction fidelity, and downstream… [Paper](https://arxiv.org/abs/2611.38699)
