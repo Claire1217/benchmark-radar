@@ -26,10 +26,14 @@
 ## Hot this month
 
 <!-- GENERATED_OVERVIEW_START -->
-<sub>Updated 2026-12-02 · benchmarks first released in December 2026</sub>
+<sub>Updated 2026-12-03 · benchmarks first released in December 2026</sub>
 
 | # | Benchmark | Field | Public signals |
 |---:|---|---|---|
+| 1 | **InSite-Bench**<br><sub>[Paper](http://arxiv.org/abs/2612.02456v1)</sub> | Abstract Reasoning & Planning | 0 HF votes · 15 dataset downloads |
+| 2 | **UzBLiMP**<br><sub>[Paper](http://arxiv.org/abs/2612.01807v1) · [Code](https://github.com/kattabeknorbaev/uzblimp)</sub> | Other benchmark tasks | 1 GitHub stars |
+| 3 | **DiagRare-Bench**<br><sub>[Paper](http://arxiv.org/abs/2612.01020v1) · [Code](https://github.com/rdharini2001/DiagRare)</sub> | Health & Medicine | 0 GitHub stars |
+| 4 | **VeriScope**<br><sub>[Paper](http://arxiv.org/abs/2612.01356v1) · [Code](https://github.com/zwpride/VeriScope)</sub> | Engineering & Hardware Design | 0 HF votes · 1 GitHub stars · 48 dataset downloads |
 
 ### Explore the library
 
