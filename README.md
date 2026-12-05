@@ -26,18 +26,18 @@
 ## Hot this month
 
 <!-- GENERATED_OVERVIEW_START -->
-<sub>Updated 2026-12-04 · benchmarks first released in December 2026</sub>
+<sub>Updated 2026-12-05 · benchmarks first released in December 2026</sub>
 
 | # | Benchmark | Field | Public signals |
 |---:|---|---|---|
-| 1 | **EmbodiVerse**<br><sub>[Paper](https://arxiv.org/abs/2612.04362)</sub> | Document Understanding & OCR | 241 HF votes · 81 GitHub stars |
+| 1 | **EmbodiVerse**<br><sub>[Paper](https://arxiv.org/abs/2612.04362) · [Code](https://github.com/MirroS-Lab/EmbodiVerse)</sub> | Document Understanding & OCR | 241 HF votes · 81 GitHub stars |
 | 2 | **AudioAgentBench**<br><sub>[Paper](https://arxiv.org/abs/2612.04598) · [Code](https://github.com/Design-Arena/audio-agent-bench)</sub> | Speech & Audio | 7 GitHub stars · 30 dataset downloads |
-| 3 | **Dream-Folding-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.05675)</sub> | Science | 20 HF votes · 4 GitHub stars |
+| 3 | **Dream-Folding-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.05675) · [Code](https://github.com/google-research/dream-folding-bench)</sub> | Science | 20 HF votes · 4 GitHub stars |
 | 4 | **DoctorGym**<br><sub>[Paper](https://arxiv.org/abs/2612.03266) · [Code](https://github.com/Daerwang2020/DoctorGym)</sub> | Health & Medicine | 4 GitHub stars · 103 dataset downloads |
 | 5 | **InSite-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.02456)</sub> | Abstract Reasoning & Planning | 0 HF votes · 15 dataset downloads |
 | 6 | **UzBLiMP**<br><sub>[Paper](https://arxiv.org/abs/2612.01807) · [Code](https://github.com/kattabeknorbaev/uzblimp)</sub> | Other benchmark tasks | 1 GitHub stars |
 | 7 | **CamAct**<br><sub>[Paper](https://arxiv.org/abs/2612.05205) · [Code](https://github.com/Hhankyangg/camact)</sub> | Chat, Writing & Preference | 0 GitHub stars · 2,225 dataset downloads |
-| 8 | **GameStation**<br><sub>[Paper](https://arxiv.org/abs/2612.05164)</sub> | Document Understanding & OCR | 2 HF votes · 1 GitHub stars |
+| 8 | **GameStation**<br><sub>[Paper](https://arxiv.org/abs/2612.05164) · [Code](https://github.com/xrose3159/GameStation)</sub> | Document Understanding & OCR | 2 HF votes · 1 GitHub stars |
 | 9 | **MLLM-Edit**<br><sub>[Paper](https://arxiv.org/abs/2612.04811) · [Code](https://github.com/ZeqinYu/MLLM-Edit)</sub> | Image & Visual Reasoning | 0 GitHub stars |
 | 10 | **MedDM-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.05872) · [Code](https://github.com/byhwhite/MedDM-Bench)</sub> | Health & Medicine | 0 GitHub stars |
 
