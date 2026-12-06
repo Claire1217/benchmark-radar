@@ -10,7 +10,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 > This is a discovery index, not an endorsement or quality leaderboard. Ambiguous candidates are held for review, and missing resources remain unknown.
 
-**Snapshot:** 2026-12-05 · **Benchmark releases:** 3269
+**Snapshot:** 2026-12-07 · **Benchmark releases:** 3269
 
 ## Contents
 
@@ -850,7 +850,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Document Understanding & OCR
 
-- **GameStation** (2026-12-03) — To bridge this gap, we introduce GameStation, a benchmark for fine-grained evaluation of multimodal agents on long-horizon tasks in modern video games. [Paper](https://arxiv.org/abs/2612.05164)
+- **GameStation** (2026-12-03) — To bridge this gap, we introduce GameStation, a benchmark for fine-grained evaluation of multimodal agents on long-horizon tasks in modern video games. [Paper](https://arxiv.org/abs/2612.05164) · [HF](https://huggingface.co/papers/2612.05164) · [Code](https://github.com/xrose3159/GameStation)
 - **EmbodiVerse** (2026-12-02) — We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. [Paper](https://arxiv.org/abs/2612.04362) · [HF](https://huggingface.co/papers/2612.04362) · [Code](https://github.com/MirroS-Lab/EmbodiVerse)
 - **MExAS** (2026-11-30) — To address this gap, we introduce MExAS, a benchmark for systematically evaluating the exhaustive search capabilities of agents. [Paper](http://arxiv.org/abs/2611.41869v1) · [HF](https://huggingface.co/papers/2611.41869) · [Data](https://huggingface.co/datasets/CogComp/MExAS)
 - **TAE-Bench** (2026-11-28) — We introduce TAE-Bench, a multimodal benchmark with 191 tasks for evaluating final correctness alongside evidence acquisition in long-horizon tasks. [Paper](https://arxiv.org/abs/2611.38972) · [HF](https://huggingface.co/papers/2611.38972) · [Code](https://github.com/SeerRay-Lab/TAE-Bench)
@@ -2259,7 +2259,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Science
 
-- **Dream-Folding-Bench** (2026-12-03) — To answer this question, we introduce \textbf{Dream-Folding-Bench}, a benchmark that asks coding agents to predict all-atom structures under fixed time budgets without using auxiliary neural networks. [Paper](https://arxiv.org/abs/2612.05675)
+- **Dream-Folding-Bench** (2026-12-03) — To answer this question, we introduce \textbf{Dream-Folding-Bench}, a benchmark that asks coding agents to predict all-atom structures under fixed time budgets without using auxiliary neural networks. [Paper](https://arxiv.org/abs/2612.05675) · [HF](https://huggingface.co/papers/2612.05675) · [Code](https://github.com/google-research/dream-folding-bench)
 - **SciOVS** (2026-12-02) — We introduce SciOVS, a benchmark linking zero-shot evaluation, failure diagnosis and few-shot adaptation across six scientific application domains, 24 datasets, 30 tasks and 7,072 queries. [Paper](https://arxiv.org/abs/2612.03538)
 - **PhiLiveBench** (2026-12-02) — We introduce PhiLiveBench, a benchmark of 261 human-validated tasks supported by a Model Context Protocol (MCP) ecosystem enabling single- and multi-agent execution across live, snapshot-dependent, and fixed information… [Paper](https://arxiv.org/abs/2612.03735)
 - **RecurSciBench** (2026-11-24) — We introduce RecurSciBench, a scalable benchmark for evaluating RSI in data-driven scientific research. [Paper](https://arxiv.org/abs/2611.32508)

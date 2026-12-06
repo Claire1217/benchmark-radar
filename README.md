@@ -26,7 +26,7 @@
 ## Hot this month
 
 <!-- GENERATED_OVERVIEW_START -->
-<sub>Updated 2026-12-05 · benchmarks first released in December 2026</sub>
+<sub>Updated 2026-12-07 · benchmarks first released in December 2026</sub>
 
 | # | Benchmark | Field | Public signals |
 |---:|---|---|---|
@@ -35,7 +35,7 @@
 | 3 | **EmbodiVerse**<br><sub>[Paper](https://arxiv.org/abs/2612.04362) · [Code](https://github.com/MirroS-Lab/EmbodiVerse)</sub> | Document Understanding & OCR | 241 HF votes · 81 GitHub stars |
 | 4 | **InSite-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.02456)</sub> | Abstract Reasoning & Planning | 0 HF votes · 76 dataset downloads |
 | 5 | **AudioAgentBench**<br><sub>[Paper](https://arxiv.org/abs/2612.04598) · [Code](https://github.com/Design-Arena/audio-agent-bench)</sub> | Speech & Audio | 7 GitHub stars · 30 dataset downloads |
-| 6 | **Dream-Folding-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.05675)</sub> | Science | 20 HF votes · 4 GitHub stars |
+| 6 | **Dream-Folding-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.05675) · [Code](https://github.com/google-research/dream-folding-bench)</sub> | Science | 20 HF votes · 4 GitHub stars |
 | 7 | **DoctorGym**<br><sub>[Paper](https://arxiv.org/abs/2612.03266) · [Code](https://github.com/Daerwang2020/DoctorGym)</sub> | Health & Medicine | 4 GitHub stars · 103 dataset downloads |
 | 8 | **RePin**<br><sub>[Paper](https://arxiv.org/abs/2612.01173) · [Code](https://github.com/VJWQ/RePin)</sub> | Agent Memory & Personalization | 11 HF votes · 2 GitHub stars |
 | 9 | **UzBLiMP**<br><sub>[Paper](https://arxiv.org/abs/2612.01807) · [Code](https://github.com/kattabeknorbaev/uzblimp)</sub> | Other benchmark tasks | 1 GitHub stars |
