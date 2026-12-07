@@ -10,7 +10,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 > This is a discovery index, not an endorsement or quality leaderboard. Ambiguous candidates are held for review, and missing resources remain unknown.
 
-**Snapshot:** 2026-12-06 · **Benchmark releases:** 3281
+**Snapshot:** 2026-12-08 · **Benchmark releases:** 3281
 
 ## Contents
 
@@ -671,7 +671,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Computer Use & GUI Agents
 
-- **MobileWorld-Safety** (2026-12-04) — To address these gaps, we introduce MobileWorld-Safety, an interactive benchmark comprising 180 tasks across 10 safety challenges, offering the broadest coverage to date and explicitly testing app-rule compliance. [Paper](https://arxiv.org/abs/2612.07271)
+- **MobileWorld-Safety** (2026-12-04) — To address these gaps, we introduce MobileWorld-Safety, an interactive benchmark comprising 180 tasks across 10 safety challenges, offering the broadest coverage to date and explicitly testing app-rule compliance. [Paper](https://arxiv.org/abs/2612.07271) · [HF](https://huggingface.co/papers/2612.07271) · [Code](https://github.com/Tongyi-MAI/MobileWorld-Safety)
 - **TraceScope** (2026-12-03) — We introduce TraceScope, a report-grounded multimodal benchmark that aligns clinical tasks with their evidence requirements. [Paper](https://arxiv.org/abs/2612.05242)
 - **UI-Redline-bench** (2026-12-02) — Accordingly, we propose a novel code modification task driven by visual instructions on screenshots and introduce a new benchmark UI-Redline-bench. [Paper](https://arxiv.org/abs/2612.03171) · [HF](https://huggingface.co/papers/2612.03171)
 - **QFrBLiMa** (2026-11-30) — We introduce QFrBLiMa, a contrastive benchmark for evaluating the recognition of documented regional associations of linguistic markers in Quebec French and Metropolitan French. [Paper](http://arxiv.org/abs/2611.41884v1) · [HF](https://huggingface.co/papers/2611.41884) · [Code](https://github.com/chaouin/QFrBLiMa)
@@ -1371,7 +1371,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 - **Game2Real-Bench** (2026-10-13) — Evaluates vision-language models on controlled toy-game tasks and matched real-world visual reasoning tasks across fine-grained perception, spatial reasoning, constraint reasoning, and sequential planning. [Paper](https://arxiv.org/abs/2610.18834) · [Code](https://github.com/QingAnLiu/Game2Real-Bench)
 - **MathVis** (2026-10-09) — This paper introduces MathVis, a benchmark designed to evaluate LLMs' ability to visualize frontier mathematical problems and perform diagram-assisted reasoning. [Paper](https://arxiv.org/abs/2610.12954)
 - **MVGraph** (2026-10-09) — We introduce MVGraph, a benchmark for evaluating large vision-language models (LVLMs) on multi-graph reasoning where the evidence required by a query is distributed across multiple interrelated visual graph views. [Paper](https://arxiv.org/abs/2610.12961) · [Code](https://github.com/AAAndy-Zhu/MVGraph)
-- **TaoD2C-Bench** (2026-10-07) — To fill this gap, we present TaoD2C-Bench, a benchmark for evaluating MLLMs' ability to generate UI code that satisfies implementation requirements in industrial applications. [Paper](https://arxiv.org/abs/2610.10374)
+- **TaoD2C-Bench** (2026-10-07) — To fill this gap, we present TaoD2C-Bench, a benchmark for evaluating MLLMs' ability to generate UI code that satisfies implementation requirements in industrial applications. [Paper](https://arxiv.org/abs/2610.10374) · [HF](https://huggingface.co/papers/2610.10374)
 - **InstanceBench** (2026-10-07) — We introduce InstanceBench, an instance-centered diagnostic benchmark comprising 6,194 images, 9,264 target instances, and 25,077 human-verified expressions. [Paper](https://arxiv.org/abs/2610.09478)
 - **DUDA-Bench** (2026-10-07) — To evaluate this capability, we introduce DUDA-Bench, a hierarchical and interactive benchmark that formalizes data-driven urban diagnosis as a multi-stage agent workflow. [Paper](https://arxiv.org/abs/2610.09374)
 - **CROSS-Bench** (2026-10-07) — We introduce CROSS-Bench, a benchmark of 28,000 decision problems, with matched invalidation and rebinding tests on a dedicated evaluation subset. [Paper](https://arxiv.org/abs/2610.09550)
@@ -1686,7 +1686,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 - **AgentMixerBench** (2026-12-04) — We introduce AgentMixerBench, a benchmark that simulates a mixer where agents meet on behalf of their users to find opportunities between them. [Paper](https://arxiv.org/abs/2612.06945)
 - **AWE-bench** (2026-12-04) — We introduce AWE-bench, a benchmark in which an editor LLM edits Qwen3.5-0.8B through a sandboxed Python kernel and a forward-pass tool, without gradients. [Paper](https://arxiv.org/abs/2612.06726) · [Code](https://github.com/chi2liu/awe-bench)
 - **PQCMigrate-Bench** (2026-12-03) — We present PQCMigrate-Bench, a benchmark of 22 tasks built from real-world PQC changes in 17 open-source repositories spanning nine programming languages. [Paper](https://arxiv.org/abs/2612.06106)
-- **MuddleBench** (2026-12-03) — We introduce MuddleBench, a benchmark of 5,383 items in which every request comes in four matched versions that cross the two properties in a 2$\times$2 design. [Paper](https://arxiv.org/abs/2612.05041)
+- **MuddleBench** (2026-12-03) — We introduce MuddleBench, a benchmark of 5,383 items in which every request comes in four matched versions that cross the two properties in a 2$\times$2 design. [Paper](https://arxiv.org/abs/2612.05041) · [HF](https://huggingface.co/papers/2612.05041)
 - **KACoBench** (2026-12-03) — We introduce \textbf{KACoBench}, a benchmark for evaluating kernel--algorithm co-optimization under these conditions. [Paper](https://arxiv.org/abs/2612.05286)
 - **FINEST** (2026-12-03) — We introduce FINEST, a simulation benchmark that uses a controllable pipeline for generating exploratory demonstrations and a unified force-torque interface to enable this evaluation across diverse insertion tasks and c… [Paper](https://arxiv.org/abs/2612.04960)
 - **US Triage Bench** (2026-12-02) — We introduce US Triage Bench, a conversational benchmark in which models talk with simulated patients across 50 scenarios, each reviewed independently by two emergency physicians. [Paper](https://arxiv.org/abs/2612.04587)
@@ -1986,7 +1986,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 - **RoboLiveMem** (2026-11-23) — We introduce RoboLiveMem, a benchmark that runs the same memory tasks twice, once with the world paused while the model thinks and once with the world running. [Paper](https://arxiv.org/abs/2611.30047)
 - **FabricBench** (2026-11-23) — We introduce FabricBench, a benchmark for bimanual fabric manipulation with six tasks spanning garments, silk, and bags, 10,000 simulation-ready assets, and controlled tests of configuration and appearance generalizatio… [Paper](https://arxiv.org/abs/2611.31577)
 - **LIBERO-MOR** (2026-11-21) — We introduce LIBERO-MOR, a multimodal robustness benchmark across the vision-language-action pipeline. [Paper](https://arxiv.org/abs/2611.28867)
-- **RoboPRO** (2026-11-20) — To this end, we present RoboPRO, a Robotics benchmark for Perturbation-Resilient and Obstacle-aware planning, which unifies various axes of robustness in manipulation. [Paper](https://arxiv.org/abs/2611.26971)
+- **RoboPRO** (2026-11-20) — To this end, we present RoboPRO, a Robotics benchmark for Perturbation-Resilient and Obstacle-aware planning, which unifies various axes of robustness in manipulation. [Paper](https://arxiv.org/abs/2611.26971) · [HF](https://huggingface.co/papers/2611.26971)
 - **RoboDyna** (2026-11-20) — To this end, we propose RoboDyna, a benchmark for evaluating the physical understanding and action capabilities of manipulation policies in dynamic scenes. [Paper](https://arxiv.org/abs/2611.26969)
 - **ManipScope** (2026-11-20) — ManipScope is an evaluation-only diagnostic benchmark for robotic instruction following under changed task requirements. [Paper](https://arxiv.org/abs/2611.27305)
 - **PhyDEX** (2026-11-19) — We address this gap through the lens of dynamic extrinsic dexterity and introduce PhyDEX, a throwing benchmark in which a robot must infer an object's mass, center of mass, and friction to send it to a destination beyon… [Paper](https://arxiv.org/abs/2611.26565)
