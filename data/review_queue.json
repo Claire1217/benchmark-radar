@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T04:00:08.977987Z",
+  "generatedAt": "2026-12-07T10:12:45.993437Z",
   "sourceDate": "2026-12-06",
   "sourceWindow": {
     "from": "2026-12-04",
     "to": "2026-12-06"
   },
   "queueMode": "automatic-admission-audit",
-  "candidateCount": 4903,
+  "candidateCount": 4904,
   "candidates": [
     {
       "id": "bm_word-level-diarization-bench_102d2b00",
@@ -1981,6 +1981,96 @@
           "type": "github",
           "id": "github:raquelpanapalen/bitgn-ecom1",
           "url": "https://github.com/raquelpanapalen/bitgn-ecom1"
+        }
+      ]
+    },
+    {
+      "id": "bm_benchmarking-brain-anomaly-detection_6f6bbbb9",
+      "familyId": "bmf_d044b632e6d8",
+      "name": "Benchmarking_Brain_Anomaly_Detection",
+      "paperTitle": "Benchmarking_Brain_Anomaly_Detection",
+      "aliases": [],
+      "oneLine": "Benchmarking_Brain_Anomaly_Detection Joint research by Hongyao Yang & Qinghan Yang: unified 5-fold benchmark for Multimodal Unsupervised Brain MRI Anomaly Detection.",
+      "area": "Multimodal",
+      "applicationDomains": [
+        "Software & AI Compute"
+      ],
+      "primaryDomain": "Software & AI Compute",
+      "industrySectors": [
+        "Software & Cloud"
+      ],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [],
+      "topics": [
+        "Multimodal"
+      ],
+      "construction": "Original Synthetic",
+      "annotation": "Machine Generated",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/HongyaoYang/Benchmarking_Brain_Anomaly_Detection",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-07T10:11:45.678903Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-06",
+      "firstSeenAt": "2026-12-07",
+      "indexedAt": "2026-12-07T10:11:45.678903Z",
+      "sourceUpdatedAt": "2026-12-07T04:59:42Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "code": "https://github.com/HongyaoYang/Benchmarking_Brain_Anomaly_Detection"
+      },
+      "motivation": "Benchmarking_Brain_Anomaly_Detection Joint research by Hongyao Yang & Qinghan Yang: unified 5-fold benchmark for Multimodal Unsupervised Brain MRI Anomaly Detection.",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:hongyaoyang/benchmarking_brain_anomaly_detection",
+        "url": "https://github.com/HongyaoYang/Benchmarking_Brain_Anomaly_Detection",
+        "title": "Benchmarking_Brain_Anomaly_Detection",
+        "authors": [
+          "HongyaoYang"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 1
+        }
+      },
+      "evidence": {
+        "snippet": "Benchmarking_Brain_Anomaly_Detection Joint research by Hongyao Yang & Qinghan Yang: unified 5-fold benchmark for Multimodal Unsupervised Brain MRI Anomaly Detection.",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "public artifact URL",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "Benchmarking_Brain_Anomaly_Detection Joint research by Hongyao Yang & Qinghan Yang: unified 5-fold benchmark for Multimodal Unsupervised Brain MRI Anomaly Detection. anomaly-detection generative-model # Benchmarking Brain Anomaly Detection **Co-Authors:** Hongyao Yang & Qinghan Yang **Task:** Unsupervised Anomaly Detection (UAD) in Brain MRI (`IXI T2 → BraTS2020 T2`) > [!IMPORTANT] > **Read Before Editing or Uploading (Humans & AI Agents):** > Before modifying any file, uploading new model code, or updating this README, you **MUST** read [`rules/COLLABORATION_AND_SUBMISSION_RULES.md`](rules/COLLABORATION_AND_SUBMISSION_RULES.md) and follow [`rules/README_UPDATE_TEMPLATE.md`](rules/README_UPDATE_TEMPLATE.md). --- ## 1. End-to-End Workflow (At a Glance) Every model in this benchmark follows the exact same **5-stage, leakage-free pipeline**: ![End-to-End Leakage-Free Benchmark Pipeline](assets/workflow_pipeline.svg) **Core Protocol Rules (Frozen):** - **Training Data**: IXI T2 training pool (`420` healthy subjects, 5 patient-level folds, manifest SHA256 `3017f5b1...`). - **Evaluation Data**: IXI T2 healthy holdout (`158` subjects) + BraTS2020 T2 external lesion test (`369` subjects), standardized to `(50, 96, 96)` (`z=15..64`). - **Anti-Leakage**: Test sets are never used for training, validation, checkpoint selection, or threshold/Dice tuning. - **Dual Scoring Tracks**: - **Native Track (`paper_native`)**: Each method's own anomaly map (`anomaly_map`). - **Residual Track (`harmonized_residual`)**: Pure pixel reconstruction residual `|x − x̂|` inside the brain mask (only applicable to pixel-reconstructing models). --- ## 2. Current 7-Way Benchmark Leaderboard All results below were generated centrally by `evaluate_benchmark_predictions.py` (Slurm Job `3299913`, SHA256-verified across all 7 submissions, full tables in [`results/`](results/)). | Rank (Native) | Method | Paradigm | Native Macro AUPRC ↑ | Native Pooled AUPRC ↑ | Native Macro AUROC ↑ | Native Pooled AUROC ↑ | Residual Macro AUPRC ↑ | IXI Healthy MAE ↓ | Infer (s/pat) ↓ | |---:|---|---|---:|---:|---:|---:|---:|---:|---:| | **1** | **G: INP-Former** (CVPR 2025, seed 3141) | DINOv2 + Single-Image Intrinsic Normal Prototypes (zero synthetic anomalies) | **0.6954** | **0.7049** | **0.9483** | **0.9526** | *N/A* | *N/A* | 4.13 | | **2** | **E: DiffusionAD** (TPAMI, seed 3141) | Pixel-space 1-step DDPM + SegSubNet | 0.6823 | 0.5849 | 0.9061 | 0.9009 | 0.2351 | 0.06343 | **2.09** | | **3** | **F: Dinomaly** (CVPR 2025, seed 3141) | DINOv2 global feature reconstruction (zero synthetic anomalies) | 0.6209 | 0.5731 | 0.9398 | 0.9387 | *N/A* | *N/A* | 4.39 | | **4** | **A: SparK-cDDPM** (SURF Baseline, seed 2026) | Domain-native pixel-space Simplex cDDPM | 0.5947 | 0.4711 | 0.8673 | 0.8567 | **0.5947** | **0.01763** | 5.41 | | **5** | **H: GLASS** (ECCV 2024, seed 3141) | CNN (WideResNet-50) + Gradient Ascent GAS/LAS Discriminator | 0.5894 | 0.4080 | 0.8976 | 0.8887 | *N/A* | *N/A* | 2.98 | | **6** | **B: Contrastive-cDDPM** (arXiv:2406, seed 3141) | Domain-native contrastive Simplex cDDPM | 0.5681 | 0.4821 | 0.8589 | 0.8516 | 0.5681 | 0.02080 | 2.17 | | **7** | **D: GLAD** (ECCV 2024, seed 3141) | Frozen SD-1.4 latent diffusion + DINO SFF | 0.3252 | 0.3199 | 0.8184 | 0.8291 | 0.0867 | 0.07093 | 71.65 | | *Ref* | *MAEDiff-FP32Context* (seed 2027) | Domain-native MAE-cDDPM | 0.5530 | 0.4879 | 0.8487 | 0.8415 | 0.5530 | 0.02075 | 108.68 | ![7-Way Brain MRI UAD Benchmark Performance](assets/leaderboard_dumbbell_7way.svg) **Key Takeaways:** - **Overall Champion (Anti-Domain-Shift)**: **INP-Former** (`0.6954` Macro AUPRC, `0.7049` Pooled AUPRC, `0.9483` Macro AUROC, `0.9526` Pooled AUROC) outperforms Dinomaly by `+0.0745` Macro / `+0.1318` Pooled AUPRC under the exact same DINOv2 backbone and zero synthetic anomalies, proving single-image normal prototypes mitigate cross-center IXI→BraTS2020 domain shift. - **Fastest High-Accuracy Diffusion**: **DiffusionAD** (`0.6823` Macro AUPRC, `2.09 s/pat`) dominates the speed–accuracy Pareto frontier by operating natively in `96×96` pixel space without frozen VAE distortion. - **Strong CNN Discriminator**: **GLASS** (`0.5894` Macro AUPRC, `0.8976` AUROC, `2.98 s/pat`) surpasses domain-native cDDPMs in AUROC with a lightweight WideResNet-50 backbone. - **Best Healthy MRI Reconstruction**: **SparK-cDDPM** (`0.01763` IXI MAE / `32.34 dB` PSNR) remains #1 on pure pixel-residual localization (`0.5947`). --- ## 3. Repository Structure ```text Benchmarking_Brain_Anomaly_Detection/ ├── README.md # Project overview, leaderboard & step-by-step workflow ├── AGENTS.md # Auto-loaded rules pointer for AI coding agents ├── assets/ │ ├── workflow_pipeline.svg # Visual overview of the 5-stage benchmark pipeline │ └── leaderboard_dumbbell_7way.svg # 7-way Macro/Pooled AUPRC & AUROC dumbbell chart ├── rules/ # MANDATORY collaboration & submission rules │ ├── COLLABORATION_AND_SUBMISSION_RULES.md # Read before any edit, upload, or commit │ └── README_UPDATE_TEMPLATE.md # Standard template for adding a new method ├── results/ # Latest verified central evaluator CSVs & manifest (updated in place) ├── docs/ │ └── Experiment_Log_and_Protocol.md # Complete Slurm job ledger & protocol record └── methods/ # Lightweight adaptation code & Slurm pipelines (no weights/data) ├── contrastive_cddpm/ # Method B: patches, 5-fold packaging & Slurm scripts ├── glad_eccv2024/ # Method D: GLAD 5-fold MRI runner & Slurm scripts ├── diffusionad/ # Method E: DiffusionAD 96×96 pixel-space runner & Slurm scripts ├── dinomaly_cvpr2025/ # Method F: Dinomaly DINOv2 runner, Slurm & 5-way CPU eval script ├── inp_former_cvpr2025/ # Method G: INP-Former DINOv2 prototype runner & Slurm scripts └── glass_eccv2024/ # Method H: GLASS WideResNet-50 runner, Slurm & 7-way CPU eval script ``` --- ## 4. Step-by-Step Guide for Teammates ### Step 1 — Clone & Sync ```bash git clone https://github.com/HongyaoYang/Benchmarking_Brain_Anomaly_Detection.git cd Benchmarking_",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:hongyaoyang/benchmarking_brain_anomaly_detection",
+          "url": "https://github.com/HongyaoYang/Benchmarking_Brain_Anomaly_Detection"
         }
       ]
     },
@@ -4001,7 +4091,8 @@
       "recognitionConfidence": 0.4,
       "relation": "unclear",
       "links": {
-        "code": "https://github.com/iamayushsaxena/AI-Cybersecurity-Threat-Detection"
+        "code": "https://github.com/iamayushsaxena/AI-Cybersecurity-Threat-Detection",
+        "project": "https://ayush-saxena-ai-cybersecurity-threat-detection.streamlit.app/"
       },
       "motivation": "AI-Cybersecurity-Threat-Detection AI-powered network intrusion detection using machine learning, UNSW-NB15 benchmark data, feature engineering, and an interactive SOC dashboard with alert monitoring and analyst triage.",
       "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
@@ -4348,13 +4439,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.07122",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-07T03:59:12.416326Z"
+        "verifiedAt": "2026-12-07T10:11:40.575573Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-04",
       "firstSeenAt": "2026-12-07",
-      "indexedAt": "2026-12-07T03:59:12.416326Z",
+      "indexedAt": "2026-12-07T10:11:40.575573Z",
       "sourceUpdatedAt": "2026-12-04T09:15:16Z",
       "adoption30d": null,
       "heat": null,
@@ -4796,13 +4887,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.07012",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-07T03:59:12.416326Z"
+        "verifiedAt": "2026-12-07T10:11:40.575573Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-04",
       "firstSeenAt": "2026-12-07",
-      "indexedAt": "2026-12-07T03:59:12.416326Z",
+      "indexedAt": "2026-12-07T10:11:40.575573Z",
       "sourceUpdatedAt": "2026-12-04T07:41:54Z",
       "adoption30d": null,
       "heat": null,
@@ -4886,13 +4977,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.07034",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-07T03:59:12.416326Z"
+        "verifiedAt": "2026-12-07T10:11:40.575573Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-04",
       "firstSeenAt": "2026-12-07",
-      "indexedAt": "2026-12-07T03:59:12.416326Z",
+      "indexedAt": "2026-12-07T10:11:40.575573Z",
       "sourceUpdatedAt": "2026-12-04T08:03:57Z",
       "adoption30d": null,
       "heat": null,
@@ -5340,13 +5431,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.07281",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-07T03:59:12.416326Z"
+        "verifiedAt": "2026-12-07T10:11:40.575573Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-04",
       "firstSeenAt": "2026-12-07",
-      "indexedAt": "2026-12-07T03:59:12.416326Z",
+      "indexedAt": "2026-12-07T10:11:40.575573Z",
       "sourceUpdatedAt": "2026-12-04T10:59:39Z",
       "adoption30d": null,
       "heat": null,
@@ -5426,13 +5517,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.06717",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-07T03:59:12.416326Z"
+        "verifiedAt": "2026-12-07T10:11:40.575573Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-04",
       "firstSeenAt": "2026-12-07",
-      "indexedAt": "2026-12-07T03:59:12.416326Z",
+      "indexedAt": "2026-12-07T10:11:40.575573Z",
       "sourceUpdatedAt": "2026-12-04T02:21:18Z",
       "adoption30d": null,
       "heat": null,
@@ -5698,13 +5789,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.06840",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-07T03:59:12.416326Z"
+        "verifiedAt": "2026-12-07T10:11:40.575573Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-04",
       "firstSeenAt": "2026-12-07",
-      "indexedAt": "2026-12-07T03:59:12.416326Z",
+      "indexedAt": "2026-12-07T10:11:40.575573Z",
       "sourceUpdatedAt": "2026-12-04T04:17:20Z",
       "adoption30d": null,
       "heat": null,
@@ -5782,13 +5873,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.06839",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-07T03:59:12.416326Z"
+        "verifiedAt": "2026-12-07T10:11:40.575573Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-04",
       "firstSeenAt": "2026-12-07",
-      "indexedAt": "2026-12-07T03:59:12.416326Z",
+      "indexedAt": "2026-12-07T10:11:40.575573Z",
       "sourceUpdatedAt": "2026-12-04T04:16:19Z",
       "adoption30d": null,
       "heat": null,
@@ -5956,13 +6047,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.07981",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-07T03:59:12.416326Z"
+        "verifiedAt": "2026-12-07T10:11:40.575573Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-04",
       "firstSeenAt": "2026-12-07",
-      "indexedAt": "2026-12-07T03:59:12.416326Z",
+      "indexedAt": "2026-12-07T10:11:40.575573Z",
       "sourceUpdatedAt": "2026-12-04T18:59:46Z",
       "adoption30d": null,
       "heat": null,
@@ -6141,13 +6232,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.06956",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-07T03:59:12.416326Z"
+        "verifiedAt": "2026-12-07T10:11:40.575573Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-04",
       "firstSeenAt": "2026-12-07",
-      "indexedAt": "2026-12-07T03:59:12.416326Z",
+      "indexedAt": "2026-12-07T10:11:40.575573Z",
       "sourceUpdatedAt": "2026-12-04T06:43:40Z",
       "adoption30d": null,
       "heat": null,
@@ -6230,13 +6321,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.07598",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-07T03:59:12.416326Z"
+        "verifiedAt": "2026-12-07T10:11:40.575573Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-04",
       "firstSeenAt": "2026-12-07",
-      "indexedAt": "2026-12-07T03:59:12.416326Z",
+      "indexedAt": "2026-12-07T10:11:40.575573Z",
       "sourceUpdatedAt": "2026-12-04T14:55:25Z",
       "adoption30d": null,
       "heat": null,
@@ -6316,13 +6407,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.07818",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-07T03:59:12.416326Z"
+        "verifiedAt": "2026-12-07T10:11:40.575573Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-04",
       "firstSeenAt": "2026-12-07",
-      "indexedAt": "2026-12-07T03:59:12.416326Z",
+      "indexedAt": "2026-12-07T10:11:40.575573Z",
       "sourceUpdatedAt": "2026-12-04T17:03:50Z",
       "adoption30d": null,
       "heat": null,
@@ -6400,13 +6491,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.07431",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-07T03:59:12.416326Z"
+        "verifiedAt": "2026-12-07T10:11:40.575573Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-04",
       "firstSeenAt": "2026-12-07",
-      "indexedAt": "2026-12-07T03:59:12.416326Z",
+      "indexedAt": "2026-12-07T10:11:40.575573Z",
       "sourceUpdatedAt": "2026-12-04T13:07:16Z",
       "adoption30d": null,
       "heat": null,
@@ -6662,13 +6753,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.07229",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-07T03:59:12.416326Z"
+        "verifiedAt": "2026-12-07T10:11:40.575573Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-04",
       "firstSeenAt": "2026-12-07",
-      "indexedAt": "2026-12-07T03:59:12.416326Z",
+      "indexedAt": "2026-12-07T10:11:40.575573Z",
       "sourceUpdatedAt": "2026-12-04T10:24:15Z",
       "adoption30d": null,
       "heat": null,
@@ -6935,13 +7026,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.06693",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-07T03:59:12.416326Z"
+        "verifiedAt": "2026-12-07T10:11:40.575573Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-04",
       "firstSeenAt": "2026-12-07",
-      "indexedAt": "2026-12-07T03:59:12.416326Z",
+      "indexedAt": "2026-12-07T10:11:40.575573Z",
       "sourceUpdatedAt": "2026-12-04T01:30:09Z",
       "adoption30d": null,
       "heat": null,
@@ -7022,13 +7113,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.07498",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-07T03:59:12.416326Z"
+        "verifiedAt": "2026-12-07T10:11:40.575573Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-04",
       "firstSeenAt": "2026-12-07",
-      "indexedAt": "2026-12-07T03:59:12.416326Z",
+      "indexedAt": "2026-12-07T10:11:40.575573Z",
       "sourceUpdatedAt": "2026-12-04T13:54:03Z",
       "adoption30d": null,
       "heat": null,
@@ -7112,13 +7203,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.07148",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-07T03:59:12.416326Z"
+        "verifiedAt": "2026-12-07T10:11:40.575573Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-04",
       "firstSeenAt": "2026-12-07",
-      "indexedAt": "2026-12-07T03:59:12.416326Z",
+      "indexedAt": "2026-12-07T10:11:40.575573Z",
       "sourceUpdatedAt": "2026-12-04T09:35:03Z",
       "adoption30d": null,
       "heat": null,
@@ -7385,7 +7476,7 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.07644",
         "source": "arxiv-comments",
         "evidenceLevel": "author-claim",
-        "verifiedAt": "2026-12-07T03:59:12.416326Z"
+        "verifiedAt": "2026-12-07T10:11:40.575573Z"
       },
       "venueAttempts": [
         {
@@ -7396,7 +7487,7 @@
             {
               "sourceType": "arxiv-comments",
               "sourceUrl": "https://arxiv.org/abs/2612.07644",
-              "observedAt": "2026-12-07T03:59:12.416326Z",
+              "observedAt": "2026-12-07T10:11:40.575573Z",
               "rawValue": "Accepted at AAAI-27. Extended version with the supplementary material as an appendix; 27 pages, 12 figures. Code and data: https://github.com/USTC-AI4EEE/StormDesk",
               "level": "author-claim"
             }
@@ -7406,7 +7497,7 @@
       "publications": [],
       "releasedAt": "2026-12-04",
       "firstSeenAt": "2026-12-07",
-      "indexedAt": "2026-12-07T03:59:12.416326Z",
+      "indexedAt": "2026-12-07T10:11:40.575573Z",
       "sourceUpdatedAt": "2026-12-04T15:24:39Z",
       "adoption30d": null,
       "heat": null,
@@ -7582,13 +7673,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.07483",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-07T03:59:12.416326Z"
+        "verifiedAt": "2026-12-07T10:11:40.575573Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-04",
       "firstSeenAt": "2026-12-07",
-      "indexedAt": "2026-12-07T03:59:12.416326Z",
+      "indexedAt": "2026-12-07T10:11:40.575573Z",
       "sourceUpdatedAt": "2026-12-04T13:45:50Z",
       "adoption30d": null,
       "heat": null,
@@ -7669,13 +7760,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.06764",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-07T03:59:12.416326Z"
+        "verifiedAt": "2026-12-07T10:11:40.575573Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-04",
       "firstSeenAt": "2026-12-07",
-      "indexedAt": "2026-12-07T03:59:12.416326Z",
+      "indexedAt": "2026-12-07T10:11:40.575573Z",
       "sourceUpdatedAt": "2026-12-04T03:10:00Z",
       "adoption30d": null,
       "heat": null,
@@ -7755,13 +7846,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.06771",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-07T03:59:12.416326Z"
+        "verifiedAt": "2026-12-07T10:11:40.575573Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-04",
       "firstSeenAt": "2026-12-07",
-      "indexedAt": "2026-12-07T03:59:12.416326Z",
+      "indexedAt": "2026-12-07T10:11:40.575573Z",
       "sourceUpdatedAt": "2026-12-04T03:14:12Z",
       "adoption30d": null,
       "heat": null,
@@ -7934,13 +8025,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.06881",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-07T03:59:12.416326Z"
+        "verifiedAt": "2026-12-07T10:11:40.575573Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-04",
       "firstSeenAt": "2026-12-07",
-      "indexedAt": "2026-12-07T03:59:12.416326Z",
+      "indexedAt": "2026-12-07T10:11:40.575573Z",
       "sourceUpdatedAt": "2026-12-04T05:09:15Z",
       "adoption30d": null,
       "heat": null,
@@ -8199,13 +8290,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.07890",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-07T03:59:12.416326Z"
+        "verifiedAt": "2026-12-07T10:11:40.575573Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-04",
       "firstSeenAt": "2026-12-07",
-      "indexedAt": "2026-12-07T03:59:12.416326Z",
+      "indexedAt": "2026-12-07T10:11:40.575573Z",
       "sourceUpdatedAt": "2026-12-04T17:58:05Z",
       "adoption30d": null,
       "heat": null,
@@ -8742,13 +8833,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.06778",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-07T03:59:12.416326Z"
+        "verifiedAt": "2026-12-07T10:11:40.575573Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-04",
       "firstSeenAt": "2026-12-07",
-      "indexedAt": "2026-12-07T03:59:12.416326Z",
+      "indexedAt": "2026-12-07T10:11:40.575573Z",
       "sourceUpdatedAt": "2026-12-04T03:18:37Z",
       "adoption30d": null,
       "heat": null,
@@ -8829,13 +8920,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.06827",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-07T03:59:12.416326Z"
+        "verifiedAt": "2026-12-07T10:11:40.575573Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-04",
       "firstSeenAt": "2026-12-07",
-      "indexedAt": "2026-12-07T03:59:12.416326Z",
+      "indexedAt": "2026-12-07T10:11:40.575573Z",
       "sourceUpdatedAt": "2026-12-04T04:00:44Z",
       "adoption30d": null,
       "heat": null,
@@ -9007,13 +9098,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.07139",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-07T03:59:12.416326Z"
+        "verifiedAt": "2026-12-07T10:11:40.575573Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-04",
       "firstSeenAt": "2026-12-07",
-      "indexedAt": "2026-12-07T03:59:12.416326Z",
+      "indexedAt": "2026-12-07T10:11:40.575573Z",
       "sourceUpdatedAt": "2026-12-04T09:27:27Z",
       "adoption30d": null,
       "heat": null,
@@ -9094,7 +9185,7 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.07830",
         "source": "arxiv-comments",
         "evidenceLevel": "author-claim",
-        "verifiedAt": "2026-12-07T03:59:12.416326Z"
+        "verifiedAt": "2026-12-07T10:11:40.575573Z"
       },
       "venueAttempts": [
         {
@@ -9105,7 +9196,7 @@
             {
               "sourceType": "arxiv-comments",
               "sourceUrl": "https://arxiv.org/abs/2612.07830",
-              "observedAt": "2026-12-07T03:59:12.416326Z",
+              "observedAt": "2026-12-07T10:11:40.575573Z",
               "rawValue": "Accepted to Findings of EACL 2027",
               "level": "author-claim"
             }
@@ -9115,7 +9206,7 @@
       "publications": [],
       "releasedAt": "2026-12-04",
       "firstSeenAt": "2026-12-07",
-      "indexedAt": "2026-12-07T03:59:12.416326Z",
+      "indexedAt": "2026-12-07T10:11:40.575573Z",
       "sourceUpdatedAt": "2026-12-04T17:13:16Z",
       "adoption30d": null,
       "heat": null,
@@ -9195,7 +9286,7 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.07244",
         "source": "arxiv-comments",
         "evidenceLevel": "author-claim",
-        "verifiedAt": "2026-12-07T03:59:12.416326Z"
+        "verifiedAt": "2026-12-07T10:11:40.575573Z"
       },
       "venueAttempts": [
         {
@@ -9206,7 +9297,7 @@
             {
               "sourceType": "arxiv-comments",
               "sourceUrl": "https://arxiv.org/abs/2612.07244",
-              "observedAt": "2026-12-07T03:59:12.416326Z",
+              "observedAt": "2026-12-07T10:11:40.575573Z",
               "rawValue": "28 pages, 3 figures, 20 tables, Accepted to the 2027 Conference of the European Chapter of the Association for Computational Linguistics (EACL 2027)",
               "level": "author-claim"
             }
@@ -9216,7 +9307,7 @@
       "publications": [],
       "releasedAt": "2026-12-04",
       "firstSeenAt": "2026-12-07",
-      "indexedAt": "2026-12-07T03:59:12.416326Z",
+      "indexedAt": "2026-12-07T10:11:40.575573Z",
       "sourceUpdatedAt": "2026-12-04T10:33:32Z",
       "adoption30d": null,
       "heat": null,
@@ -448578,9 +448669,9 @@
   },
   "automaticAdmission": {
     "policy": "source-evidence-v2",
-    "evaluatedAt": "2026-12-07T04:00:09.929809Z",
+    "evaluatedAt": "2026-12-07T10:12:47.310973Z",
     "publishThreshold": 0.85,
     "promoted": 12,
-    "remainingForAudit": 4903
+    "remainingForAudit": 4904
   }
 }
