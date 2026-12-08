@@ -26,20 +26,20 @@
 ## Hot this month
 
 <!-- GENERATED_OVERVIEW_START -->
-<sub>Updated 2026-12-07 · benchmarks first released in December 2026</sub>
+<sub>Updated 2026-12-08 · benchmarks first released in December 2026</sub>
 
 | # | Benchmark | Field | Public signals |
 |---:|---|---|---|
 | 1 | **3AGameFactory-GameBench**<br><sub>[Paper](https://arxiv.org/abs/2612.01413) · [Code](https://github.com/OpenDCAI/GameFactory-3A)</sub> | Multi-Agent & Games | 58 HF votes · 1,610 GitHub stars |
 | 2 | **EmbodiVerse**<br><sub>[Paper](https://arxiv.org/abs/2612.04362) · [Code](https://github.com/MirroS-Lab/EmbodiVerse)</sub> | Document Understanding & OCR | 219 HF votes · 121 GitHub stars |
 | 3 | **PrevisWorld**<br><sub>[Paper](https://arxiv.org/abs/2612.02018) · [Code](https://github.com/PrevisWorld/PrevisWorld)</sub> | Instruction Following | 43 HF votes · 170 GitHub stars |
-| 4 | **InSite-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.02456)</sub> | Abstract Reasoning & Planning | 0 HF votes · 76 dataset downloads |
-| 5 | **Dream-Folding-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.05675) · [Code](https://github.com/google-research/dream-folding-bench)</sub> | Science | 26 HF votes · 7 GitHub stars |
-| 6 | **DoctorGym**<br><sub>[Paper](https://arxiv.org/abs/2612.03266) · [Code](https://github.com/Daerwang2020/DoctorGym)</sub> | Health & Medicine | 5 GitHub stars · 275 dataset downloads |
-| 7 | **AudioAgentBench**<br><sub>[Paper](https://arxiv.org/abs/2612.04598) · [Code](https://github.com/Design-Arena/audio-agent-bench)</sub> | Speech & Audio | 7 GitHub stars · 29 dataset downloads |
-| 8 | **EchoMem**<br><sub>[Paper](https://arxiv.org/abs/2612.05380) · [Code](https://github.com/Collab-Gen/EchoMem)</sub> | Agent Memory & Personalization | 2 GitHub stars |
-| 9 | **RePin**<br><sub>[Paper](https://arxiv.org/abs/2612.01173) · [Code](https://github.com/VJWQ/RePin)</sub> | Agent Memory & Personalization | 11 HF votes · 2 GitHub stars |
-| 10 | **CamAct**<br><sub>[Paper](https://arxiv.org/abs/2612.05205) · [Code](https://github.com/Hhankyangg/camact)</sub> | Chat, Writing & Preference | 0 GitHub stars · 2,227 dataset downloads |
+| 4 | **CERA-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.10377)</sub> | Health & Medicine | 20 dataset downloads |
+| 5 | **InSite-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.02456)</sub> | Abstract Reasoning & Planning | 0 HF votes · 76 dataset downloads |
+| 6 | **Dream-Folding-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.05675) · [Code](https://github.com/google-research/dream-folding-bench)</sub> | Science | 26 HF votes · 7 GitHub stars |
+| 7 | **DoctorGym**<br><sub>[Paper](https://arxiv.org/abs/2612.03266) · [Code](https://github.com/Daerwang2020/DoctorGym)</sub> | Health & Medicine | 5 GitHub stars · 275 dataset downloads |
+| 8 | **AudioAgentBench**<br><sub>[Paper](https://arxiv.org/abs/2612.04598) · [Code](https://github.com/Design-Arena/audio-agent-bench)</sub> | Speech & Audio | 7 GitHub stars · 29 dataset downloads |
+| 9 | **EchoMem**<br><sub>[Paper](https://arxiv.org/abs/2612.05380) · [Code](https://github.com/Collab-Gen/EchoMem)</sub> | Agent Memory & Personalization | 2 GitHub stars |
+| 10 | **RePin**<br><sub>[Paper](https://arxiv.org/abs/2612.01173) · [Code](https://github.com/VJWQ/RePin)</sub> | Agent Memory & Personalization | 11 HF votes · 2 GitHub stars |
 
 ### Explore the library
 
