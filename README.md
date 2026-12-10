@@ -26,18 +26,18 @@
 ## Hot this month
 
 <!-- GENERATED_OVERVIEW_START -->
-<sub>Updated 2026-12-08 · benchmarks first released in December 2026</sub>
+<sub>Updated 2026-12-10 · benchmarks first released in December 2026</sub>
 
 | # | Benchmark | Field | Public signals |
 |---:|---|---|---|
 | 1 | **3AGameFactory-GameBench**<br><sub>[Paper](https://arxiv.org/abs/2612.01413) · [Code](https://github.com/OpenDCAI/GameFactory-3A)</sub> | Multi-Agent & Games | 60 HF votes · 1,677 GitHub stars |
-| 2 | **PrevisWorld**<br><sub>[Paper](https://arxiv.org/abs/2612.02018) · [Code](https://github.com/PrevisWorld/PrevisWorld)</sub> | Instruction Following | 44 HF votes · 246 GitHub stars |
-| 3 | **EmbodiVerse**<br><sub>[Paper](https://arxiv.org/abs/2612.04362) · [Code](https://github.com/MirroS-Lab/EmbodiVerse)</sub> | Document Understanding & OCR | 219 HF votes · 121 GitHub stars |
-| 4 | **RSI-Exam 1.0**<br><sub>[Paper](https://arxiv.org/abs/2612.12838)</sub> | Knowledge & Expert QA | 31 HF votes · 217 GitHub stars |
-| 5 | **EventPilot**<br><sub>[Paper](https://arxiv.org/abs/2612.13599) · [Code](https://github.com/DylanOrange/EventPilot)</sub> | Robotics & Embodied AI | 4,544 dataset downloads |
-| 6 | **CERA-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.10377)</sub> | Health & Medicine | 25 dataset downloads |
-| 7 | **RSI4S-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.10785) · [Code](https://github.com/PKU-YuanGroup/RSI4S)</sub> | Science | 30 GitHub stars |
-| 8 | **InSite-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.02456)</sub> | Abstract Reasoning & Planning | 0 HF votes · 116 dataset downloads |
+| 2 | **RSI-Exam 1.0**<br><sub>[Paper](https://arxiv.org/abs/2612.12838) · [Code](https://github.com/aiming-lab/RSI-Exam)</sub> | Knowledge & Expert QA | 69 HF votes · 240 GitHub stars |
+| 3 | **PrevisWorld**<br><sub>[Paper](https://arxiv.org/abs/2612.02018) · [Code](https://github.com/PrevisWorld/PrevisWorld)</sub> | Instruction Following | 44 HF votes · 246 GitHub stars |
+| 4 | **EmbodiVerse**<br><sub>[Paper](https://arxiv.org/abs/2612.04362) · [Code](https://github.com/MirroS-Lab/EmbodiVerse)</sub> | Document Understanding & OCR | 219 HF votes · 121 GitHub stars |
+| 5 | **CERA-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.10377)</sub> | Health & Medicine | 25 dataset downloads |
+| 6 | **RSI4S-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.10785) · [Code](https://github.com/PKU-YuanGroup/RSI4S)</sub> | Science | 30 GitHub stars |
+| 7 | **InSite-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.02456)</sub> | Abstract Reasoning & Planning | 0 HF votes · 116 dataset downloads |
+| 8 | **TWMI-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.13699) · [Code](https://github.com/lxysl/TWMI-Bench)</sub> | Image & Visual Reasoning | 1 HF votes · 29 GitHub stars |
 | 9 | **Dream-Folding-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.05675) · [Code](https://github.com/google-research/dream-folding-bench)</sub> | Science | 26 HF votes · 7 GitHub stars |
 | 10 | **DoctorGym**<br><sub>[Paper](https://arxiv.org/abs/2612.03266) · [Code](https://github.com/Daerwang2020/DoctorGym)</sub> | Health & Medicine | 5 GitHub stars · 275 dataset downloads |
 
