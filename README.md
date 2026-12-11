@@ -26,7 +26,7 @@
 ## Hot this month
 
 <!-- GENERATED_OVERVIEW_START -->
-<sub>Updated 2026-12-10 · benchmarks first released in December 2026</sub>
+<sub>Updated 2026-12-11 · benchmarks first released in December 2026</sub>
 
 | # | Benchmark | Field | Public signals |
 |---:|---|---|---|
@@ -35,11 +35,11 @@
 | 3 | **RSI-Exam 1.0**<br><sub>[Paper](https://arxiv.org/abs/2612.12838)</sub> | Knowledge & Expert QA | 69 HF votes · 240 GitHub stars |
 | 4 | **PrevisWorld**<br><sub>[Paper](https://arxiv.org/abs/2612.02018) · [Code](https://github.com/PrevisWorld/PrevisWorld)</sub> | Instruction Following | 44 HF votes · 246 GitHub stars |
 | 5 | **Cooperation Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.15271)</sub> | Multi-Agent & Games | 2,316 dataset downloads |
-| 6 | **DuplexWorld-Omni**<br><sub>[Paper](https://arxiv.org/abs/2612.14354) · [Code](https://github.com/duplexworld/duplexworld-benchmark)</sub> | Chat, Writing & Preference | 52 dataset downloads |
-| 7 | **CERA-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.10377)</sub> | Health & Medicine | 25 dataset downloads |
-| 8 | **RSI4S-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.10785) · [Code](https://github.com/PKU-YuanGroup/RSI4S)</sub> | Science | 30 GitHub stars |
-| 9 | **InSite-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.02456)</sub> | Abstract Reasoning & Planning | 0 HF votes · 116 dataset downloads |
-| 10 | **TWMI-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.13699) · [Code](https://github.com/lxysl/TWMI-Bench)</sub> | Image & Visual Reasoning | 1 HF votes · 29 GitHub stars |
+| 6 | **HieraSIA-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.16110)</sub> | Image & Visual Reasoning | 98 dataset downloads |
+| 7 | **DuplexWorld-Omni**<br><sub>[Paper](https://arxiv.org/abs/2612.14354) · [Code](https://github.com/duplexworld/duplexworld-benchmark)</sub> | Chat, Writing & Preference | 52 dataset downloads |
+| 8 | **CERA-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.10377)</sub> | Health & Medicine | 25 dataset downloads |
+| 9 | **RSI4S-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.10785) · [Code](https://github.com/PKU-YuanGroup/RSI4S)</sub> | Science | 30 GitHub stars |
+| 10 | **InSite-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.02456)</sub> | Abstract Reasoning & Planning | 0 HF votes · 116 dataset downloads |
 
 ### Explore the library
 
