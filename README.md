@@ -35,7 +35,7 @@
 | 3 | **RSI-Exam 1.0**<br><sub>[Paper](https://arxiv.org/abs/2612.12838) · [Code](https://github.com/aiming-lab/RSI-Exam)</sub> | Knowledge & Expert QA | 69 HF votes · 240 GitHub stars |
 | 4 | **PrevisWorld**<br><sub>[Paper](https://arxiv.org/abs/2612.02018) · [Code](https://github.com/PrevisWorld/PrevisWorld)</sub> | Instruction Following | 45 HF votes · 255 GitHub stars |
 | 5 | **Cooperation Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.15271)</sub> | Multi-Agent & Games | 2,316 dataset downloads |
-| 6 | **HieraSIA-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.16110)</sub> | Image & Visual Reasoning | 98 dataset downloads |
+| 6 | **HieraSIA-Bench**<br><sub>[Paper](http://arxiv.org/abs/2612.16110v1)</sub> | Image & Visual Reasoning | 98 dataset downloads |
 | 7 | **DuplexWorld-Omni**<br><sub>[Paper](https://arxiv.org/abs/2612.14354) · [Code](https://github.com/duplexworld/duplexworld-benchmark)</sub> | Chat, Writing & Preference | 52 dataset downloads |
 | 8 | **CERA-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.10377)</sub> | Health & Medicine | 38 dataset downloads |
 | 9 | **RSI4S-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.10785) · [Code](https://github.com/PKU-YuanGroup/RSI4S)</sub> | Science | 30 GitHub stars |

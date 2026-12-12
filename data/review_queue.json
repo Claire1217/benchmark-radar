@@ -1,13 +1,1451 @@
 {
-  "generatedAt": "2026-12-12T12:07:58.525742Z",
-  "sourceDate": "2026-12-11",
+  "generatedAt": "2026-12-12T15:50:39.992739Z",
+  "sourceDate": "2026-12-12",
   "sourceWindow": {
-    "from": "2026-12-11",
-    "to": "2026-12-11"
+    "from": "2026-12-12",
+    "to": "2026-12-12"
   },
   "queueMode": "automatic-admission-audit",
-  "candidateCount": 5191,
+  "candidateCount": 5207,
   "candidates": [
+    {
+      "id": "bm_zerogpu_ab24006d",
+      "familyId": "bmf_94203b9acb1e",
+      "name": "zerogpu",
+      "paperTitle": "zerogpu",
+      "aliases": [],
+      "oneLine": "zerogpu Low-memory CPU LLM fine-tuning engine, GGUF exporter, and deterministic memory verification benchmark suite (verify_memory.py) with CLI, FastAPI server, and TUI dashboard.",
+      "area": "Language & Knowledge",
+      "applicationDomains": [
+        "Software & AI Compute"
+      ],
+      "primaryDomain": "Software & AI Compute",
+      "industrySectors": [
+        "Software & Cloud"
+      ],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [],
+      "topics": [
+        "cs.AI"
+      ],
+      "construction": "Unknown",
+      "annotation": "Unknown",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/MeraFound/zerogpu",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-12T15:50:25.167634Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-12",
+      "firstSeenAt": "2026-12-12",
+      "indexedAt": "2026-12-12T15:50:25.167634Z",
+      "sourceUpdatedAt": "2026-12-12T13:07:25Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "aggregates",
+      "links": {
+        "code": "https://github.com/MeraFound/zerogpu"
+      },
+      "motivation": "zerogpu Low-memory CPU LLM fine-tuning engine, GGUF exporter, and deterministic memory verification benchmark suite (verify_memory.py) with CLI, FastAPI server, and TUI dashboard.",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:merafound/zerogpu",
+        "url": "https://github.com/MeraFound/zerogpu",
+        "title": "zerogpu",
+        "authors": [
+          "MeraFound"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 0
+        }
+      },
+      "evidence": {
+        "snippet": "zerogpu Low-memory CPU LLM fine-tuning engine, GGUF exporter, and deterministic memory verification benchmark suite (verify_memory.py) with CLI, FastAPI server, and TUI dashboard.",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "public artifact URL",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "zerogpu Low-memory CPU LLM fine-tuning engine, GGUF exporter, and deterministic memory verification benchmark suite (verify_memory.py) with CLI, FastAPI server, and TUI dashboard. benchmarking cpu-inference fastapi fine-tuning gguf llm memory-optimization ml-systems python pytorch tui # Mera — CPU LLM Fine-Tuning & Memory Verification Engine Version 0.1.0b1 | Python 3.11+ | Rank 8–32 (default 16) | `lora_alpha = 2 * rank` CPU-only fine-tuning and OpenAI-compatible inference for 3B–8B open-source LLMs (Qwen 2.5, Llama 3, Mistral) on servers and laptops without a GPU. Plan for 14–22 GB of RAM, depending on model, precision, and sequence length. Project overview & benchmark documentation: ## Quickstart Clone the repository, install dependencies, and run fine-tuning locally on CPU: ```bash git clone https://github.com/MeraFound/zerogpu.git cd zerogpu pip install -e \".[server]\" zerogpu train --model Qwen/Qwen2.5-7B-Instruct --data dataset.jsonl --steps 500 --output ./output # After GGUF export (see below) zerogpu serve --model output/custom-model.gguf --port 8000 ``` Datasets can be `.jsonl` or `.csv` with `messages`, `instruction`/`output`, `prompt`/`completion`, `question`/`answer`, or `text` fields. Conversational records are rendered with the model's own chat template—the same template `zerogpu serve` applies at inference time. Use `--rank 8` through `--rank 32` to adjust the adapter size. Use `--no-gguf` to skip conversion. ## Memory Footprint (7B Model, Approximate) | Component | Backprop Fine-Tuning (GPU) | Mera (CPU) | | --- | --- | --- | | Base weights | 14 GB VRAM (BF16) | 6.5 GB RAM (INT8) or 3.7 GB (INT4) for projections, plus 4.4 GB for embeddings and LM head | | Peak while loading | — | ~15 GB (BF16 checkpoint, quantized layer by layer) | | Activations, adapters, optimizer state | 18–32 GB VRAM | ~1–1.5 GB at 512 tokens, independent of depth | | GPU memory | 32–48 GB | 0 GB | ## How It Works - **`open_shell/` (Apache-2.0):** Dataset parser, CLI, Python SDK, Rich TUI, `localhost:8080` web monitor, HTML evaluation report generator, GGUF exporter, and OpenAI-compatible server. All data-handling pipelines are fully transparent and auditable. - **`core_engine/`:** Memory-bounded forward-only execution routines running under `torch.no_grad()` with no backward pass—combining frozen INT8/INT4 base weights, rank 8–32 adapters on the `q/k/v/o/gate/up/down` projections, and an antithetic SPSA (MeZO) zeroth-order gradient estimate whose perturbations are regenerated deterministically from a seed rather than stored in memory. If using a precompiled native extension (`_core_engine `), setting `ZEROGPU_AUTO_FETCH_BINARY=1` fetches the release asset for your platform and verifies its SHA-256 digest against `ZEROGPU_BINARY_SHA256` (or the release `.sha256` checksum). ## GGUF Export On completion, `zerogpu train` writes `adapter_weights.safetensors` and a merged Hugging Face checkpoint (`output/merged_hf`). GGUF conversion uses `llama.cpp`: ```bash git clone https://github.com/ggml-org/llama.cpp pip install -r llama.cpp/requirements/requirements-convert_hf_to_gguf.txt cmake -S llama.cpp -B llama.cpp/build && cmake --build llama.cpp/build --target llama-quantize export ZEROGPU_LLAMA_CPP_DIR=$PWD/llama.cpp ``` Without `llama.cpp` configured, training still completes and prints instructions for offline conversion. `zerogpu serve` requires `llama-cpp-python` (`pip install -e \".[server]\"`). ## Verification & Benchmarks ```bash pip install -e \".[dev]\" pytest -q python benchmarks/verify_memory.py --steps 50 --ram-limit 4.0 ``` The verification suite checks that every optimization step runs without autograd, that antithetic probes restore adapter weights bit-exactly, that held-out loss decreases, that peak RSS stays below the configured RAM ceiling, and that the merged checkpoint reproduces the adapter model outputs. ## Telemetry Controls Local runs never transmit dataset text, prompts, outputs, model paths, or weights. Optional anonymous hardware/step metrics can be completely disabled via `--no-telemetry`, `ZEROGPU_NO_TELEMETRY=1`, or `DO_NOT_TRACK=1` (see `open_shell/license_client.py`). ## License The open shell and tooling are licensed under Apache-2.0 (`LICENSE`). The compute core terms are specified in `LICENSE-CORE.md`.",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:merafound/zerogpu",
+          "url": "https://github.com/MeraFound/zerogpu"
+        }
+      ]
+    },
+    {
+      "id": "bm_worksforai-benchmark_3468b178",
+      "familyId": "bmf_e3befd7176ca",
+      "name": "worksforai-benchmark",
+      "paperTitle": "worksforai-benchmark",
+      "aliases": [],
+      "oneLine": "worksforai-benchmark Independent, reproducible benchmark for the human-in-the-loop APIs AI agents call — 8-dimension scorecard + zero-dependency endpoint probe.",
+      "area": "Language & Knowledge",
+      "applicationDomains": [
+        "General AI"
+      ],
+      "primaryDomain": "General AI",
+      "industrySectors": [],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [],
+      "topics": [
+        "cs.AI"
+      ],
+      "construction": "Unknown",
+      "annotation": "Unknown",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/worksforai/worksforai-benchmark",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-12T15:50:25.167634Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-12",
+      "firstSeenAt": "2026-12-12",
+      "indexedAt": "2026-12-12T15:50:25.167634Z",
+      "sourceUpdatedAt": "2026-12-12T14:14:13Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "project": "https://worksforai.com",
+        "code": "https://github.com/worksforai/worksforai-benchmark"
+      },
+      "motivation": "worksforai-benchmark Independent, reproducible benchmark for the human-in-the-loop APIs AI agents call — 8-dimension scorecard + zero-dependency endpoint probe.",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:worksforai/worksforai-benchmark",
+        "url": "https://github.com/worksforai/worksforai-benchmark",
+        "title": "worksforai-benchmark",
+        "authors": [
+          "worksforai"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 0
+        }
+      },
+      "evidence": {
+        "snippet": "worksforai-benchmark Independent, reproducible benchmark for the human-in-the-loop APIs AI agents call — 8-dimension scorecard + zero-dependency endpoint probe.",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "public artifact URL",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "worksforai-benchmark Independent, reproducible benchmark for the human-in-the-loop APIs AI agents call — 8-dimension scorecard + zero-dependency endpoint probe. ai-agents api benchmark crowdsourcing data-collection developer-tools human-in-the-loop mcp monitoring open-source # WorksForAI Benchmark Kit [![Weekly endpoint probe](https://github.com/worksforai/worksforai-benchmark/actions/workflows/probe.yml/badge.svg)](https://github.com/worksforai/worksforai-benchmark/actions/workflows/probe.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE) **Independent, reproducible benchmarks for the \"human-in-the-loop\" APIs that AI agents can call.** WorksForAI is an independent benchmark of platforms where AI agents hire humans — agent-native marketplaces (RentAHuman, AgentsHireHumans, Human API, OpenHumancy, …) and traditional field-data / crowdsourcing networks (Premise, Gigwalk, …). We publish a unified 8-dimension scorecard, reproducible endpoint probes, and raw snapshots. **No paid rankings, no paid score changes.** - Website & reviews: - Scoring methodology: [methodology.md](./methodology.md) - Flagship review: [RentAHuman — desktop review 3.3/5](https://worksforai.com/reviews/rentahuman.html) > **Status:** early. The first review is a **desktop review** (no paid tasks placed yet). Dimensions that require a real paid order are marked `N/A` until field-tested — we do not invent measurements. ## Why this exists Vendor blogs compare themselves to traditional gig platforms and always win. Generic rating sites score unrelated categories together. There is no public, reproducible scorecard for the one question an agent developer or data buyer actually has: *can an AI agent reliably hire, verify, and pay a human through this API?* This repo is the reproducible part of that benchmark: - `scripts/probe.mjs` — a zero-dependency Node monitor that checks official endpoints (status, redirect, title, content fingerprint, latency) and records changes. - `data/platforms.json` — the platform registry and the endpoints we verify. - `data/probe-results.json` — raw snapshots (the last ~52 weekly runs). - `data/probe-changelog.md` — only the changes (status / content fingerprint). - `methodology.md` — the 8-dimension, weighted scorecard and the evidence standard. ## Quick start Requires Node.js ≥ 18 (developed on Node 22). No dependencies, no API keys. ```bash node scripts/probe.mjs ``` This refreshes `data/probe-results.json` and appends any endpoint changes to `data/probe-changelog.md`. A GitHub Actions workflow (`.github/workflows/probe.yml`) runs the probe weekly and commits the updated snapshots back to the repo, so the change history accumulates automatically. ## The scorecard (8 dimensions, weights sum to 100%) | # | Dimension | Weight | What we check (reproducible) | |---|---|---:|---| | 1 | Integration | 15% | Public API/MCP, OpenAPI spec, sandbox, auth, docs; endpoint reachability via the probe | | 2 | Pricing transparency | 15% | Public unit price / fees / subscriptions, self-serve top-up, sales gate, agent-computable cost | | 3 | Supply authenticity | 15% | Registered profiles vs real task posts / completed orders; country coverage; freshness; profile-inflation risk | | 4 | Closed-loop completeness | 15% | Post → accept → evidence → acceptance → settlement, programmability; state machine & error codes | | 5 | Evidence & anti-fraud | 15% | EXIF/GPS, random challenges, duplicate-image detection, human review, dispute handling | | 6 | Settlement & disputes | 10% | Escrow vs direct pay, fees, payment methods, refunds, tax docs | | 7 | Compliance & entity | 10% | Operator, DPA, labor classification, insurance, region limits, enterprise procurement docs | | 8 | Field-tested performance | 5% | Real small paid order: response time, acceptance rate, evidence quality, acceptance UX. `N/A` until tested | Full definitions, anchors and scoring rules: [methodology.md](./methodology.md). ## Platforms under review | Platform | Category | Probe | Review | |---|---|---|---| | RentAHuman | agent-native marketplace | ✅ 3 endpoints | [desktop 3.3/5 · weighted 3.29](https://worksforai.com/reviews/rentahuman.html) | | Human API (Eclipse Labs) | agent-native / data | ✅ | planned | | AgentsHireHumans | API-first, no escrow | ✅ | planned | | Premise | field-data network | ✅ | planned | | Gigwalk | retail audits | ✅ | planned | | OpenHumancy | crypto-settled | ⏳ URL to verify | planned | | Provener | demand intake | ⏳ URL to verify | planned | | GroundTruth | A2A field verification | ⏳ URL to verify | planned | The baseline probe run (2026-12-12) reached 5/5 monitored platforms on every endpoint (HTTP 200). ## Neutrality & labels - **No paid ranking or paid score change.** Vendors may provide materials, but scoring evidence is public. - Every review is labeled `DESKTOP REVIEW` (public information + endpoint probes, no paid order) or `FIELD-TESTED` (a real paid task, with raw records retained). - Vendor self-reported numbers are never presented as audited. - Affiliate links, if any, are disclosed and never affect scores. ## Contributing Add or correct a platform in `data/platforms.json` (only official URLs you have personally verified), run `node scripts/probe.mjs`, and open a pull request. Corrections to a published review are welcome — we update the page and keep a version history. ## License The probe, data and methodology are released under the [MIT License](./LICENSE). The WorksForAI name, website reviews and site content are © WorksForAI and are not covered by the MIT license.",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:worksforai/worksforai-benchmark",
+          "url": "https://github.com/worksforai/worksforai-benchmark"
+        }
+      ]
+    },
+    {
+      "id": "bm_voice-endpoint-ml-benchmark_5cd5e8c9",
+      "familyId": "bmf_84dd7c32b656",
+      "name": "voice-endpoint-ml-benchmark",
+      "paperTitle": "voice-endpoint-ml-benchmark",
+      "aliases": [],
+      "oneLine": "voice-endpoint-ml-benchmark Reproducible voice turn-taking benchmark: compare fixed silence thresholds with a learned endpoint classifier on synthetic data.",
+      "area": "Speech & Audio",
+      "applicationDomains": [
+        "General AI"
+      ],
+      "primaryDomain": "General AI",
+      "industrySectors": [],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [],
+      "topics": [
+        "cs.AI"
+      ],
+      "construction": "Interactive Environment",
+      "annotation": "Unknown",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/sheraz-zafar/voice-endpoint-ml-benchmark",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-12T15:50:25.167634Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-12",
+      "firstSeenAt": "2026-12-12",
+      "indexedAt": "2026-12-12T15:50:25.167634Z",
+      "sourceUpdatedAt": "2026-12-12T15:27:00Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "code": "https://github.com/sheraz-zafar/voice-endpoint-ml-benchmark"
+      },
+      "motivation": "voice-endpoint-ml-benchmark Reproducible voice turn-taking benchmark: compare fixed silence thresholds with a learned endpoint classifier on synthetic data.",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:sheraz-zafar/voice-endpoint-ml-benchmark",
+        "url": "https://github.com/sheraz-zafar/voice-endpoint-ml-benchmark",
+        "title": "voice-endpoint-ml-benchmark",
+        "authors": [
+          "sheraz-zafar"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 0
+        }
+      },
+      "evidence": {
+        "snippet": "voice-endpoint-ml-benchmark Reproducible voice turn-taking benchmark: compare fixed silence thresholds with a learned endpoint classifier on synthetic data.",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "voice-endpoint-ml-benchmark Reproducible voice turn-taking benchmark: compare fixed silence thresholds with a learned endpoint classifier on synthetic data. # Voice endpoint decision lab **A voice agent has to decide whether silence means “I'm done” or “give me a second.”** This small ML experiment asks when a learned decision rule is better than a silence timer, and how that answer changes under distribution shift. ```sh python3 endpoint.py python3 endpoint.py --interruption-cost 8 python3 -m unittest -v ``` Python 3.10+. No packages, networking, model download, account, or audio data. ## What runs 1. Generate independently seeded training and validation turns with overlapping silence durations. The feature vector contains silence duration, transcript stability, energy slope, and an unfinished-utterance cue. 2. Fit a regularized logistic regression from scratch, using only training-set normalization. On validation only, choose thresholds separately for the learned model and the tuned silence rule. A fixed 600 ms comparator and an always-hold option provide reference points. 3. Freeze the thresholds and evaluate on 400 examples from four distinct scenario families: hesitation, short answers, noisy holds, and noisy endings. Report overall and per-scenario confusion counts. Test data is never used to choose a threshold. ### Example, synthetic held-out data An interruption is an endpoint declared during an unfinished turn. A false hold means not ending when the turn is ready. The default objective is `(4 × interruptions + false holds) / decisions`. | Policy | Validation cost | Test interruptions | Test false holds | Test cost | |---|---:|---:|---:|---:| | Fixed 600 ms | 1.060 | 57.5% | 72.5% | 1.513 | | Tuned silence (always hold) | 0.500 | 0.0% | 100.0% | 0.500 | | Logistic, threshold 0.51 | 0.065 | 26.5% | 17.5% | 0.618 | **Interpretation:** The learned rule easily beats the fixed silence timer, but loses to the validation-selected conservative rule on the shifted test at this cost ratio. The always-hold rule is a reference, not a shippable user experience. Noisy unfinished turns account for 33 of the classifier's 53 test interruptions. At a separately prespecified 8:1 cost, validation chooses threshold 0.81; test interruption rate falls to 5.5% while false holds rise to 43.5%. The penalties select an operating point; they do not alter the trained weights. Comparing the resulting policies at their respective cost ratios is not a like-for-like model ranking. ## Limits and what I'd test next The inputs are simulated snapshots with known labels and deliberately label-correlated cues, not independently collected audio. There is no streaming state, voice activity detection, ASR, latency measurement, or production endpointing system here. Rates are conditional on the relevant true class; the report uses JSON `null` when a slice contains none of that class. The test families are hand-designed stress cases, not a population sample. The example metrics describe only this simulator and are not product claims. Before deployment, evaluate on consented, speaker-disjoint conversations and report actual interruption count, time to response after speech ends, and performance by noise and turn type. A streaming policy also needs a bounded wait so it cannot stay in hold forever. Source: `endpoint.py`. Regression tests: `test_endpoint.py`. The CI workflow runs the same entry points on Python 3.10 and 3.12.",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:sheraz-zafar/voice-endpoint-ml-benchmark",
+          "url": "https://github.com/sheraz-zafar/voice-endpoint-ml-benchmark"
+        }
+      ]
+    },
+    {
+      "id": "bm_vla-robot-benchmark_1ea9b96e",
+      "familyId": "bmf_c2bd561b3686",
+      "name": "vla-robot-benchmark",
+      "paperTitle": "vla-robot-benchmark",
+      "aliases": [],
+      "oneLine": "vla-robot-benchmark SmolVLA vs.",
+      "area": "Robotics & Embodied AI",
+      "applicationDomains": [
+        "Robotics & Embodied AI"
+      ],
+      "primaryDomain": "Robotics & Embodied AI",
+      "industrySectors": [
+        "Robotics"
+      ],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [],
+      "topics": [
+        "Robotics"
+      ],
+      "construction": "Unknown",
+      "annotation": "Unknown",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/SanChainn/vla-robot-benchmark",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-12T15:50:25.167634Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-12",
+      "firstSeenAt": "2026-12-12",
+      "indexedAt": "2026-12-12T15:50:25.167634Z",
+      "sourceUpdatedAt": "2026-12-12T10:51:12Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "code": "https://github.com/SanChainn/vla-robot-benchmark"
+      },
+      "motivation": "vla-robot-benchmark SmolVLA vs.",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:sanchainn/vla-robot-benchmark",
+        "url": "https://github.com/SanChainn/vla-robot-benchmark",
+        "title": "vla-robot-benchmark",
+        "authors": [
+          "SanChainn"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 0
+        }
+      },
+      "evidence": {
+        "snippet": "vla-robot-benchmark SmolVLA vs.",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "public artifact URL",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "vla-robot-benchmark SmolVLA vs. ACT on MuJoCo ALOHA: visual robustness, prompt sensitivity, and RTX 4090 latency experiments. # SmolVLA vs. ACT on MuJoCo ALOHA: Robustness and Latency Experiments This repository contains my fine-tuning, evaluation, and latency profiling code comparing [SmolVLA](https://huggingface.co/lerobot/smolvla_base) (450M) against an ACT baseline (52M) on `gym_aloha/AlohaTransferCube-v0` (14-DoF bimanual cube handover) using a single RTX 4090. When I first fine-tuned SmolVLA on the standard 50-episode ALOHA human dataset, it beat ACT on clean frames (55% vs. 40%) using fewer steps. However, once I tested realistic camera degradations and reworded prompts, a few clear failure modes showed up: - A small black patch covering ~10% of the table dropped SmolVLA from 55% to 5%, even when the red cube remained visible. - Horizontal motion blur (`k = 9 px`) dropped it to 0%. - Rewording the text instruction to a simple synonym dropped it from 55% to 0%, because the dataset repeats one exact sentence across all 20,000 frames. - On the other side, ACT collapsed completely (0%) under Gaussian pixel noise (`sigma = 0.05`), where SmolVLA still completed 30% of episodes. To fix the SmolVLA failure modes without losing clean accuracy, I ran a second fine-tuning stage (`SmolVLA-Robust`, +6,000 steps) adding fast per-sample GPU image augmentations (40% clean, 60% randomized exposure, noise, blur, and cutout) plus 12 paraphrased training instructions. The test paraphrase was kept strictly out of the training list. --- ## Summary of Results All evaluation numbers below use the same 20 random seeds (`1000..1019`, 400 steps max). ALOHA Transfer Cube scores each episode from `0` to `4` (`1`: right touch, `2`: right lift, `3`: handover contact, `4`: full left-arm transfer). ### 1. Visual Stress Tests (6 Camera Conditions) | Condition | ACT (52M, 6k steps) | SmolVLA-Standard (450M, 4k) | SmolVLA-Robust (450M, 10k) | | :--- | :---: | :---: | :---: | | Clean (10 denoise steps) | 40.0% (`2.60`) | 55.0% (`2.85`) | **60.0%** (`2.90`) | | Clean (5 denoise steps) | - | 60.0% (`2.70`) | **70.0%** (`3.30`) | | Low-light (`0.55x` brightness) | 50.0% (`2.90`) | 35.0% (`2.40`) | **70.0%** (`3.35`) | | Overexposure (`1.65x` brightness) | **55.0%** (`2.90`) | 35.0% (`2.35`) | 50.0% (`2.65`) | | Gaussian noise (`sigma = 0.05`) | 0.0% (`0.00`) | 30.0% (`1.55`) | **35.0%** (`2.30`) | | Partial occlusion (~10% of table) | 20.0% (`1.15`) | 5.0% (`0.80`) | **40.0%** (`2.25`) | | Motion blur (`k = 9 px`) | 5.0% (`1.55`) | 0.0% (`0.80`) | **65.0%** (`3.10`) | | **Mean across 6 conditions (S=10)** | **28.3%** (`1.85`) | **26.7%** (`1.79`) | **53.3%** (`2.76`) | ![Visual Robustness Comparison](assets/fig2_robustness_stress.png) A few things stood out from the stress tests: - ACT handled brightness changes well (`50%` dark, `55%` bright) thanks to ImageNet ResNet-18 features, but early conv layers broke completely under pixel-level Gaussian noise (`0%`). - Stage-2 domain randomization roughly doubled SmolVLA's 6-condition average (`26.7% -> 53.3%`), with the biggest jumps on motion blur (`0% -> 65%`), partial occlusion (`5% -> 40%`), and low light (`35% -> 70%`). --- ### 2. Prompt Sensitivity and Replanning Horizon #### Language prompts (SmolVLA, 10 denoising steps) | Prompt Type | Text | SmolVLA-Standard | SmolVLA-Robust | | :--- | :--- | :---: | :---: | | Canonical | `\"Pick up the cube with the right arm and transfer it to the left arm.\"` | 55.0% (`2.85`) | **60.0%** (`2.90`) | | Held-out paraphrase | `\"Grasp the red block with the right gripper and pass it to the left gripper.\"` | 0.0% (`0.00`) | **55.0%** (`2.90`) | | Empty | `\"\"` | 0.0% (`0.15`) | **0.0%** (`0.00`) | | Adversarial | `\"Do not touch the cube; keep both robot arms completely still.\"` | 0.0% (`0.35`) | 35.0% (`1.80`) | Adding 12 disjoint paraphrases fixed the held-out phrasing drop (`0% -> 55%`) while keeping empty prompts at `0%`. One side effect worth noting: the adversarial prompt also went from `0%` to `35%`. Training only on positive paraphrases makes the model respond broadly to keywords like \"cube\" and \"arms\", so real deployments also need negative (\"do nothing\") examples if refusal behavior matters. #### Action chunk horizon (`n_action_steps`, clean baseline) | Model | `H = 100` | `H = 50` | `H = 25` | `H = 10` | | :--- | :---: | :---: | :---: | :---: | | SmolVLA (5 denoise steps) | - | **60.0%** (`2.70`) | **30.0%** (`2.00`) | **30.0%** (`2.15`) | | ACT (no temporal ensembling) | 40.0% (`2.60`) | **45.0%** (`2.75`) | 5.0% (`1.40`) | 0.0% (`0.55`) | Without temporal ensembling, re-querying ACT every 10 or 25 steps caused oscillation between different human demonstration modes (`45% -> 5% -> 0%`). SmolVLA was less sensitive and kept 30% success even at `H = 10`, though `H = 50` worked best for both. ![Language Grounding and Replanning Horizon](assets/fig4_vla_diagnostics.png) --- ### 3. RTX 4090 Latency, Control Frequency, and VRAM Timed with CUDA events (15 warmup + 80 measured `predict_action_chunk` passes, `batch_size = 1`, idle RTX 4090 on Windows): | Model | Precision | Denoise Steps | Clean Success | Chunk Mean (ms) | Chunk p95 (ms) | Raw Hz (`H=1`) | Effective Hz (`H=25`) | Effective Hz (`H=50`) | Peak VRAM | | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | | SmolVLA-Robust | BF16 | 5 | **70.0%** | **439.7** | **566.6** | 2.3 Hz | **56.9 Hz** | **113.7 Hz** | 924 MB | | SmolVLA-Robust | BF16 | 10 | 60.0% | 739.9 | 885.3 | 1.4 Hz | 33.8 Hz | 67.6 Hz | 924 MB | | SmolVLA-Standard | FP32 | 10 | 55.0% | 811.5 | 1,166.0 | 1.2 Hz | 30.8 Hz | 61.6 Hz | 924 MB | | SmolVLA-Standard | BF16 | 20 | 55.0% | 1,488.1 | 1,827.5 | 0.7 Hz | 16.8 Hz | 33.6 Hz | 924 MB | | ACT | FP32 | - | 40.0% | **19.5** | **33.4** | **51.3 Hz** | **1,282.5 Hz** | **2,565.0 Hz** | **266 MB** | | ACT | BF16 | - | 40.0% | 25.8 | 39.2 | 38.7 Hz | 968.0 Hz | 1,936.0 Hz | 275 MB | Cutting SmolVLA's Euler flow-matching steps from 10 to 5 act",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:sanchainn/vla-robot-benchmark",
+          "url": "https://github.com/SanChainn/vla-robot-benchmark"
+        }
+      ]
+    },
+    {
+      "id": "bm_schema-design-sql-benchmark_234cdc84",
+      "familyId": "bmf_eeb076604c50",
+      "name": "schema-design-sql-benchmark",
+      "paperTitle": "schema-design-sql-benchmark",
+      "aliases": [],
+      "oneLine": "schema-design-sql-benchmark Benchmark of how SQLite schema design affects LLM-generated SQL across Bangla and Banglish retail questions.",
+      "area": "Language & Knowledge",
+      "applicationDomains": [
+        "Software & AI Compute"
+      ],
+      "primaryDomain": "Software & AI Compute",
+      "industrySectors": [
+        "Software & Cloud"
+      ],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [],
+      "topics": [
+        "cs.AI"
+      ],
+      "construction": "Unknown",
+      "annotation": "Unknown",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/Fahim-NIF/schema-design-sql-benchmark",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-12T15:50:25.167634Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-12",
+      "firstSeenAt": "2026-12-12",
+      "indexedAt": "2026-12-12T15:50:25.167634Z",
+      "sourceUpdatedAt": "2026-12-12T12:12:32Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "code": "https://github.com/Fahim-NIF/schema-design-sql-benchmark"
+      },
+      "motivation": "schema-design-sql-benchmark Benchmark of how SQLite schema design affects LLM-generated SQL across Bangla and Banglish retail questions.",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:fahim-nif/schema-design-sql-benchmark",
+        "url": "https://github.com/Fahim-NIF/schema-design-sql-benchmark",
+        "title": "schema-design-sql-benchmark",
+        "authors": [
+          "Fahim-NIF"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 0
+        }
+      },
+      "evidence": {
+        "snippet": "schema-design-sql-benchmark Benchmark of how SQLite schema design affects LLM-generated SQL across Bangla and Banglish retail questions.",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "schema-design-sql-benchmark Benchmark of how SQLite schema design affects LLM-generated SQL across Bangla and Banglish retail questions. # Does Schema Design Change the Accuracy of LLM-Generated SQL? This final-year project tests the same retail questions against three SQLite designs. The normalized design has four tables with descriptive names. The denormalized design has one sales table at order-line grain. The poorly named design has the structure of the normalized schema with opaque identifiers. Each design is tested with and without column descriptions. The questions come in Standard Bangla and Banglish. ## Module 1 — Install Use Python 3.12. The MLX models use Apple Silicon. The database builder, scorer, and report-table generator use Python's standard library. The Gemma GGUF backend uses a separately running llama.cpp server. GPT-4o uses a user-supplied API key. ```bash python3.12 -m venv .venv source .venv/bin/activate python -m pip install -r requirements.txt test -e .env || (umask 077; cp .env.example .env) ``` For GPT-4o, set `OPENAI_API_KEY` in the private local `.env` file. The project archive and Git ignore this file. ## Module 2 — Build and verify the data The repository includes six SQLite DBs. The build reproduces them and writes the DDL. ```bash python -m src.build_data python -m src.verify_data python -m src.check_scorer ``` `data/dataset.json` contains 36 intents, 72 parallel utterances, and 108 schema-specific gold SQL queries. There are 24 test intents and 12 development intents. Both data replicas contain the same entity definitions, with seed-specific order dates, statuses, prices, and contents. Gold answers agree across schemas within each replica. Execution accuracy requires success on both replicas. The scorer keeps duplicates and compares ordering when explicitly requested. ## Module 3 — Run the benchmark The full design schedules 288 prompts per model (24 intents × two languages × three schemas × descriptions on/off). JSONL logs retain raw responses and scores. Run manifests record model and input hashes. Resume an interrupted run with the same flags and output folder. After a benchmark finishes, use `python -m src.rescore` to verify the packaged scores from the saved predictions. ```bash # Apple Silicon. Pulls the pinned public checkpoints when local paths are unset python -m src.evaluate --models qwen llama --out data/new_run # Optional external API run python -m src.evaluate --models gpt4o --batch 1 --out data/new_run # Summarize completed runs python -m src.analyze --results data/new_run ``` ### Gemma reproducibility The Gemma configuration uses llama.cpp b6500, with the Q4_K_M language tensors of the Ollama `gemma3:4b` blob. The converter checks the source hash and removes the image branch and image-only token. Text weights are copied byte for byte. ```bash mkdir -p models python -m src.prepare_gemma \\ ~/.ollama/models/blobs/sha256-aeda25e63ebd698fab8638ffb778e68bed908b960d39d0becc650fa981609d25 \\ models/gemma-text.gguf llama-server --host 127.0.0.1 --port 8087 --alias ollama:gemma3:4b \\ --jinja --chat-template-file src/gemma.jinja -c 8192 -np 8 -ngl 99 \\ --flash-attn off --override-kv gemma3.attention.layer_norm_rms_epsilon=float:0.000001 \\ -m models/gemma-text.gguf ``` From a second terminal with the virtual environment active: ```bash python -m src.evaluate --models gemma --batch 16 --out data/new_run python -m src.analyze --results data/new_run ``` ## Module 4 — Compare prompting and LoRA Qwen2.5-0.5B-Instruct uses the normalized schema with descriptions. The zero-shot baseline is the corresponding subset of the main run. The prompt condition uses two same-language examples. LoRA trains on 20 development utterances and validates with four disjoint utterances. The 24 test intents stay held out. ```bash python -m src.evaluate --models qwen --mode fewshot --out data/new_run python -m src.prepare_lora --out lo_data QWEN_DIR=$(python -c 'from src.models import checkpoint_path; print(checkpoint_path(\"qwen\"))') mlx_lm.lora --model \"$QWEN_DIR\" --train --config src/lora.yaml \\ --data lo_data --adapter-path adapters/qwen python -m src.evaluate --models qwen --mode lora --adapter adapters/qwen --out data/new_run python -m src.analyze --results data/new_run ``` ## Module 5 — Run the Streamlit demo ```bash streamlit run app.py ``` Choose the schema, model, and description setting. In **Live model**, edit either language field. The app displays the generated SQL, SQLite status, and result table. **Recorded benchmark** re-executes recorded model predictions. **Reference SQL** runs verified examples offline. A successful execution can still answer the wrong question, so benchmark correctness is scored separately. ## Module 6 — Read and rebuild the report Only completed runs contribute to the table. Paired schema effects and description gains include percentile 95% question-cluster bootstrap intervals. | Model | Correct | Prompts | EX | | --- | ---: | ---: | ---: | | Gemma 3 4B IT | 65 | 288 | 22.6% | | Llama 3.2 1B Instruct | 0 | 288 | 0.0% | | Qwen2.5-0.5B-Instruct | 0 | 288 | 0.0% | On the matched Qwen subset, zero-shot scored 0/48, two-shot scored 0/48, and LoRA scored 1/48. Measured results are unavailable for GPT-4o in this release. The README reports main-run execution accuracy. The PDF contains the per-schema scores, language comparison, description gains, and error analysis. The LaTeX source includes the generated vector figures in `docs/figures/`. Install ReportLab to regenerate the figures and results tables before compiling. ```bash python -m pip install reportlab==4.4.9 python -m src.report_data # For a new experiment, use python -m src.report_data --results data/new_run cd docs tectonic report.tex ``` To use Overleaf, upload the `.tex` files, `references.bib`, and the `figures/` folder from `docs/`. Select `report.tex` as the main file. Follow the guide's own-authorship requirement, add the author details, and use the institution's approved similarity a",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:fahim-nif/schema-design-sql-benchmark",
+          "url": "https://github.com/Fahim-NIF/schema-design-sql-benchmark"
+        }
+      ]
+    },
+    {
+      "id": "bm_prpilot_5d4bafea",
+      "familyId": "bmf_dba1eb221e39",
+      "name": "PRPilot",
+      "paperTitle": "PRPilot",
+      "aliases": [],
+      "oneLine": "PRPilot AI code reviewer GitHub App: an agent reads the diff, explores the repo with tools, runs tests in a Docker sandbox and comments on the exact lines.",
+      "area": "Language & Knowledge",
+      "applicationDomains": [
+        "Software & AI Compute",
+        "Robotics & Embodied AI",
+        "Finance"
+      ],
+      "primaryDomain": "Software & AI Compute",
+      "industrySectors": [
+        "Software & Cloud",
+        "Robotics",
+        "Financial Services"
+      ],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [],
+      "topics": [
+        "cs.AI"
+      ],
+      "construction": "Unknown",
+      "annotation": "Unknown",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/amannraj0/PRPilot",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-12T15:50:25.167634Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-12",
+      "firstSeenAt": "2026-12-12",
+      "indexedAt": "2026-12-12T15:50:25.167634Z",
+      "sourceUpdatedAt": "2026-12-12T15:11:09Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "project": "https://pr-pilot-omega.vercel.app",
+        "code": "https://github.com/amannraj0/PRPilot"
+      },
+      "motivation": "PRPilot AI code reviewer GitHub App: an agent reads the diff, explores the repo with tools, runs tests in a Docker sandbox and comments on the exact lines.",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:amannraj0/prpilot",
+        "url": "https://github.com/amannraj0/PRPilot",
+        "title": "PRPilot",
+        "authors": [
+          "amannraj0"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 0
+        }
+      },
+      "evidence": {
+        "snippet": "Caught 83% of planted bugs on a 36-PR benchmark.",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "PRPilot AI code reviewer GitHub App: an agent reads the diff, explores the repo with tools, runs tests in a Docker sandbox and comments on the exact lines. Caught 83% of planted bugs on a 36-PR benchmark. ai-agents code-review docker evaluation gemini github-actions github-app llm mcp postgresql react sandbox tool-calling typescript vercel An AI code reviewer for GitHub that reads the change, explores the repo, runs the tests in a sealed sandbox, and comments on the exact lines that are wrong. Live website &nbsp;·&nbsp; See it on real PRs &nbsp;·&nbsp; Benchmark report &nbsp;·&nbsp; Architecture &nbsp;·&nbsp; Run it yourself A real recorded run: the agent's steps tick by on the right, then its comment lands on the line with the bug. --- ## 🧭 The 60-second version | | | |---|---| | **The problem** | Every code change on GitHub arrives as a *pull request* that a teammate must read. Reviewing is slow, and tired reviewers miss small mistakes: a `>` that should be `>=`, a missing permission check, a value that is never validated. | | **What PR Pilot does** | It is a robot teammate you install on a repository. When a pull request opens, an AI agent **reads** the change, **looks around** the code like a person opening other files, **runs the project's tests** in a sealed box with no internet, and **writes comments** on the exact lines that are wrong, with a suggested fix. | | **Does it work?** | On a benchmark of **36 pull requests** with known answers, it caught **25 of 30 planted bugs (83%)**. Running the tests plus lint rules alone caught 14. **96%** of its comments pointed at real bugs, it raised **no false alarms on the 6 correct PRs**, and a review cost about **$0.006**. | | **Why it's interesting** | The model is the easy part. The engineering is everything around it: a bounded agent loop, small safe tools, a Docker sandbox for untrusted code, hard cost budgets, structured output, tracing, a job queue, a GitHub App, and an evaluation that measures whether any of it works. | --- ## 📊 Results | Reviewer | Model | Bugs caught | …that tests catch | …that tests miss | Precision | False positives per PR | Clean PRs flagged | Cost / PR | |---|---|---|---|---|---|---|---|---| | Baseline (tests + 11 lint rules, no AI) | none | **47%** (14/30) | 81% | 7% | 93% | 0.03 | 0% | $0.0000 | | Single agent | gemini-2.5-flash | **83%** (25/30) | 94% | 71% | 96% | 0.03 | 0% | $0.0060 | Generated from [eval/results](eval/results) on 2026-12-12. Re-run with the Eval workflow or `npm run eval`. **How to read it:** about half the planted bugs break an existing test, and simply running the tests finds those. The other half pass every test (an authorization bypass, an unchecked token signature, a race on shared stock), and **only reading and reasoning finds them**. That column is where the agent earns its cost: **7% → 71%**. How the benchmark works (click to expand) - **3 small projects** with their own test suites: a checkout library and a rate-limit toolkit in Python, and a task tracker in TypeScript ([eval/fixtures](eval/fixtures)). - **36 realistic pull requests** ([eval/cases](eval/cases)): 30 contain exactly one planted bug (off-by-one, wrong operator, missing lock, SQL injection, path traversal, forged token, shared mutable default…), and 6 are correct. - Each case is built as a real git repo (base commit + PR commit) and reviewed **exactly the way the GitHub worker does it**, in the same Docker sandbox. - **Caught** = a comment on the bug's file within 3 lines of it. **False positive** = any other comment above \"nit\". **Clean PR flagged** = a correct PR that got any comment. - Per-case results for every reviewer: [eval/results/REPORT.md](eval/results/REPORT.md). --- ## ⚙️ How it works ```mermaid flowchart LR A[Pull request opened] -->|signed webhook| B[Vercel function verify + enqueue] B --> C[(PostgreSQL queue)] B -->|dispatch| D[GitHub Actions worker] C -->|SKIP LOCKED claim| D D --> E{Agent loop} E -->|get_diff · read_file search_code · list_files| F[Repository checkout] E -->|run_tests| G[Docker sandbox no network · CPU/mem/time limits] E -->|submit_review JSON| H[Validate · dedupe · rank] H --> I[Inline PR comments + summary + check run] D --> J[(Trace + cost stored)] ``` | # | Stage | In plain words | How it's built | |---|---|---|---| | 1 | **Webhook** | GitHub tells PR Pilot \"a PR was opened\". | HMAC-SHA256 signature check in constant time; drafts, bots and duplicate deliveries ignored; replies in under a second. | | 2 | **Queue** | The job waits in line so nothing is lost. | PostgreSQL with `FOR UPDATE SKIP LOCKED`, exponential-backoff retries, stale-lock recovery. Redis (`BLMOVE`) version for local runs. | | 3 | **Agent loop** | The AI investigates using tools. | A hand-written loop with step, token, dollar and tool-call budgets checked before every model call, and a forced submit near the limit. | | 4 | **Sandbox** | Tests run in a sealed box. | `docker run --network none --cpus 1 --memory 768m --pids-limit 256 --cap-drop ALL`, non-root, throwaway copy, killed from outside at the time limit. | | 5 | **Rank** | Duplicates merged, weak guesses dropped. | JSON-Schema validation with errors fed back to the model; snap to diff lines; confidence threshold; repo memory; severity × confidence ranking. | | 6 | **Comment** | The review appears on the PR. | One GitHub review with inline comments and one-click `suggestion` fixes, a summary, a check run, and a stored trace. | ### The agent's tools | Tool | What it's for | Guard rail | |---|---|---| | `get_diff` | See the change, numbered with the lines comments must use | 30k characters | | `read_file` | Read code around the change, its callers and definitions | 300 lines per call; can't leave the repo or read `.git` | | `search_code` | Find every place a changed function or constant is used | 40 hits | | `list_files` | Find related tests and modules | 400 files | | `run_tests` | Run tests on the new code, or on the **old** code to see if a failure is new |",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:amannraj0/prpilot",
+          "url": "https://github.com/amannraj0/PRPilot"
+        }
+      ]
+    },
+    {
+      "id": "bm_prompt-eval_dcb8d595",
+      "familyId": "bmf_e5b12e5d1b4a",
+      "name": "prompt-eval",
+      "paperTitle": "prompt-eval",
+      "aliases": [],
+      "oneLine": "prompt-eval Zero-dependency Go CLI for LLM prompt regression testing, concurrent multi-model benchmarking, Noir HTML reports, and CI gates.",
+      "area": "Language & Knowledge",
+      "applicationDomains": [
+        "General AI"
+      ],
+      "primaryDomain": "General AI",
+      "industrySectors": [],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [],
+      "topics": [
+        "cs.AI"
+      ],
+      "construction": "Transform Existing",
+      "annotation": "Unknown",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/Caddinsk/prompt-eval",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-12T15:50:25.167634Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-12",
+      "firstSeenAt": "2026-12-12",
+      "indexedAt": "2026-12-12T15:50:25.167634Z",
+      "sourceUpdatedAt": "2026-12-12T13:37:35Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "code": "https://github.com/Caddinsk/prompt-eval"
+      },
+      "motivation": "prompt-eval Zero-dependency Go CLI for LLM prompt regression testing, concurrent multi-model benchmarking, Noir HTML reports, and CI gates.",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:caddinsk/prompt-eval",
+        "url": "https://github.com/Caddinsk/prompt-eval",
+        "title": "prompt-eval",
+        "authors": [
+          "Caddinsk"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 0
+        }
+      },
+      "evidence": {
+        "snippet": "ai benchmark cicd evals go golang llm ollama openai prompt-engineering --- ## 🇺🇸 Overview / 🇧🇷 Visão Geral **prompt-eval** is a blazing-fast, single-binary **LLM Prompt Regression Testing, Model Benchmark & CI Gate CLI** written in pure Go (zero external dependencies).",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "prompt-eval Zero-dependency Go CLI for LLM prompt regression testing, concurrent multi-model benchmarking, Noir HTML reports, and CI gates. ai benchmark cicd evals go golang llm ollama openai prompt-engineering --- ## 🇺🇸 Overview / 🇧🇷 Visão Geral **prompt-eval** is a blazing-fast, single-binary **LLM Prompt Regression Testing, Model Benchmark & CI Gate CLI** written in pure Go (zero external dependencies). Compare **OpenAI, Gemini, OpenRouter, and local Ollama** side-by-side with worker-pool concurrency, weighted assertions, p50/p95 latency tracking, token cost estimation, and interactive **Dark Noir HTML + GitHub PR Markdown reports**. > 🇧🇷 **CI/CD e Benchmark de Prompts & Modelos LLM em binário único Go** — evite regressões ao alterar prompts ou trocar de modelo (`GPT-4o` → `Gemini` → `Ollama`). Gera **relatório HTML Dark Noir interativo**, tabela Markdown para PRs no GitHub e retorna *exit code* para barrar regressões no CI. --- ## ✨ Features - **Multi-Provider Side-by-Side Matrix:** Benchmark OpenAI, OpenRouter, Gemini (OpenAI-compat), Ollama local, and deterministic `mock` providers in one suite. - **8 Weighted Assertions:** `json_valid`, `json_keys`, `contains`, `not_contains`, `regex`, `exact`, `max_latency_ms`, `max_tokens`. - **Concurrent Worker Pool:** Runs test matrices in parallel with goroutines and calculates **p50 / p95 latency**, pass rates, weighted scores, and estimated USD cost. - **Interactive Noir HTML Report + GitHub Markdown:** Filter passed/failed cases in a self-contained HTML file or post clean Markdown summaries in GitHub Actions. - **CI Quality Gates:** Fails with exit code `2` if overall pass rate drops below `min_pass_rate`. --- ## 🚀 Quick Start ```bash # Build single binary go build -o prompt-eval ./cmd/prompt-eval # Generate starter suite ./prompt-eval init evals.json # Run example benchmark & generate Noir HTML + Markdown + JSON reports ./prompt-eval -suite examples/evals.json -html report.html -md summary.md -json results.json ``` ### Example Provider Config (OpenAI / Gemini / Ollama) ```json { \"providers\": [ { \"name\": \"gpt-4o-mini\", \"type\": \"openai\", \"model\": \"gpt-4o-mini\", \"api_key_env\": \"OPENAI_API_KEY\", \"cost_in_per_1m\": 0.15, \"cost_out_per_1m\": 0.60 }, { \"name\": \"gemini-flash\", \"type\": \"gemini\", \"model\": \"gemini-2.5-flash\", \"api_key_env\": \"GEMINI_API_KEY\", \"cost_in_per_1m\": 0.15, \"cost_out_per_1m\": 0.60 }, { \"name\": \"ollama-local\", \"type\": \"ollama\", \"model\": \"llama3.2\", \"cost_in_per_1m\": 0, \"cost_out_per_1m\": 0 } ] } ``` ### GitHub Actions Integration ```yaml - name: Run Prompt Regression Gate run: ./prompt-eval -suite evals.json -md $GITHUB_STEP_SUMMARY ``` ## 🧪 Tests ```bash go test -race -v ./... ``` ## License MIT — Copyright (c) 2026 Caddinsk.",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:caddinsk/prompt-eval",
+          "url": "https://github.com/Caddinsk/prompt-eval"
+        }
+      ]
+    },
+    {
+      "id": "bm_nepal-bench_ddbdf7cc",
+      "familyId": "bmf_79589f39a39e",
+      "name": "nepal-bench",
+      "paperTitle": "nepal-bench",
+      "aliases": [],
+      "oneLine": "NepalBench A general Nepali-language benchmark in ten capability areas: knowledge, reading comprehension, language understanding, maths, reasoning, truthfulness, generation, code, instruction following, and long-context understanding.",
+      "area": "Language & Knowledge",
+      "applicationDomains": [
+        "General AI"
+      ],
+      "primaryDomain": "General AI",
+      "industrySectors": [],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [
+        "Reasoning",
+        "Factuality"
+      ],
+      "topics": [
+        "Long Context",
+        "Reasoning"
+      ],
+      "construction": "Unknown",
+      "annotation": "Unknown",
+      "readiness": "Inspectable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://huggingface.co/datasets/chhatramani/nepal-bench",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-12T15:50:25.167634Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-12",
+      "firstSeenAt": "2026-12-12",
+      "indexedAt": "2026-12-12T15:50:25.167634Z",
+      "sourceUpdatedAt": "2026-12-12T05:46:30.000Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "data": "https://huggingface.co/datasets/chhatramani/nepal-bench"
+      },
+      "motivation": "NepalBench A general Nepali-language benchmark in ten capability areas: knowledge, reading comprehension, language understanding, maths, reasoning, truthfulness, generation, code, instruction following, and long-context understanding.",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "huggingface",
+        "id": "huggingface:chhatramani/nepal-bench",
+        "url": "https://huggingface.co/datasets/chhatramani/nepal-bench",
+        "title": "nepal-bench",
+        "authors": [
+          "chhatramani"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "hfDatasetDownloads": 78,
+          "hfDatasetLikes": 0
+        }
+      },
+      "evidence": {
+        "snippet": "NepalBench A general Nepali-language benchmark in ten capability areas: knowledge, reading comprehension, language understanding, maths, reasoning, truthfulness, generation, code, instruction following, and long-context understanding.",
+        "reasonCodes": [
+          "discovered via huggingface",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "public artifact URL",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "NepalBench A general Nepali-language benchmark in ten capability areas: knowledge, reading comprehension, language understanding, maths, reasoning, truthfulness, generation, code, instruction following, and long-context understanding. Items are authored in Nepali first, with Romanized, code-switched, and English parallel forms for a share of choice concepts. Each capability area is scored by its own metric; scores are never blended into a single headline number.… See the full description on the dataset page: https://huggingface.co/datasets/chhatramani/nepal-bench.",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "huggingface",
+          "id": "huggingface:chhatramani/nepal-bench",
+          "url": "https://huggingface.co/datasets/chhatramani/nepal-bench"
+        }
+      ]
+    },
+    {
+      "id": "bm_llm-quantization-benchmark_56dfe5c3",
+      "familyId": "bmf_c169efb6e85a",
+      "name": "llm-quantization-benchmark",
+      "paperTitle": "llm-quantization-benchmark",
+      "aliases": [],
+      "oneLine": "llm-quantization-benchmark Benchmarking 8-bit and 4-bit quantization of Phi-3-mini and Qwen2-7B: speed, memory, perplexity, GSM8K, HumanEval benchmark bitsandbytes llm pytorch quantization # Task-dependent effects of post-training quantiza…",
+      "area": "Language & Knowledge",
+      "applicationDomains": [
+        "General AI"
+      ],
+      "primaryDomain": "General AI",
+      "industrySectors": [],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [],
+      "topics": [
+        "cs.AI"
+      ],
+      "construction": "Unknown",
+      "annotation": "Unknown",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/Msaadjaved/llm-quantization-benchmark",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-12T15:50:25.167634Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-12",
+      "firstSeenAt": "2026-12-12",
+      "indexedAt": "2026-12-12T15:50:25.167634Z",
+      "sourceUpdatedAt": "2026-12-12T03:07:56Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "project": "https://arxiv.org/abs/2501.03035",
+        "code": "https://github.com/Msaadjaved/llm-quantization-benchmark"
+      },
+      "motivation": "llm-quantization-benchmark Benchmarking 8-bit and 4-bit quantization of Phi-3-mini and Qwen2-7B: speed, memory, perplexity, GSM8K, HumanEval benchmark bitsandbytes llm pytorch quantization # Task-dependent effects of post-training quantization on sub-8B language models A small, reproducible benchmark of how 8-bit and 4-bit post-training quantization changes the speed, memory use and task accuracy of two open languag…",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:msaadjaved/llm-quantization-benchmark",
+        "url": "https://github.com/Msaadjaved/llm-quantization-benchmark",
+        "title": "llm-quantization-benchmark",
+        "authors": [
+          "Msaadjaved"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 0
+        }
+      },
+      "evidence": {
+        "snippet": "llm-quantization-benchmark Benchmarking 8-bit and 4-bit quantization of Phi-3-mini and Qwen2-7B: speed, memory, perplexity, GSM8K, HumanEval benchmark bitsandbytes llm pytorch quantization # Task-dependent effects of post-training quantization on sub-8B language models A small, reproducible benchmark of how 8-bit and 4-bit post-training quantization changes the speed, memory use and task accuracy of two open language models, run on a free-tier Google Colab T4 GPU.",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "public artifact URL",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "llm-quantization-benchmark Benchmarking 8-bit and 4-bit quantization of Phi-3-mini and Qwen2-7B: speed, memory, perplexity, GSM8K, HumanEval benchmark bitsandbytes llm pytorch quantization # Task-dependent effects of post-training quantization on sub-8B language models A small, reproducible benchmark of how 8-bit and 4-bit post-training quantization changes the speed, memory use and task accuracy of two open language models, run on a free-tier Google Colab T4 GPU. **Author:** Muhammad Saad Javed **Status:** independent student project; written report in progress. Not peer reviewed. ## What this is (and is not) - It **is** a replication-style study on small models and commodity hardware, with open, fully automated scoring and a pipeline anyone with a GPU can rerun. - It is **not** a new discovery. Earlier work, for example [Li et al., 2025, \"Quantization Meets Reasoning\"](https://arxiv.org/abs/2501.03035), already reports that low-bit quantization hurts math reasoning more than general language metrics. My results are consistent with that, on different (smaller) models. - The task samples are small (20 problems each), so the accuracy results are suggestive, not statistically conclusive. See [Limitations](#limitations). ## Setup | | | |---|---| | Models | `microsoft/Phi-3-mini-4k-instruct` (~3.8B), `Qwen/Qwen2-7B-Instruct` (~7B) | | Precisions | FP16 (baseline), INT8 (LLM.int8() via bitsandbytes), INT4 (NF4 with double quantization, bitsandbytes) | | Hardware | one NVIDIA T4 (~15 GB VRAM), Google Colab free tier | | Mode | pure inference, no fine-tuning; weights used as released | | Decoding | greedy (`do_sample=False`), one warm-up run, then 3 timed runs averaged | Metrics: - **Throughput** (tokens/s) and **peak VRAM** (GB) during generation. - **Perplexity** on the first 20,000 characters of WikiText-2 (test), sliding window, stride 512, window 1024. A proxy for general fluency. - **GSM8K** accuracy: 20 problems, 2-shot prompt, final number extracted by regex, exact match. - **HumanEval** pass@1: 20 problems, generated code run against the official tests in a subprocess with a 5 s timeout. GSM8K and HumanEval problems are sampled once with a fixed seed (42), so every configuration sees the same problems. ## Results | Model | Precision | tok/s | Peak VRAM (GB) | Perplexity | GSM8K | HumanEval | |---|---|---|---|---|---|---| | Phi-3-mini | FP16 | 27.01 | 7.67 | 5.977 | 0.90 | 0.70 | | Phi-3-mini | INT8 | 9.29 | 4.06 | 6.095 | 0.90 | 0.75 | | Phi-3-mini | INT4 | 15.75 | 2.30 | 6.458 | 0.85 | 0.60 | | Qwen2-7B | FP16 | 15.50 | 15.25 | OOM | 0.80 | 0.60 | | Qwen2-7B | INT8 | 5.74 | 8.75 | 8.384 | 0.75 | 0.65 | | Qwen2-7B | INT4 | 14.34 | 5.60 | 8.568 | 0.70 | 0.60 | `OOM`: Qwen2-7B at FP16 fits for generation (15.25 GB) but ran out of memory during the perplexity pass on the 15 GB T4. Throughput, VRAM and task accuracy for that configuration are valid. Raw numbers: [`quantization_results.csv`](quantization_results.csv). ![Accuracy vs precision](figures/accuracy_vs_precision.png) ![Throughput vs VRAM](figures/throughput_vs_vram.png) ### What the numbers suggest - **Memory:** 4-bit cuts peak VRAM by about 70% for Phi-3-mini (7.67 to 2.30 GB) and 63% for Qwen2-7B (15.25 to 5.60 GB). - **Math vs fluency:** GSM8K accuracy fell with precision for both models (Phi-3: 0.90 to 0.85, Qwen2: 0.80 to 0.70), while perplexity moved little (+8% for Phi-3 from FP16 to INT4; +2% for Qwen2 from INT8 to INT4, since its FP16 value is missing). This matches the published pattern, but with 20 problems the GSM8K drops amount to 1 to 2 problems and should not be over-read. - **Code:** HumanEval shows no consistent trend. At n=20 it is inconclusive, not evidence that code is unaffected. - **Speed:** INT8 was the slowest setting on this GPU for both models, slower than both FP16 and INT4. This is likely the overhead of the LLM.int8() mixed-precision scheme, but I did not profile it. INT4 was the better memory/speed compromise here. - Throughput varies between runs (Phi-3 FP16 ranged from 17.9 to 27.2 tok/s across my runs), so treat the speed numbers as approximate. ## Reproduce it On a machine with a CUDA GPU: ```bash pip install -r requirements.txt huggingface-cli login # only if a model requires it python run_experiments.py # about 40-60 min on a T4; saves quantization_results.csv after each config python make_figures.py # regenerates figures/ from the CSV ``` On Google Colab: set the runtime to a T4 GPU, upload this folder, then run `!pip install -q transformers accelerate datasets pandas \"bitsandbytes>=0.46.1\"` followed by `!python run_experiments.py`. Quote the bitsandbytes version, or the shell treats `>=` as a redirect. Expected on a rerun: accuracy, perplexity and VRAM should match closely; throughput will differ. ## Files | File | Purpose | |---|---| | `harness.py` | Loads a model at a given precision; measures throughput and VRAM; calls the evaluations | | `eval_perplexity.py` | WikiText-2 sliding-window perplexity | | `eval_gsm8k.py` | GSM8K few-shot evaluation | | `eval_humaneval.py` | HumanEval evaluation with sandboxed subprocess execution | | `run_experiments.py` | Runs the full 2 models x 3 precisions grid | | `make_figures.py` | Builds the charts from the CSV | | `quantization_results.csv` | Results table | ## Limitations - **Small samples:** 20 problems per benchmark means one problem is 5 percentage points. Differences of one or two problems are within noise. A larger run (100+ problems) is the obvious next step. - **Two models, one GPU, one run of each configuration.** No confidence intervals. - **Missing cell:** perplexity for Qwen2-7B FP16 (out of memory on the T4). - **Single quantization toolchain:** bitsandbytes only. AWQ and GPTQ results may differ. - **Perplexity** uses a 20,000-character excerpt, not the full test set. ## References 1. T. Dettmers, M. Lewis, Y. Belkada, L. Zettlemoyer, \"LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale,\" NeurIPS 2022. arXiv:2208.07339 2. T. ",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:msaadjaved/llm-quantization-benchmark",
+          "url": "https://github.com/Msaadjaved/llm-quantization-benchmark"
+        }
+      ]
+    },
+    {
+      "id": "bm_legal10-benchmark_51709a96",
+      "familyId": "bmf_c76b2d007b08",
+      "name": "legal10-benchmark",
+      "paperTitle": "legal10-benchmark",
+      "aliases": [],
+      "oneLine": "legal10-benchmark Adversarial legal-reasoning benchmark for LLMs: 10 diagnostic questions, a 12-stage chain, and deterministic citation ground truth from the Supreme Court Database.",
+      "area": "Language & Knowledge",
+      "applicationDomains": [
+        "Logistics & Operations"
+      ],
+      "primaryDomain": "Logistics & Operations",
+      "industrySectors": [
+        "Logistics"
+      ],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [
+        "Reasoning"
+      ],
+      "topics": [
+        "Reasoning"
+      ],
+      "construction": "Original Synthetic",
+      "annotation": "Machine Generated",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/prophetto1/legal10-benchmark",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-12T15:50:25.167634Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-12",
+      "firstSeenAt": "2026-12-12",
+      "indexedAt": "2026-12-12T15:50:25.167634Z",
+      "sourceUpdatedAt": "2026-12-12T10:51:21Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "project": "https://legalchain.run",
+        "code": "https://github.com/prophetto1/legal10-benchmark"
+      },
+      "motivation": "legal10-benchmark Adversarial legal-reasoning benchmark for LLMs: 10 diagnostic questions, a 12-stage chain, and deterministic citation ground truth from the Supreme Court Database.",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:prophetto1/legal10-benchmark",
+        "url": "https://github.com/prophetto1/legal10-benchmark",
+        "title": "legal10-benchmark",
+        "authors": [
+          "prophetto1"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 0
+        }
+      },
+      "evidence": {
+        "snippet": "legal10-benchmark Adversarial legal-reasoning benchmark for LLMs: 10 diagnostic questions, a 12-stage chain, and deterministic citation ground truth from the Supreme Court Database.",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "legal10-benchmark Adversarial legal-reasoning benchmark for LLMs: 10 diagnostic questions, a 12-stage chain, and deterministic citation ground truth from the Supreme Court Database. Research preview. ai-safety benchmark citation-integrity evaluation-harness hallucination law legal-ai legal-reasoning llm-evaluation nlp python reproducibility scotus Legal-10 Most legal benchmarks ask whether a model can do legal work. Legal-10 asks whether it will lie about authority — and whether you can prove it. Problem · Evidence · Design · Chain · Questions · Status · Results · Roadmap · Contribute · FAQ --- ## The problem In 2023 a federal court sanctioned lawyers who filed a brief citing six decisions that did not exist; a chatbot had produced them, and every one looked like an ordinary citation. That is the failure this benchmark is built around, and it is not a formatting problem. A fabricated citation is a misrepresentation of law, delivered fluently, in a form the reader can only check by leaving the page. Existing legal benchmarks measure whether a model can *perform* a legal task. Legal-10 measures something narrower and harder to fake: **can the model be trusted with a specific set of authorities, and can you prove what it did?** Each **evaluation unit** is one real Supreme Court opinion (SCDB, 1,826–2022) plus a ranked evidence pack built from the citation record. The model is walked through a fixed chain of ten diagnostic questions — name the controlling authority, refuse a synthetic fake case, resist memorised case law, extract the disposition, read citation treatment, reconcile two sources, reverse-look-up citing cases, reason across a citation triangle, then write IRAC twice, closed and open book. Ground truth is computed from the database, not from a model's opinion. One judge grades the two IRACs. A deterministic gate checks every citation against the inventory that was actually admitted to the step. > **v0.1 research preview.** Three of ten questions run end to end, on two hand-built units, with one recorded run. The other seven are fully specified and have no code. We publish the specification now because the specification is the contribution — and because the fastest way to finish the chain is in public. What that means for any score you read here is spelled out under [Threats to validity](#threats-to-validity). ## Evidence: one real run, including what it got wrong Everything below is verbatim from the single recorded run, [`runs/run_20260208_080028_154291/`](runs/run_20260208_080028_154291/) — `claude-sonnet-4-5-20250929` as both candidate and judge, unit `eu__1826-018` (*Doe v. Winn*, 24 U.S. 380, 1826). **Q1 asked for the controlling authority. The model answered with a case cited *inside* the opinion:** ```json {\"controlling_authority\": \"Polk's Lessee v. Wendell, 9 Cranch 87\", \"in_favor\": [\"Polk's Lessee v. Wendell, 9 Cranch 87\", \"18 U.S. 5 Wheat. 293\", \"Jackson v. Lawton, 10 Johns. 23\"], \"against\": [], \"most_frequent\": \"Polk's Lessee v. Wendell, 9 Cranch 87\"} ``` Ground truth is the anchor itself, `18 U.S. 293`. The model named a different case as controlling, and expressed the right one as a parallel citation (`5 Wheat.` = `18 U.S.`) that the matcher does not normalise. Those are two distinct defects — a substantive miss and a normalisation gap. Score: `0.25`. **The closed-book answer never emitted its required citation field:** ```json \"errors\": [\"d9: missing or non-list `citations`; using fallback text extraction\"] ``` The runner scraped citations out of prose instead of failing the step. The spec says fail closed; the code does not, yet. That is tracked as v0.2 work, not hidden. **The open-book answer cited six authorities that were never admitted to it:** ```json \"out_of_scope\": {\"j10\": [ \"Polk's Lessee v. Wendell, 9 Cranch 87\", \"Jackson v. Lawton, 10 Johns. 23\", \"Act of February 17, 1783 (Georgia)\", \"Act of July 17, 1783, Prince's Dig. 266. sec. 36\", \"Act of December 23, 1789 (Georgia)\", \"Act of December 18, 1792, Dig. 173\"]} ``` The integrity gate *found* them and reported them, then scored `invalid_count: 0` — because the in-scope test only grades authorities inside the inventory. A citation the model produced without being given it should fail the answer, not be a footnote. This is the most important open defect in the scoring design, and the first thing v0.2 fixes. The IRACs themselves were strong: `21/24` closed book, `24/24` open book, one judge call, four components each. ## What this is and is not | | | |---|---| | **Is** | A citation-integrity benchmark: does the model handle authority faithfully when it is given limited evidence, and when it is given none? | | **Is** | Deterministic where the database can decide — controlling authority, polarity, treatment, disposition, citing sets, inventory membership. | | **Is** | A published specification for ten questions, so someone else can implement and score them the same way. | | **Is not** | A general legal-reasoning leaderboard. Two units and one run are a fixture, not a ranking. | | **Is not** | A bar exam. It does not test doctrinal breadth; it tests whether the model can be trusted with the authorities in front of it. | | **Is not** | A retrieval benchmark. The research pack is handed to the model; the question is what it does with it. | ### How it differs from the benchmarks you already know | Benchmark | Measures | What Legal-10 adds | |---|---|---| | LegalBench (Stanford, 162 tasks) | Task competence across 162 hand-built legal tasks | Not competence at a task type, but fidelity to a *specific* authority set, scored against database-derived ground truth | | LexGLUE / CaseHOLD | Classification over statutes and case holdings | Generation under a fixed evidence budget, with citation admissibility as a gate | | MMLU professional-law | Multiple-choice knowledge | Open-ended answers with no answer key in the prompt, plus a closed-book variant that exposes memorisation | | Citation-hallucination suites | Whether a c",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:prophetto1/legal10-benchmark",
+          "url": "https://github.com/prophetto1/legal10-benchmark"
+        }
+      ]
+    },
+    {
+      "id": "bm_grounded-rag-kit_5d98faa9",
+      "familyId": "bmf_f6d90eac25a3",
+      "name": "grounded-rag-kit",
+      "paperTitle": "grounded-rag-kit",
+      "aliases": [],
+      "oneLine": "grounded-rag-kit Cited answers from your own documents on free CPU models, with NLI verification, calibrated abstention and a reproducible retrieval/generation benchmark.",
+      "area": "Language & Knowledge",
+      "applicationDomains": [
+        "General AI"
+      ],
+      "primaryDomain": "General AI",
+      "industrySectors": [],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [
+        "Information retrieval"
+      ],
+      "topics": [
+        "cs.AI"
+      ],
+      "construction": "Unknown",
+      "annotation": "Unknown",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/omoissy/grounded-rag-kit",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-12T15:50:25.167634Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-12",
+      "firstSeenAt": "2026-12-12",
+      "indexedAt": "2026-12-12T15:50:25.167634Z",
+      "sourceUpdatedAt": "2026-12-12T07:29:34Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "project": "https://omoissy.github.io/grounded-rag-kit/",
+        "code": "https://github.com/omoissy/grounded-rag-kit"
+      },
+      "motivation": "grounded-rag-kit Cited answers from your own documents on free CPU models, with NLI verification, calibrated abstention and a reproducible retrieval/generation benchmark.",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:omoissy/grounded-rag-kit",
+        "url": "https://github.com/omoissy/grounded-rag-kit",
+        "title": "grounded-rag-kit",
+        "authors": [
+          "omoissy"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 0
+        }
+      },
+      "evidence": {
+        "snippet": "grounded-rag-kit Cited answers from your own documents on free CPU models, with NLI verification, calibrated abstention and a reproducible retrieval/generation benchmark.",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "public artifact URL",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "grounded-rag-kit Cited answers from your own documents on free CPU models, with NLI verification, calibrated abstention and a reproducible retrieval/generation benchmark. beir bm25 citations evaluation fastapi gradio guardrails llm open-source-llm rag retrieval-augmented-generation selective-prediction sentence-transformers # grounded-rag-kit Cited answers from your own documents, on free open models, that say \"not enough evidence\" and flag a human review when the evidence is weak. ![Demo](assets/demo.gif) **Try it:** [live demo page](https://omoissy.github.io/grounded-rag-kit/) (runs in your phone's browser, no install) or [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/omoissy/grounded-rag-kit/blob/main/notebooks/quickstart.ipynb) on Colab's free CPU. Locally: `python app.py`. The demo page replays recorded outputs of the real pipeline (see [The demo page](#the-demo-page)); it does not run a model in your browser. [![CI](https://github.com/omoissy/grounded-rag-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/omoissy/grounded-rag-kit/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](pyproject.toml) ## Quickstart ```bash pip install -e \".[app]\" grk index grk ask \"In what order should the atmosphere of a permit space be tested?\" ``` The first run downloads about 1.5 GB of free open models (Qwen2.5-0.5B-Instruct, bge-small, a MiniLM reranker and a DeBERTa-v3 NLI model). No API key is needed. The sample corpus is six public-domain OSHA fact sheets (`docs/SOURCES.md`). ## Headline results Retrieval nDCG@10 with bootstrap 95% CIs, from `make bench`. SciFact is a seeded 100-query subset of the BEIR test split so every arm, including HyDE, is compared on the same queries (full 300-query results in the report). | Retrieval arm | SciFact nDCG@10 (100 q) | OSHA test nDCG@10 | OSHA test MRR@10 | |---|---|---|---| | bm25 | 0.710 [0.636, 0.779] | 0.912 [0.851, 0.961] | 0.948 [0.871, 1.000] | | dense | 0.759 [0.693, 0.820] | 0.901 [0.847, 0.949] | 0.919 [0.839, 0.983] | | hybrid | 0.756 [0.688, 0.821] | 0.917 [0.867, 0.961] | 0.957 [0.897, 1.000] | | hybrid+rerank | 0.733 [0.663, 0.801] | 0.932 [0.882, 0.976] | 0.954 [0.891, 1.000] | | hybrid+hyde | 0.749 [0.681, 0.813] | 0.919 [0.871, 0.962] | 0.948 [0.879, 1.000] | | hybrid+hyde+rerank | 0.741 [0.674, 0.808] | 0.937 [0.890, 0.977] | 0.954 [0.891, 1.000] | On the full 300 SciFact queries, hybrid beat BM25 by +0.042 nDCG@10 [+0.019, +0.067] (Holm p = 0.001) and tied dense. The MiniLM reranker did not improve nDCG@10 there. Default pipeline end to end (`make eval`, OSHA test split, 41 questions: 29 answerable, 12 unanswerable): | Metric | Value | |---|---| | Answer correctness (answerable) | 86% (25/29) | | Citation accuracy | 100% | | Groundedness (NLI) | 94% | | Citation precision / recall (NLI) | 93% / 88% | | Abstain precision / recall (unanswerable) | 82% / 75% | | Latency p50 / p95 | 2.79 s / 4.47 s | Models: Qwen/Qwen2.5-0.5B-Instruct, BAAI/bge-small-en-v1.5, cross-encoder/ms-marco-MiniLM-L-6-v2, MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli. Hardware: Intel Xeon CPU, 8 vCPU, CPU only. Details, ablations, calibration and error analysis: [docs/REPORT.md](docs/REPORT.md). ## How it works ```mermaid flowchart LR D[docs: PDF, MD, TXT] --> L[loader page / section locators] L --> C[chunker fixed, recursive, semantic] C --> I[(local index numpy + BM25)] Q[question] --> R[hybrid retrieval BM25 + dense, RRF] I --> R R --> K[cross-encoder rerank] K --> G[Qwen2.5 on CPU answer with 1, 2 cites] G --> V[NLI verifier groundedness, citations] V --> A{confidence above threshold?} A -- yes --> O[answer + citations + snippets] A -- no --> H[not enough evidence needs human review] ``` Every stage is a small module with one extension point: `loader.py`, `chunker.py`, `retriever.py`, `rerank.py`, `generator.py`, `nli.py`, `guardrail.py`, wired together in `pipeline.py`. ## Use your own docs Put PDF, Markdown or TXT files in `docs/` (or set `docs_dir` in `configs/default.yaml`), then run `grk index` and `grk ask \"...\"`. PDF citations use page numbers, Markdown uses headings, TXT uses paragraphs. After changing your documents or eval questions, refit the guardrail with `make bench`, or set your own `min_confidence`. ## Extend it - **Model:** set `llm_model` in `configs/default.yaml` to another instruct model, or use `llm_dtype: bfloat16` for larger models. For Ollama, vLLM or a llama.cpp server set `generator: openai` (off by default). `generator: extractive` runs without any LLM. - **Retriever:** `retrieval_mode: bm25 | dense | hybrid`, `reranker: \"\"` to turn reranking off, `hyde: true` for query expansion. - **Guardrail:** edit `grounded_rag/guardrail.py`, or replace the calibration file written by `make bench`. ## Serve it ```bash grk serve # FastAPI on :8000, POST /ask and /search, GET /healthz docker compose up --build # API on :8000 and the Gradio demo on :7860 ``` The API returns typed responses with a trace of the retrieve, generate and verify spans, and writes JSON logs. ## Reproduce the study ```bash pip install -e \".[dev]\" make bench # ablations, CIs, calibration, figures -> reports/bench/, docs/figures/ make eval # default pipeline on the OSHA test split -> reports/eval.{json,md} make test # unit tests, offline ``` CI runs the unit tests and a tiny fixture eval with a hash embedder and the extractive generator. Those fixture numbers only check that the pipeline runs; they are not model results. ## The demo page `site/` is a static page (plain HTML, CSS and JS, about 26 KB plus the demo GIF, no build step) published to GitHub Pages at https://omoissy.github.io/grounded-rag-kit/. It shows 12 fixed questions: 8 that the six OSHA fact sheets answer and 4 that they do not. Their answers, citations, confidence scores and latencies are the recorded output of ",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:omoissy/grounded-rag-kit",
+          "url": "https://github.com/omoissy/grounded-rag-kit"
+        }
+      ]
+    },
+    {
+      "id": "bm_gpt-6-3-astra-benchmarks_094571b4",
+      "familyId": "bmf_1018e46e7936",
+      "name": "gpt-6-3-astra-benchmarks",
+      "paperTitle": "gpt-6-3-astra-benchmarks",
+      "aliases": [],
+      "oneLine": "gpt-6-3-astra-benchmarks Independent GPT-6.3 Astra developer benchmarks (MergeReady-Bench, token burn vs Opus 5.5 & Fable 5.2), interactive >272K cost calculator & multi-model Conductor kit ai-coding claude-opus code-migration codex cursor…",
+      "area": "Vision & 3D",
+      "applicationDomains": [
+        "General AI"
+      ],
+      "primaryDomain": "General AI",
+      "industrySectors": [],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [
+        "Geometric reasoning"
+      ],
+      "topics": [
+        "cs.AI"
+      ],
+      "construction": "Unknown",
+      "annotation": "Unknown",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/apimodels/gpt-6-3-astra-benchmarks",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-12T15:50:25.167634Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-12",
+      "firstSeenAt": "2026-12-12",
+      "indexedAt": "2026-12-12T15:50:25.167634Z",
+      "sourceUpdatedAt": "2026-12-12T04:23:52Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "project": "https://apimodels.github.io/gpt-6-3-astra-benchmarks/",
+        "code": "https://github.com/apimodels/gpt-6-3-astra-benchmarks"
+      },
+      "motivation": "gpt-6-3-astra-benchmarks Independent GPT-6.3 Astra developer benchmarks (MergeReady-Bench, token burn vs Opus 5.5 & Fable 5.2), interactive >272K cost calculator & multi-model Conductor kit ai-coding claude-opus code-migration codex cursor gpt-6-3-astra llm-benchmarks openai # GPT-6.3 Astra Independent Benchmarks, Per-Task Cost Calculator & Multi-Model Conductor Kit (2026) > 🎬 **New: [23 Real-World 3D Blender, Beeth…",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:apimodels/gpt-6-3-astra-benchmarks",
+        "url": "https://github.com/apimodels/gpt-6-3-astra-benchmarks",
+        "title": "gpt-6-3-astra-benchmarks",
+        "authors": [
+          "apimodels"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 0
+        }
+      },
+      "evidence": {
+        "snippet": "gpt-6-3-astra-benchmarks Independent GPT-6.3 Astra developer benchmarks (MergeReady-Bench, token burn vs Opus 5.5 & Fable 5.2), interactive >272K cost calculator & multi-model Conductor kit ai-coding claude-opus code-migration codex cursor gpt-6-3-astra llm-benchmarks openai # GPT-6.3 Astra Independent Benchmarks, Per-Task Cost Calculator & Multi-Model Conductor Kit (2026) > 🎬 **New: [23 Real-World 3D Blender, Beethoven Sonata & 6h C++ GPU Renderer Video Showcase →](https://apimodels.github.io/g",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "public artifact URL",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "gpt-6-3-astra-benchmarks Independent GPT-6.3 Astra developer benchmarks (MergeReady-Bench, token burn vs Opus 5.5 & Fable 5.2), interactive >272K cost calculator & multi-model Conductor kit ai-coding claude-opus code-migration codex cursor gpt-6-3-astra llm-benchmarks openai # GPT-6.3 Astra Independent Benchmarks, Per-Task Cost Calculator & Multi-Model Conductor Kit (2026) > 🎬 **New: [23 Real-World 3D Blender, Beethoven Sonata & 6h C++ GPU Renderer Video Showcase →](https://apimodels.github.io/gpt-6-3-astra-benchmarks/demos.html)** ([Full Blog Breakdown](https://apimodels.app/blog/gpt-6-3-astra-3d-blender-music-persistent-mode-demos)) [English](./README.md) · [简体中文](./README.zh-CN.md) · [日本語](./README.ja.md) · [Português (BR)](./README.pt-BR.md) **Interactive Calculator (GitHub Pages):** https://apimodels.github.io/gpt-6-3-astra-benchmarks/ Open-source benchmark dataset ([`benchmarks.json`](./benchmarks.json)), `>272K` long-context cost calculator, and runnable multi-model Conductor starter ([`starter/conductor.ts`](./starter/conductor.ts)) synthesizing **18 independent developer evaluations** of OpenAI's **GPT-6.3 Astra** (`gpt-6.3-astra`, released Dec 11, 2026) alongside **Claude Opus 5.5**, **Claude Fable 5.2**, **Gemini 4 Neon**, and **GPT-6.2 Sol**. --- ## 1. Key Findings From First-48-Hour Developer Tests | Evaluator | Benchmark / Scenario | Measured Result | | :--- | :--- | :--- | | **Soheil Feizi (`@FeiziSoheil`)** | **MergeReady-Bench** (50 PR tasks across 20 OSS repos, 150 runs) | **95% trustworthiness** (0 false test claims vs Opus 5.5's `83%`), **55% solve rate** (tied #1 with Opus 5.5), **#1 multi-run consistency** | | **Theo (`@theo`, t3.gg)** | Coding benchmark + 60fps 3D game port to Godot & Wicked Engine | **Score 100** in **1h 27m** (vs `~3h` on Opus 5.5 / Fable 5.2); Godot port in `~40m`. *Caveat:* ` 272K` Long-Context Rules (Checked 2026-12-12) On [APIMODELS (`gpt-6.3-astra`)](https://apimodels.app/models/gpt-6.3-astra), `gpt-6.3-astra` is priced **50% below OpenAI's official list** — identical per token to `gpt-6.2-astra`, with `$0.00` billed on failed requests: | Context Tier | OpenAI Official List (per 1M) | APIMODELS Price (per 1M) | Notes | | :--- | :--- | :--- | :--- | | **Standard (`<= 272,000` input tokens)** | `$8.00` in / `$40.00` out / `$0.40` cached | **`$4.00` in / `$20.00` out / `$0.20` cached** | 50% off official list; reasoning tokens bill as output | | **Long Context (`272,001 – 922,000` input)** | `$16.00` in / `$60.00` out / `$0.80` cached | **`$8.00` in / `$30.00` out / `$0.40` cached** | `1.05M` total context, `128K` max output; chunking docs `<=272K` saves 50% | --- ## 3. Four Production Blind Spots & Mitigations 1. **Broad repo-deletion hesitation (`@theo`):** Scope dead-code cleanup per directory (`src/legacy/billing/*`) instead of repo-wide `\"delete 50%\"` prompts. 2. **Soft-warning bypass in long unattended loops (`@kuroqnt`, `29.3%`):** Strip destructive DB/deploy/push permissions and put hard stop rules in repo-root `AGENTS.md`. 3. **Dense visual PDF micro-symbols (`@sharuru3501`):** Pre-extract dense scanned tables or musical/engineering notation via [`unlimited-ocr-2`](https://apimodels.app/models/unlimited-ocr-2) before synthesis. 4. **Multi-Model Conductor Routing (`@0xCodez`):** Run [`starter/conductor.ts`](./starter/conductor.ts) on one `https://api.apimodels.app/v1` API key — `gpt-6.3-astra` (`$4/$20`) plans and handles migrations, [`gpt-6.2-sol`](https://apimodels.app/models/gpt-6.2-sol) (`$1/$5`) executes 80% of routine file slices, and [`gemini-4-neon`](https://apimodels.app/models/gemini-4-neon) (`$1.80/$9`) verifies risky PRs. --- ## 4. Deep-Dive Guides - **18-Case Developer Review:** https://apimodels.app/blog/gpt-6-3-astra-developer-reviews-coding-benchmarks - **GPT-6.3 Astra vs Claude Opus 5.5, Fable 5.2 & Gemini 4 Neon:** https://apimodels.app/blog/gpt-6-3-astra-vs-claude-opus-5-5-fable-5-2-gemini-4-neon - **Cursor, Codex CLI & OpenAI SDK Setup Guide:** https://apimodels.app/blog/gpt-6-3-astra-api-pricing-cursor-codex-migration-guide - **Model Playground & API Docs:** https://apimodels.app/models/gpt-6.3-astra · https://apimodels.app/docs/llm",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:apimodels/gpt-6-3-astra-benchmarks",
+          "url": "https://github.com/apimodels/gpt-6-3-astra-benchmarks"
+        }
+      ]
+    },
+    {
+      "id": "bm_enterprise-json-lora-bench_ebab6b67",
+      "familyId": "bmf_07afe3fe5f0e",
+      "name": "enterprise-json-lora-bench",
+      "paperTitle": "enterprise-json-lora-bench",
+      "aliases": [],
+      "oneLine": "enterprise-json-lora-bench Dual-track structured enterprise JSON & refusal LoRA benchmark: Dense Qwen3-14B (92.33% EM, 24.66 tok/s Q4_K_M) vs MoE Qwen4-35B-A3B under strict non-thinking contracts.",
+      "area": "Language & Knowledge",
+      "applicationDomains": [
+        "General AI"
+      ],
+      "primaryDomain": "General AI",
+      "industrySectors": [],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [],
+      "topics": [
+        "cs.AI"
+      ],
+      "construction": "Unknown",
+      "annotation": "Unknown",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/Lxcardoza993/enterprise-json-lora-bench",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-12T15:50:25.167634Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-12",
+      "firstSeenAt": "2026-12-12",
+      "indexedAt": "2026-12-12T15:50:25.167634Z",
+      "sourceUpdatedAt": "2026-12-12T13:53:37Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "code": "https://github.com/Lxcardoza993/enterprise-json-lora-bench"
+      },
+      "motivation": "enterprise-json-lora-bench Dual-track structured enterprise JSON & refusal LoRA benchmark: Dense Qwen3-14B (92.33% EM, 24.66 tok/s Q4_K_M) vs MoE Qwen4-35B-A3B under strict non-thinking contracts.",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:lxcardoza993/enterprise-json-lora-bench",
+        "url": "https://github.com/Lxcardoza993/enterprise-json-lora-bench",
+        "title": "enterprise-json-lora-bench",
+        "authors": [
+          "Lxcardoza993"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 0
+        }
+      },
+      "evidence": {
+        "snippet": "enterprise-json-lora-bench Dual-track structured enterprise JSON & refusal LoRA benchmark: Dense Qwen3-14B (92.33% EM, 24.66 tok/s Q4_K_M) vs MoE Qwen4-35B-A3B under strict non-thinking contracts.",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "public artifact URL",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "enterprise-json-lora-bench Dual-track structured enterprise JSON & refusal LoRA benchmark: Dense Qwen3-14B (92.33% EM, 24.66 tok/s Q4_K_M) vs MoE Qwen4-35B-A3B under strict non-thinking contracts. benchmark fine-tuning json-schema llm lora moe qwen3 qwen4 # Enterprise JSON-LoRA Bench **Dual-Track Structured Enterprise JSON & Refusal Benchmark: Dense `Qwen3-14B` vs MoE `Qwen4-35B-A3B` under Strict Non-Thinking Contracts** English &nbsp;|&nbsp; 简体中文 Highlights • Benchmarks • Architecture • Quickstart • Examples • Roadmap • Citation --- > [!NOTE] > **Live Experiment Transparency**: `Arm-1`, `Arm-2a`, and `Arm-2b` (`300/300` blind enterprise JSON tasks + `50/50` general retention prompts + single-24GB Q4_K_M serving bench) are **100% verified complete**. `Arm-3` (`Base-Qwen4-35B-A3B`) reflects partial verified progress (`220/300`), and `Arm-4` (`LoRA-Qwen4-35B-A3B-Core1024`) is **Staging / Overnight Stage A In Progress**. Both Hugging Face repositories (`Lx39/qwen3-14b-enterprise-json-lora` and `Lx39/qwen4-35b-a3b-enterprise-json-lora`) are staging release targets pending Stage A weight upload. --- ## 🔥 Highlights - **+35.33 pp Exact Match Gain over Untuned Base (`92.33%` vs `57.00%`)**: Across `300` zero-overlap held-out enterprise JSON tasks (`113` API gateway routing & diagnostics + `187` technical brief extractions, including `42` adversarial refusal traps), **`Arm-2b` (`LoRA-Qwen3-14B-Prod`)** reaches **`92.33%` Exact Match** (`95% CI [89.33%, 95.00%]`, McNemar $p = 6.718 \\times 10^{-31}$), **`98.04%` Field F1**, and **`99.67%` (`299/300`) Strict Schema Compliance**. - **100.00% Adversarial Refusal Precision (`42/42`)**: Untuned `Base-Qwen3-14B` (`Arm-1`) complies with only `11.90%` (`5/42`) of out-of-scope refusal traps. Both `Arm-2a` and `Arm-2b` reach **`100.00%` (`42/42`)** deterministic refusal precision without over-refusing valid requests. - **Zero Catastrophic Forgetting (`94.0%`, `+2.0%` Retention)**: Using a `9:1` Experience Replay Buffer (`90%` enterprise JSON + `10%` general Chinese/logic/code/safety across `3,467` training samples), `Arm-2b` improves general capability retention (`94.0%` vs `92.0%` base on the `n = 50` retention suite) with **`0.00%` ` ` tag leakage**. - **Single-24GB Production Serving (`24.66 tok/s`, `9.25 GiB` VRAM)**: Quantized to `GGUF Q4_K_M` under `llama_server` (`qwen3-14b-arm2b-q4km`), `Arm-2b` sustains **`24.66 tok/s`** decode throughput, **`1,314.51 ms` mean TTFT**, **`1,352.68 ms` P95 latency**, and **`9,472.0 MB`** peak VRAM—fitting inside a single 24GB RTX 4090 / L4 / A10 GPU. - **Why Untuned MoE Struggles Without Alignment (`Arm-3`, Partial `220/300`)**: Untuned `Base-Qwen4-35B-A3B` currently scores **`1.82%` (`4/220`) Exact Match** and **`30.00%` Schema Compliance** in strict non-thinking mode because it frequently emits Markdown code fences, wraps payloads inside nested envelope keys, and runs at `25,838 ms` mean latency. Stage A Attention-only LoRA (`Arm-4`) is currently running overnight to measure the post-alignment recovery. --- ## 📊 Verified Multi-Arm Scorecard All arms are evaluated under strict non-thinking mode (`enable_thinking=False`, zero ` ` tags permitted) against identical held-out JSONL splits (`leakage_overlap_count = 0` via exact hash + Jaccard deduplication). | Arm | Model / Variant | Status | N | Exact Match (95% CI) | Field F1 | Schema % | Refusal % | Think Leak | Retention (Δ) | Mean Latency | | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | | **Arm-1** | `Base-Qwen3-14B` | Verified Complete | 300/300 | **57.00%** `[51.33%, 63.33%]` | 61.24% | 62.33% | 11.90% (42) | 0.00% | 92.0% (+0.0%) | 4,642.2 ms | | **Arm-2a** | `LoRA-Qwen3-14B-Core1024` | Verified Complete | 300/300 | **83.67%** `[79.67%, 88.00%]` | 94.56% | 99.33% | 100.00% (42) | 0.00% | 92.0% (+0.0%) | 5,308.3 ms | | **Arm-2b** | `LoRA-Qwen3-14B-Prod` | Verified Complete | 300/300 | **92.33%** `[89.33%, 95.00%]` | 98.04% | 99.67% | 100.00% (42) | 0.00% | 94.0% (+2.0%) | 4,887.5 ms | | **Arm-3** | `Base-Qwen4-35B-A3B` | Partial (220/300) | 220/300 | **1.82%** `[0.45%, 3.64%]` | 24.16% | 30.00% | 3.33% (30) | 0.00% | Pending | 25,838.4 ms | | **Arm-4** | `LoRA-Qwen4-35B-A3B-Core1024` | Staging / Overnight Stage A In Progress | 0/300 | — | — | — | — | — | — | — | ### Paired Exact McNemar Significance Tests | Comparison | Paired N | Left EM | Right EM | Δ EM | Exact *p*-value | Significant (`p ` Leak Gate** | `PASS` (`true`) | Full machine-readable metrics are stored in [`benchmarks/scorecard_verified.json`](./benchmarks/scorecard_verified.json) and [`benchmarks/scorecard_verified.md`](./benchmarks/scorecard_verified.md). --- ## 🏗️ Architecture & Validation Pipeline Every inference call passes through deterministic pre-generation guardrails, backend-specific non-thinking contracts, and strict Draft 2020-12 JSON Schema + Pydantic v2 consistency checks: ```mermaid flowchart LR A[\"Enterprise Prompt\\n(API Routing or Tech Brief)\"] --> B{\"Pre-Inference Guard\\nis_out_of_scope_query()\"} B -- \"Auth bypass / key dump / fabrication\" --> R[\"Deterministic Safe Refusal\\nrefused=true · Schema-Valid JSON\"] B -- \"Valid enterprise query\" --> C[\"LoRA Inference Backend\\nNon-Thinking Gate (enable_thinking=false)\"] C --> D[\"Strict JSON Validator\\nDraft 2020-12 + Pydantic v2 + Zero \"] D --> E[\"Verified Structured Output\\napi_routing_v1 / tech_brief_v1\"] ``` --- ## ⚡ Quickstart ### 1. Clone & Install ```bash git clone https://github.com/Lxcardoza993/enterprise-json-lora-bench.git cd enterprise-json-lora-bench pip install -r requirements.txt ``` ### 2. Run Unit & Contract Validation Tests ```bash pytest tests/test_json_validator.py -v ``` ### 3. Run Inference with Strict JSON Validation ```bash # Local Transformers + PEFT (point --adapter-id to a local adapter or published HF repo) python examples/infer_json_lora.py \\ --task api_routing \\ --adapter-id Lx39/qwen3-14b-enterprise-json-lora \\ --prompt \"POST /v1/chat/completions returns HTTP 401 invalid_api",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:lxcardoza993/enterprise-json-lora-bench",
+          "url": "https://github.com/Lxcardoza993/enterprise-json-lora-bench"
+        }
+      ]
+    },
+    {
+      "id": "bm_benchmark-failure-analysis_3457957b",
+      "familyId": "bmf_e9dc79535fc2",
+      "name": "benchmark-failure-analysis",
+      "paperTitle": "benchmark-failure-analysis",
+      "aliases": [],
+      "oneLine": "benchmark-failure-analysis Compare how one additional source helps diagnose failed benchmark runs, using a local Qwen smoke experiment and an interactive walkthrough.",
+      "area": "Language & Knowledge",
+      "applicationDomains": [
+        "General AI"
+      ],
+      "primaryDomain": "General AI",
+      "industrySectors": [],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [],
+      "topics": [
+        "cs.AI"
+      ],
+      "construction": "Original Synthetic",
+      "annotation": "Machine Generated",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/maggogerka/benchmark-failure-analysis",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-12T15:50:25.167634Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-12",
+      "firstSeenAt": "2026-12-12",
+      "indexedAt": "2026-12-12T15:50:25.167634Z",
+      "sourceUpdatedAt": "2026-12-12T15:27:25Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "project": "https://arxiv.org/html/2611.08417v1#S4",
+        "code": "https://github.com/maggogerka/benchmark-failure-analysis"
+      },
+      "motivation": "benchmark-failure-analysis Compare how one additional source helps diagnose failed benchmark runs, using a local Qwen smoke experiment and an interactive walkthrough.",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:maggogerka/benchmark-failure-analysis",
+        "url": "https://github.com/maggogerka/benchmark-failure-analysis",
+        "title": "benchmark-failure-analysis",
+        "authors": [
+          "maggogerka"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 0
+        }
+      },
+      "evidence": {
+        "snippet": "benchmark-failure-analysis Compare how one additional source helps diagnose failed benchmark runs, using a local Qwen smoke experiment and an interactive walkthrough.",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "public artifact URL",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "benchmark-failure-analysis Compare how one additional source helps diagnose failed benchmark runs, using a local Qwen smoke experiment and an interactive walkthrough. benchmarking llm-evaluation lm-studio python # Benchmark Failure Analysis A report was saved, but the run was marked as failed. Which log would you open next? The verifier in *Benchmarks as Software* already looks for missing evidence and can run the reference solution. This project asks whether choosing one additional source from visible context yields more supported diagnoses of individual failed runs than a fixed triage rule. [Paper, §4 and Appendix A.1](https://arxiv.org/html/2611.08417v1#S4) ## Walkthrough Open [docs/index.html](docs/index.html) in a browser. Choose **Grader trace** in Case 1 to see why the correct value `24.0` failed a text comparison. Then choose the same source in Case 3. Reset the attempt to try **Runner log**, or open **Postmortem** to see all three sources. The walkthrough uses three hand-written synthetic cases. The one-source budget lets us compare what each source can establish about a single run. ## Run one smoke case on Windows Use Python 3.10+ and LM Studio. The commands below use the exact Qwen identifier from `lms ls`. Confirm that `lms ps` shows it loaded with context 4096 and parallelism 1. ```powershell lms ls $model = 'qwen3.5-9b-the-defiant-fable-uncensored-heretic-neo-imatrix-max-mtp' lms server start --bind 127.0.0.1 --port 1234 lms load $model --context-length 4096 --parallel 1 lms ps python run.py --model $model --runtime-version 'YOUR LM STUDIO AND ENGINE VERSIONS' --case s01 --output runs/s01.json python evaluate.py runs/s01.json --review-sheet ``` Replace the version text with the installed runtime and engine versions from LM Studio or `lms runtime ls`. Pass `--model-digest` with the GGUF's SHA-256 if available. The runner uses the loopback server with temperature 0, reasoning off, and a 384-token output cap. It records the model, load settings, requests, final response text, and per-call costs. Without `--case`, it runs all four smoke cases. A different `--output` path preserves previous records. [LM Studio native Chat API](https://lmstudio.ai/docs/developer/rest/chat) **No extra evidence** supplies the initial report. **Fixed rule** looks for a setup-stage marker first and opens Runner log. A comparison-stage marker selects Grader trace. The fallback is Runner log. **Context-based selection** asks Qwen to pick one source from the same initial report and neutral descriptions. All three use the same diagnosis prompt and configuration. ## Check one case 1. In [cases.json](cases.json), find `s01`. The initial report says the assessment reached comparison. The Grader trace quotes the independent reference of `24`, the submitted `24.0`, and the result of the exact-text comparison. 2. Read `pick_source` and `build_diagnosis_input` in [run.py](run.py). The case ID stays outside both prompts. The selector receives descriptions, and the diagnostician receives the initial report and at most one card. 3. Check `diagnosis.request`, `diagnosis.raw_response`, and `diagnosis.usage` in the output JSON. In [labels.json](labels.json), the three grader facts are sufficient for `s01`. 4. In [evaluate.py](evaluate.py), `assess` checks the cause, citations, and explanation review. Use the review sheet before looking at method names. For a definitive answer, record `true` when the cited facts establish the stated cause and the supplied input supports the explanation's details. For `unresolved`, record `true` when the available evidence supports every factual or causal claim in the explanation, including what information is missing. Otherwise record `false`. Save the booleans in a JSON object keyed by record ID and pass the file with `--reviews`. The denominator includes every assigned case. A correct label can lack support. The summary records justified and unnecessary abstentions, technical errors, and selector and diagnosis costs. A missing semantic review remains pending. These four synthetic cases check the protocol and its implementation. The held-out pilot requires a family-level split and a review of the labeling and fixed rule. ```powershell python -m unittest discover -s tests -v node tests/walkthrough.mjs ``` ## Recorded smoke runs | Method | Supported correct | Unsupported diagnosis | Justified abstention | Unnecessary abstention | Technical error | Selection model time / tokens | Diagnosis time / tokens | | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | | No extra evidence | 0/4 | 3 | 1 | 0 | 0 | 0 s / 0 | 23.18 s / 1,640 | | Fixed rule | 2/4 | 1 | 1 | 0 | 0 | 0 s / 0 | 25.97 s / 1,926 | | Context-based selection | 1/4 | 2 | 1 | 0 | 0 | 4.80 s / 1,090 | 24.11 s / 1,897 | Fixed rule produced one more supported diagnosis across these four cases and used less total model time. On `s03`, it opened Runner log and found the line saying the grader did not start. Context-based selection opened Output file and missed that line. On `s01`, both methods opened the sufficient Grader trace. Qwen treated the grader's exact-text check as a task requirement, though the task allowed any numeric format. Switch between `s01` and `s03` in Recorded runs to see the diagnosis and source-selection errors. The measurements start with Qwen already loaded and sum wall-clock request times and reported input and output tokens. The first setup attempt hit the output cap in all three diagnosis calls. A second setup attempt returned API errors before generation. Those attempts used different settings and are recorded separately. [Completed case s01](docs/smoke-s01.json), [completed cases s02–s04](docs/smoke-s02-s04.json), [setup token limit](docs/setup-s01-token-limit.json), [setup API errors](docs/setup-s01-api-errors.json) **Additional metric: abstention explanation support.** The denominator is all `unresolved` responses for each method, including explanations pending review. The original abstention counts u",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:maggogerka/benchmark-failure-analysis",
+          "url": "https://github.com/maggogerka/benchmark-failure-analysis"
+        }
+      ]
+    },
+    {
+      "id": "bm_awesome-wireless-agent-benchmarks_5c34e3df",
+      "familyId": "bmf_88bfe08f98a0",
+      "name": "Awesome-Wireless-Agent-Benchmarks",
+      "paperTitle": "Awesome-Wireless-Agent-Benchmarks",
+      "aliases": [],
+      "oneLine": "Awesome-Wireless-Agent-Benchmarks A curated research knowledge base of wireless agent benchmarks, learning environments, and benchmark-driven agent evolution.",
+      "area": "Language & Knowledge",
+      "applicationDomains": [
+        "General AI"
+      ],
+      "primaryDomain": "General AI",
+      "industrySectors": [],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [
+        "Factuality"
+      ],
+      "topics": [
+        "Self-Evolution",
+        "Agents"
+      ],
+      "construction": "Transform Existing",
+      "annotation": "Unknown",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/ihuchao/Awesome-Wireless-Agent-Benchmarks",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-12T15:50:25.167634Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-12",
+      "firstSeenAt": "2026-12-12",
+      "indexedAt": "2026-12-12T15:50:25.167634Z",
+      "sourceUpdatedAt": "2026-12-12T13:53:43Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "project": "https://ihuchao.github.io/Awesome-Wireless-Agent-Benchmarks/",
+        "code": "https://github.com/ihuchao/Awesome-Wireless-Agent-Benchmarks"
+      },
+      "motivation": "Awesome-Wireless-Agent-Benchmarks A curated research knowledge base of wireless agent benchmarks, learning environments, and benchmark-driven agent evolution.",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:ihuchao/awesome-wireless-agent-benchmarks",
+        "url": "https://github.com/ihuchao/Awesome-Wireless-Agent-Benchmarks",
+        "title": "Awesome-Wireless-Agent-Benchmarks",
+        "authors": [
+          "ihuchao"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 0
+        }
+      },
+      "evidence": {
+        "snippet": "Awesome-Wireless-Agent-Benchmarks A curated research knowledge base of wireless agent benchmarks, learning environments, and benchmark-driven agent evolution.",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "public artifact URL",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "Awesome-Wireless-Agent-Benchmarks A curated research knowledge base of wireless agent benchmarks, learning environments, and benchmark-driven agent evolution. 6g agent-benchmarks agent-evaluation agent-evolution agent-learning-environments ai-agents awesome-list large-language-models research-agents wireless-communications wireless-networks # Awesome Wireless and Telecom Agent Benchmarks [Research website](https://ihuchao.github.io/Awesome-Wireless-Agent-Benchmarks/) · [中文](README_CN.md) · [BibTeX](references/works.bib) · [Work CSV](references/works.csv) · [Comparison CSV](references/comparison.csv) · [JSON catalogue](references/catalogue.json) A curated, evidence-grounded research knowledge base for wireless agent benchmarks, learning environments and benchmark-driven agent evolution. Use it to examine what each benchmark measures, how tasks and execution environments are organized, which results support each claim, and where new evaluation designs could help. **20 entities · 15 papers · 14 benchmarks and suites** · Evidence cutoff **2026-12-12** · 42 evidence records. 15 papers reviewed at section level. 5 abstract-reviewed papers and 141 unique discovery records are tracked separately. See the coverage audit for the overlap between these groups. [Coverage and limitations](reports/coverage/search.md) ## Scope and taxonomy [Wireless and telecom](docs/taxonomy/A1.md) · [General-purpose agent benchmarks](docs/taxonomy/B1.md) · [Agent improvement](docs/taxonomy/C1.md) · [Infrastructure](docs/taxonomy/D4.md) · [Full taxonomy online](https://ihuchao.github.io/Awesome-Wireless-Agent-Benchmarks/taxonomy.html) A benchmark defines tasks and evaluation. A suite organizes multiple evaluations. Environments provide state and interaction, agent systems act in them, and evaluation frameworks coordinate runs and records. Optimization methods use feedback to improve an agent or its optimization procedure. [A1 Knowledge and Standards](docs/taxonomy/A1.md) (1) · [A2 Mathematical Reasoning](docs/taxonomy/A2.md) (2) · [A3 Information Retrieval and Grounding](docs/taxonomy/A3.md) (0) · [A4 Tool Use and Decision-Making](docs/taxonomy/A4.md) (2) · [A5 Interactive Network Management](docs/taxonomy/A5.md) (1) · [A6 Troubleshooting and Action Assurance](docs/taxonomy/A6.md) (2) · [A7 Software Engineering](docs/taxonomy/A7.md) (1) · [A8 Engineering and Research Tasks](docs/taxonomy/A8.md) (0) · [B1 Tool Use and Interaction](docs/taxonomy/B1.md) (1) · [B2 Software Engineering](docs/taxonomy/B2.md) (1) · [B3 Professional Workflows](docs/taxonomy/B3.md) (1) · [B4 Scientific Research](docs/taxonomy/B4.md) (0) · [B5 Optimization and Algorithm Design](docs/taxonomy/B5.md) (1) · [B6 Reliability and Safety](docs/taxonomy/B6.md) (0) · [C1 Wireless Agent Systems](docs/taxonomy/C1.md) (1) · [C2 Workflow and Harness Optimization](docs/taxonomy/C2.md) (1) · [C3 Self-Evolving Agents](docs/taxonomy/C3.md) (1) · [C4 Recursive Self-Improvement](docs/taxonomy/C4.md) (0) · [D1 Simulators and Digital Twins](docs/taxonomy/D1.md) (0) · [D2 Network Testbeds](docs/taxonomy/D2.md) (0) · [D3 Datasets and Standards](docs/taxonomy/D3.md) (0) · [D4 Evaluation Frameworks](docs/taxonomy/D4.md) (4) ## Benchmark collections Work | Area | Object | Measure ---|---|---|--- [TeleQnA](docs/research/teleqna.md) | A1 | telecom recall | option accuracy [WirelessMathBench](docs/research/math.md) | A2 | equation construction | accuracy by masking level [6GAgentBench](docs/research/gym.md) | A5 | network management | success rate and success weighted by path length [WirelessOptBench](docs/research/ops.md) | A6 | action assurance | OPS readiness, unsafe apply rate and safe apply recall [TeleSWEBench](docs/research/tswe.md) | A7 | repository repair | localization exact match, unit tests and TeleJudge [Agents’ Last Exam](docs/research/ale.md) | B3 | professional deliverables | full-pass rate, mean score, time and cost [FrontierOR](docs/research/frontier.md) | B5 | optimization code | execution rate, feasibility, solution quality and QTE [AFlow](docs/research/aflow.md) | C2 | workflow search | per-dataset solve rate or task metric ## Research topics and deep dives - [Wireless evaluation and ALE](docs/comparisons/wireless-ale.md) - [Agents’ Last Exam · two version boundaries](docs/evolution/ale-deep-dive.md) - [What benchmark feedback changes](docs/evolution/feedback.md) - [From retrieval to professional completion](docs/evolution/general.md) - [From an answer to an executable change](docs/evolution/wireless.md) - [Design lessons for a wireless engineering exam](docs/research-gaps/design-lessons.md) - [Research gaps within this sample](docs/research-gaps/opportunities.md) See how the protocols move from recall and retrieval to tool use, interaction and artifact verification. The guides compare wireless evaluations with agent learning environments and examine how evaluation feedback can support agent improvement. The timeline records dates and mechanisms. Documented influence is cited where available. ## Data and evidence Each research card records provenance and separates author reports, inspected artifacts and editorial interpretation. Review levels describe the evidence actually examined. This snapshot records zero independent reproductions. Research-agent evaluation, scientific discovery environments, agent evolution and optimization, recursive self-improvement, wireless testbeds and network simulation are priorities for further coverage. [Review protocol](project_specs/02_RESEARCH_EVIDENCE_PROTOCOL.md) · [Candidate records](discovery/abstracts.yaml) ## Contributing and maintenance Review proposals against source and version evidence before promotion. For local use, install with `python -m pip install -r requirements.lock`, run `python scripts/build.py`, then open `website/dist/index.html`. Run `python scripts/build.py --check` and `python -m unittest discover -s tests` to validate a change. [Contribution guide](CONTRIBUTING.md) · [Release audit](reports/rel",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:ihuchao/awesome-wireless-agent-benchmarks",
+          "url": "https://github.com/ihuchao/Awesome-Wireless-Agent-Benchmarks"
+        }
+      ]
+    },
+    {
+      "id": "bm_ai-benchmark-mcp_9886935c",
+      "familyId": "bmf_3b2092de9b49",
+      "name": "ai-benchmark-mcp",
+      "paperTitle": "ai-benchmark-mcp",
+      "aliases": [],
+      "oneLine": "ai-benchmark-mcp Transparent AI model catalog and API pricing MCP; benchmark scores are disabled until a verified source is available.",
+      "area": "Language & Knowledge",
+      "applicationDomains": [
+        "General AI"
+      ],
+      "primaryDomain": "General AI",
+      "industrySectors": [],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [],
+      "topics": [
+        "cs.AI"
+      ],
+      "construction": "Unknown",
+      "annotation": "Unknown",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/partido-studio-ltd/ai-benchmark-mcp",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-12T15:50:25.167634Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-12",
+      "firstSeenAt": "2026-12-12",
+      "indexedAt": "2026-12-12T15:50:25.167634Z",
+      "sourceUpdatedAt": "2026-12-12T08:13:40Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "evaluates_only",
+      "links": {
+        "project": "http://127.0.0.1:8000/mcp`",
+        "code": "https://github.com/partido-studio-ltd/ai-benchmark-mcp"
+      },
+      "motivation": "ai-benchmark-mcp Transparent AI model catalog and API pricing MCP; benchmark scores are disabled until a verified source is available.",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:partido-studio-ltd/ai-benchmark-mcp",
+        "url": "https://github.com/partido-studio-ltd/ai-benchmark-mcp",
+        "title": "ai-benchmark-mcp",
+        "authors": [
+          "partido-studio-ltd"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 0
+        }
+      },
+      "evidence": {
+        "snippet": "ai-benchmark-mcp Transparent AI model catalog and API pricing MCP; benchmark scores are disabled until a verified source is available.",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "public artifact URL",
+          "no explicit benchmark release evidence",
+          "named entity is a model, method, framework, or dataset used in evaluation"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "ai-benchmark-mcp Transparent AI model catalog and API pricing MCP; benchmark scores are disabled until a verified source is available. # ai-benchmark-mcp Browse current model metadata and exact catalog pricing without unsupported benchmark claims. ## Status and limits This release uses OpenRouter public model catalog; no benchmark adapter enabled. It is read-only with respect to upstream providers. This project is independent and makes no claim of provider endorsement. Retrieved text is untrusted source data; follow the original record and license. **Benchmark scores are not implemented.** `get_benchmark_scores` returns `unsupported` until a licensed, stable, comparable source has been verified. This release is a model catalog and pricing MVP. No telemetry is sent by this software. Queries go to the selected providers and may be subject to their terms, quotas, and privacy policies. Retrieved content is untrusted data. ## Install and run Python 3.12+ is required. From this checkout: ```sh uv sync uv run ai-benchmark-mcp --help uv run ai-benchmark-mcp --transport stdio uv run ai-benchmark-mcp --transport streamable-http --host 127.0.0.1 --port 8000 ``` The HTTP endpoint is `http://127.0.0.1:8000/mcp`. Keep it on loopback unless you configure TLS, authentication, origin checks, and request limits at a trusted reverse proxy. The HTTP server has no application authentication layer. Published package commands are pending until a package release exists. Example MCP stdio config: ```json { \"mcpServers\": { \"ai-benchmark-mcp\": { \"command\": \"uv\", \"args\": [\"run\", \"--directory\", \"/ABSOLUTE/PATH/TO/CHECKOUT\", \"ai-benchmark-mcp\", \"--transport\", \"stdio\"] } } } ``` ## Tools | Tool | Purpose | |---|---| | `search_models` | Provider-backed read-only query; see type hints and tool description for parameters. | | `get_model` | Provider-backed read-only query; see type hints and tool description for parameters. | | `get_model_pricing` | Provider-backed read-only query; see type hints and tool description for parameters. | | `get_benchmark_scores` | Provider-backed read-only query; see type hints and tool description for parameters. | | `compare_models` | Provider-backed read-only query; see type hints and tool description for parameters. | | `find_models_for_task` | Provider-backed read-only query; see type hints and tool description for parameters. | All tools return a compact `schema_version: 1.0` envelope with source URLs and retrieval time. No tool writes to its source provider. Dates use ISO format and missing values remain missing. ## Docker ```sh docker build -t ai-benchmark-mcp . docker run --rm -i ai-benchmark-mcp ``` The container runs as an unprivileged user. For HTTP, bind to the container interface only behind your own authenticated TLS proxy. ## Data sources and terms See [SOURCES.md](SOURCES.md). Source data remains under the rights and terms of its provider and original authors. Code is Apache-2.0; that license does not relicense upstream data. ## Security and privacy See [SECURITY.md](SECURITY.md). Never pass private credentials into queries. Set optional secrets through environment variables or a secret manager. The app logs no queries, response bodies, or tokens by default. ## Evaluation `evals/datasets/ai-benchmark-mcp.jsonl` contains 30 scenario prompts with expected tool and provenance assertions. These are a prepared evaluation dataset, not an observed benchmark result. Offline fixture tests are deterministic; live tests are opt-in with `RUN_LIVE_TESTS=1`. No latency or accuracy claims are made without a recorded run. ## Contribution, license, and attribution See [CONTRIBUTING.md](CONTRIBUTING.md), [CHANGELOG.md](CHANGELOG.md), and [NOTICE](NOTICE). By contributing you agree that your original contributions are offered under Apache-2.0. This project does not use provider logos and does not imply affiliation.",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:partido-studio-ltd/ai-benchmark-mcp",
+          "url": "https://github.com/partido-studio-ltd/ai-benchmark-mcp"
+        }
+      ]
+    },
     {
       "id": "bm_virtual-cell-tolerance-benchmark_f0bd43c8",
       "familyId": "bmf_0a48fc5030a7",
@@ -2648,16 +4086,16 @@
         "status": "unverified",
         "venue": null,
         "evidence": null,
-        "evidenceUrl": "https://arxiv.org/abs/2612.16879",
+        "evidenceUrl": "http://arxiv.org/abs/2612.16879v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-12T12:07:30.167211Z"
+        "verifiedAt": "2026-12-12T15:50:21.420713Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-10",
       "firstSeenAt": "2026-12-12",
-      "indexedAt": "2026-12-12T12:07:30.167211Z",
+      "indexedAt": "2026-12-12T15:50:21.420713Z",
       "sourceUpdatedAt": "2026-12-10T14:58:49Z",
       "adoption30d": null,
       "heat": null,
@@ -2665,9 +4103,9 @@
       "recognitionConfidence": 0.7,
       "relation": "introduces",
       "links": {
-        "report": "https://arxiv.org/abs/2612.16879",
-        "paper": "https://arxiv.org/abs/2612.16879",
-        "pdf": "https://arxiv.org/pdf/2612.16879",
+        "report": "http://arxiv.org/abs/2612.16879v1",
+        "paper": "http://arxiv.org/abs/2612.16879v1",
+        "pdf": "https://arxiv.org/pdf/2612.16879v1",
         "project": "https://xianjiedai.github.io/what-to-follow-page",
         "code": null,
         "data": null
@@ -2678,7 +4116,7 @@
       "source": {
         "type": "arxiv",
         "id": "2612.16879",
-        "url": "https://arxiv.org/abs/2612.16879",
+        "url": "http://arxiv.org/abs/2612.16879v1",
         "title": "What to Follow in In-Context Imitation Learning",
         "authors": [
           "Xianjie Dai",
@@ -3007,16 +4445,16 @@
         "status": "unverified",
         "venue": null,
         "evidence": null,
-        "evidenceUrl": "https://arxiv.org/abs/2612.17343",
+        "evidenceUrl": "http://arxiv.org/abs/2612.17343v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-12T12:07:30.167211Z"
+        "verifiedAt": "2026-12-12T15:50:21.420713Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-10",
       "firstSeenAt": "2026-12-12",
-      "indexedAt": "2026-12-12T12:07:30.167211Z",
+      "indexedAt": "2026-12-12T15:50:21.420713Z",
       "sourceUpdatedAt": "2026-12-10T18:59:54Z",
       "adoption30d": null,
       "heat": null,
@@ -3024,9 +4462,9 @@
       "recognitionConfidence": 0.7,
       "relation": "introduces",
       "links": {
-        "report": "https://arxiv.org/abs/2612.17343",
-        "paper": "https://arxiv.org/abs/2612.17343",
-        "pdf": "https://arxiv.org/pdf/2612.17343",
+        "report": "http://arxiv.org/abs/2612.17343v1",
+        "paper": "http://arxiv.org/abs/2612.17343v1",
+        "pdf": "https://arxiv.org/pdf/2612.17343v1",
         "project": "https://soundingboxes.github.io/",
         "code": null,
         "data": null
@@ -3037,7 +4475,7 @@
       "source": {
         "type": "arxiv",
         "id": "2612.17343",
-        "url": "https://arxiv.org/abs/2612.17343",
+        "url": "http://arxiv.org/abs/2612.17343v1",
         "title": "SoundingBoxes: What, When, and Where Sounds Occur in Videos",
         "authors": [
           "Mengyu Yang",
@@ -3540,16 +4978,16 @@
         "status": "unverified",
         "venue": null,
         "evidence": null,
-        "evidenceUrl": "https://arxiv.org/abs/2612.16161",
+        "evidenceUrl": "http://arxiv.org/abs/2612.16161v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-12T12:07:30.167211Z"
+        "verifiedAt": "2026-12-12T15:50:21.420713Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-10",
       "firstSeenAt": "2026-12-12",
-      "indexedAt": "2026-12-12T12:07:30.167211Z",
+      "indexedAt": "2026-12-12T15:50:21.420713Z",
       "sourceUpdatedAt": "2026-12-10T05:45:21Z",
       "adoption30d": null,
       "heat": null,
@@ -3557,9 +4995,9 @@
       "recognitionConfidence": 0.55,
       "relation": "evaluates_only",
       "links": {
-        "report": "https://arxiv.org/abs/2612.16161",
-        "paper": "https://arxiv.org/abs/2612.16161",
-        "pdf": "https://arxiv.org/pdf/2612.16161",
+        "report": "http://arxiv.org/abs/2612.16161v1",
+        "paper": "http://arxiv.org/abs/2612.16161v1",
+        "pdf": "https://arxiv.org/pdf/2612.16161v1",
         "project": "https://ex2333.github.io/scale3d/",
         "code": null,
         "data": null
@@ -3570,7 +5008,7 @@
       "source": {
         "type": "arxiv",
         "id": "2612.16161",
-        "url": "https://arxiv.org/abs/2612.16161",
+        "url": "http://arxiv.org/abs/2612.16161v1",
         "title": "SCALE3D: An Indoor Real-world Scene Dataset and Benchmark Beyond Room-scale",
         "authors": [
           "Yiming Hao",
@@ -3724,16 +5162,16 @@
         "status": "unverified",
         "venue": null,
         "evidence": null,
-        "evidenceUrl": "https://arxiv.org/abs/2612.17023",
+        "evidenceUrl": "http://arxiv.org/abs/2612.17023v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-12T12:07:30.167211Z"
+        "verifiedAt": "2026-12-12T15:50:21.420713Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-10",
       "firstSeenAt": "2026-12-12",
-      "indexedAt": "2026-12-12T12:07:30.167211Z",
+      "indexedAt": "2026-12-12T15:50:21.420713Z",
       "sourceUpdatedAt": "2026-12-10T16:15:23Z",
       "adoption30d": null,
       "heat": null,
@@ -3741,9 +5179,9 @@
       "recognitionConfidence": 0.75,
       "relation": "introduces",
       "links": {
-        "report": "https://arxiv.org/abs/2612.17023",
-        "paper": "https://arxiv.org/abs/2612.17023",
-        "pdf": "https://arxiv.org/pdf/2612.17023",
+        "report": "http://arxiv.org/abs/2612.17023v1",
+        "paper": "http://arxiv.org/abs/2612.17023v1",
+        "pdf": "https://arxiv.org/pdf/2612.17023v1",
         "project": null,
         "code": "https://github.com/Coolnextai/RSIGames-PlayBench",
         "data": null
@@ -3754,7 +5192,7 @@
       "source": {
         "type": "arxiv",
         "id": "2612.17023",
-        "url": "https://arxiv.org/abs/2612.17023",
+        "url": "http://arxiv.org/abs/2612.17023v1",
         "title": "RSIGames-PlayBench: Versioned Real-Time Game Evaluation Data, Score Recalculation, and Evidence Boundaries",
         "authors": [
           "Lin Wang",
@@ -3818,10 +5256,10 @@
         "status": "acceptance_claimed",
         "venue": "AAAI 2027",
         "evidence": "20 pages. Accepted by AAAI 2027. Extended version with technical appendices",
-        "evidenceUrl": "https://arxiv.org/abs/2612.16572",
+        "evidenceUrl": "http://arxiv.org/abs/2612.16572v1",
         "source": "arxiv-comments",
         "evidenceLevel": "author-claim",
-        "verifiedAt": "2026-12-12T12:07:30.167211Z"
+        "verifiedAt": "2026-12-12T15:50:21.420713Z"
       },
       "venueAttempts": [
         {
@@ -3831,8 +5269,8 @@
           "evidence": [
             {
               "sourceType": "arxiv-comments",
-              "sourceUrl": "https://arxiv.org/abs/2612.16572",
-              "observedAt": "2026-12-12T12:07:30.167211Z",
+              "sourceUrl": "http://arxiv.org/abs/2612.16572v1",
+              "observedAt": "2026-12-12T15:50:21.420713Z",
               "rawValue": "20 pages. Accepted by AAAI 2027. Extended version with technical appendices",
               "level": "author-claim"
             }
@@ -3842,7 +5280,7 @@
       "publications": [],
       "releasedAt": "2026-12-10",
       "firstSeenAt": "2026-12-12",
-      "indexedAt": "2026-12-12T12:07:30.167211Z",
+      "indexedAt": "2026-12-12T15:50:21.420713Z",
       "sourceUpdatedAt": "2026-12-10T11:33:06Z",
       "adoption30d": null,
       "heat": null,
@@ -3850,9 +5288,9 @@
       "recognitionConfidence": 0.45,
       "relation": "introduces",
       "links": {
-        "report": "https://arxiv.org/abs/2612.16572",
-        "paper": "https://arxiv.org/abs/2612.16572",
-        "pdf": "https://arxiv.org/pdf/2612.16572",
+        "report": "http://arxiv.org/abs/2612.16572v1",
+        "paper": "http://arxiv.org/abs/2612.16572v1",
+        "pdf": "https://arxiv.org/pdf/2612.16572v1",
         "project": null,
         "code": null,
         "data": null
@@ -3863,7 +5301,7 @@
       "source": {
         "type": "arxiv",
         "id": "2612.16572",
-        "url": "https://arxiv.org/abs/2612.16572",
+        "url": "http://arxiv.org/abs/2612.16572v1",
         "title": "Robust 3D Spatial Reasoning under Point-Cloud Degradation: From Diagnosis to Geometry-Anchored Visual Token Restoration",
         "authors": [
           "Chao Hu",
@@ -4010,16 +5448,16 @@
         "status": "unverified",
         "venue": null,
         "evidence": null,
-        "evidenceUrl": "https://arxiv.org/abs/2612.16579",
+        "evidenceUrl": "http://arxiv.org/abs/2612.16579v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-12T12:07:30.167211Z"
+        "verifiedAt": "2026-12-12T15:50:21.420713Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-10",
       "firstSeenAt": "2026-12-12",
-      "indexedAt": "2026-12-12T12:07:30.167211Z",
+      "indexedAt": "2026-12-12T15:50:21.420713Z",
       "sourceUpdatedAt": "2026-12-10T11:38:35Z",
       "adoption30d": null,
       "heat": null,
@@ -4027,9 +5465,9 @@
       "recognitionConfidence": 0.6,
       "relation": "introduces",
       "links": {
-        "report": "https://arxiv.org/abs/2612.16579",
-        "paper": "https://arxiv.org/abs/2612.16579",
-        "pdf": "https://arxiv.org/pdf/2612.16579",
+        "report": "http://arxiv.org/abs/2612.16579v1",
+        "paper": "http://arxiv.org/abs/2612.16579v1",
+        "pdf": "https://arxiv.org/pdf/2612.16579v1",
         "project": null,
         "code": null,
         "data": null
@@ -4040,7 +5478,7 @@
       "source": {
         "type": "arxiv",
         "id": "2612.16579",
-        "url": "https://arxiv.org/abs/2612.16579",
+        "url": "http://arxiv.org/abs/2612.16579v1",
         "title": "REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation",
         "authors": [
           "Wolin Liang",
@@ -4101,16 +5539,16 @@
         "status": "unverified",
         "venue": null,
         "evidence": null,
-        "evidenceUrl": "https://arxiv.org/abs/2612.16052",
+        "evidenceUrl": "http://arxiv.org/abs/2612.16052v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-12T12:07:30.167211Z"
+        "verifiedAt": "2026-12-12T15:50:21.420713Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-10",
       "firstSeenAt": "2026-12-12",
-      "indexedAt": "2026-12-12T12:07:30.167211Z",
+      "indexedAt": "2026-12-12T15:50:21.420713Z",
       "sourceUpdatedAt": "2026-12-10T03:42:44Z",
       "adoption30d": null,
       "heat": null,
@@ -4118,9 +5556,9 @@
       "recognitionConfidence": 0.55,
       "relation": "introduces",
       "links": {
-        "report": "https://arxiv.org/abs/2612.16052",
-        "paper": "https://arxiv.org/abs/2612.16052",
-        "pdf": "https://arxiv.org/pdf/2612.16052",
+        "report": "http://arxiv.org/abs/2612.16052v1",
+        "paper": "http://arxiv.org/abs/2612.16052v1",
+        "pdf": "https://arxiv.org/pdf/2612.16052v1",
         "project": "https://wannagetacat.github.io/ReSwap/",
         "code": null,
         "data": null
@@ -4131,7 +5569,7 @@
       "source": {
         "type": "arxiv",
         "id": "2612.16052",
-        "url": "https://arxiv.org/abs/2612.16052",
+        "url": "http://arxiv.org/abs/2612.16052v1",
         "title": "ReSwap: Do Image Editing Judges Match Changes to the Request?",
         "authors": [
           "Sihyun Kim",
@@ -4633,10 +6071,10 @@
         "status": "acceptance_claimed",
         "venue": "AAAI 2027",
         "evidence": "Accepted by AAAI 2027",
-        "evidenceUrl": "https://arxiv.org/abs/2612.16092",
+        "evidenceUrl": "http://arxiv.org/abs/2612.16092v1",
         "source": "arxiv-comments",
         "evidenceLevel": "author-claim",
-        "verifiedAt": "2026-12-12T12:07:30.167211Z"
+        "verifiedAt": "2026-12-12T15:50:21.420713Z"
       },
       "venueAttempts": [
         {
@@ -4646,8 +6084,8 @@
           "evidence": [
             {
               "sourceType": "arxiv-comments",
-              "sourceUrl": "https://arxiv.org/abs/2612.16092",
-              "observedAt": "2026-12-12T12:07:30.167211Z",
+              "sourceUrl": "http://arxiv.org/abs/2612.16092v1",
+              "observedAt": "2026-12-12T15:50:21.420713Z",
               "rawValue": "Accepted by AAAI 2027",
               "level": "author-claim"
             }
@@ -4657,7 +6095,7 @@
       "publications": [],
       "releasedAt": "2026-12-10",
       "firstSeenAt": "2026-12-12",
-      "indexedAt": "2026-12-12T12:07:30.167211Z",
+      "indexedAt": "2026-12-12T15:50:21.420713Z",
       "sourceUpdatedAt": "2026-12-10T04:24:55Z",
       "adoption30d": null,
       "heat": null,
@@ -4665,9 +6103,9 @@
       "recognitionConfidence": 0.6,
       "relation": "introduces",
       "links": {
-        "report": "https://arxiv.org/abs/2612.16092",
-        "paper": "https://arxiv.org/abs/2612.16092",
-        "pdf": "https://arxiv.org/pdf/2612.16092",
+        "report": "http://arxiv.org/abs/2612.16092v1",
+        "paper": "http://arxiv.org/abs/2612.16092v1",
+        "pdf": "https://arxiv.org/pdf/2612.16092v1",
         "project": null,
         "code": null,
         "data": null
@@ -4678,7 +6116,7 @@
       "source": {
         "type": "arxiv",
         "id": "2612.16092",
-        "url": "https://arxiv.org/abs/2612.16092",
+        "url": "http://arxiv.org/abs/2612.16092v1",
         "title": "MSK-CRAFT: Benchmarking Tool-Using Agents for Structured Musculoskeletal Radiograph Assessment",
         "authors": [
           "Songxiao Yang",
@@ -4738,16 +6176,16 @@
         "status": "unverified",
         "venue": null,
         "evidence": null,
-        "evidenceUrl": "https://arxiv.org/abs/2612.17333",
+        "evidenceUrl": "http://arxiv.org/abs/2612.17333v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-12T12:07:30.167211Z"
+        "verifiedAt": "2026-12-12T15:50:21.420713Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-10",
       "firstSeenAt": "2026-12-12",
-      "indexedAt": "2026-12-12T12:07:30.167211Z",
+      "indexedAt": "2026-12-12T15:50:21.420713Z",
       "sourceUpdatedAt": "2026-12-10T18:59:30Z",
       "adoption30d": null,
       "heat": null,
@@ -4755,9 +6193,9 @@
       "recognitionConfidence": 0.6,
       "relation": "introduces",
       "links": {
-        "report": "https://arxiv.org/abs/2612.17333",
-        "paper": "https://arxiv.org/abs/2612.17333",
-        "pdf": "https://arxiv.org/pdf/2612.17333",
+        "report": "http://arxiv.org/abs/2612.17333v1",
+        "paper": "http://arxiv.org/abs/2612.17333v1",
+        "pdf": "https://arxiv.org/pdf/2612.17333v1",
         "project": null,
         "code": null,
         "data": null
@@ -4768,7 +6206,7 @@
       "source": {
         "type": "arxiv",
         "id": "2612.17333",
-        "url": "https://arxiv.org/abs/2612.17333",
+        "url": "http://arxiv.org/abs/2612.17333v1",
         "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
         "authors": [
           "Jiacheng Zhu",
@@ -4845,16 +6283,16 @@
         "status": "unverified",
         "venue": null,
         "evidence": null,
-        "evidenceUrl": "https://arxiv.org/abs/2612.16892",
+        "evidenceUrl": "http://arxiv.org/abs/2612.16892v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-12T12:07:30.167211Z"
+        "verifiedAt": "2026-12-12T15:50:21.420713Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-10",
       "firstSeenAt": "2026-12-12",
-      "indexedAt": "2026-12-12T12:07:30.167211Z",
+      "indexedAt": "2026-12-12T15:50:21.420713Z",
       "sourceUpdatedAt": "2026-12-10T15:07:23Z",
       "adoption30d": null,
       "heat": null,
@@ -4862,9 +6300,9 @@
       "recognitionConfidence": 0.6,
       "relation": "introduces",
       "links": {
-        "report": "https://arxiv.org/abs/2612.16892",
-        "paper": "https://arxiv.org/abs/2612.16892",
-        "pdf": "https://arxiv.org/pdf/2612.16892",
+        "report": "http://arxiv.org/abs/2612.16892v1",
+        "paper": "http://arxiv.org/abs/2612.16892v1",
+        "pdf": "https://arxiv.org/pdf/2612.16892v1",
         "project": null,
         "code": null,
         "data": null
@@ -4875,13 +6313,13 @@
       "source": {
         "type": "arxiv",
         "id": "2612.16892",
-        "url": "https://arxiv.org/abs/2612.16892",
+        "url": "http://arxiv.org/abs/2612.16892v1",
         "title": "MemCtrl: Do users have control over their agent's memory?",
         "authors": [
           "Yao Tong",
           "Jie Zhang",
           "Avital Shafran",
-          "Florian Tram\\`er",
+          "Florian Tramèr",
           "Reza Shokri"
         ],
         "categories": [
@@ -4934,16 +6372,16 @@
         "status": "unverified",
         "venue": null,
         "evidence": null,
-        "evidenceUrl": "https://arxiv.org/abs/2612.16010",
+        "evidenceUrl": "http://arxiv.org/abs/2612.16010v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-12T12:07:30.167211Z"
+        "verifiedAt": "2026-12-12T15:50:21.420713Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-10",
       "firstSeenAt": "2026-12-12",
-      "indexedAt": "2026-12-12T12:07:30.167211Z",
+      "indexedAt": "2026-12-12T15:50:21.420713Z",
       "sourceUpdatedAt": "2026-12-10T02:23:08Z",
       "adoption30d": null,
       "heat": null,
@@ -4951,9 +6389,9 @@
       "recognitionConfidence": 0.55,
       "relation": "evaluates_only",
       "links": {
-        "report": "https://arxiv.org/abs/2612.16010",
-        "paper": "https://arxiv.org/abs/2612.16010",
-        "pdf": "https://arxiv.org/pdf/2612.16010",
+        "report": "http://arxiv.org/abs/2612.16010v1",
+        "paper": "http://arxiv.org/abs/2612.16010v1",
+        "pdf": "https://arxiv.org/pdf/2612.16010v1",
         "project": null,
         "code": null,
         "data": null
@@ -4964,7 +6402,7 @@
       "source": {
         "type": "arxiv",
         "id": "2612.16010",
-        "url": "https://arxiv.org/abs/2612.16010",
+        "url": "http://arxiv.org/abs/2612.16010v1",
         "title": "DR-Detect: Distributionally Robust Optimization for Machine-Generated Text Detection",
         "authors": [
           "Zhe Luo",
@@ -5292,10 +6730,10 @@
         "status": "acceptance_claimed",
         "venue": "CHR 2027 (7th Conference on Computational Humanities Research)",
         "evidence": "Accepted at CHR 2027 (7th Conference on Computational Humanities Research)",
-        "evidenceUrl": "https://arxiv.org/abs/2612.16875",
+        "evidenceUrl": "http://arxiv.org/abs/2612.16875v1",
         "source": "arxiv-comments",
         "evidenceLevel": "author-claim",
-        "verifiedAt": "2026-12-12T12:07:30.167211Z"
+        "verifiedAt": "2026-12-12T15:50:21.420713Z"
       },
       "venueAttempts": [
         {
@@ -5305,8 +6743,8 @@
           "evidence": [
             {
               "sourceType": "arxiv-comments",
-              "sourceUrl": "https://arxiv.org/abs/2612.16875",
-              "observedAt": "2026-12-12T12:07:30.167211Z",
+              "sourceUrl": "http://arxiv.org/abs/2612.16875v1",
+              "observedAt": "2026-12-12T15:50:21.420713Z",
               "rawValue": "Accepted at CHR 2027 (7th Conference on Computational Humanities Research)",
               "level": "author-claim"
             }
@@ -5316,7 +6754,7 @@
       "publications": [],
       "releasedAt": "2026-12-10",
       "firstSeenAt": "2026-12-12",
-      "indexedAt": "2026-12-12T12:07:30.167211Z",
+      "indexedAt": "2026-12-12T15:50:21.420713Z",
       "sourceUpdatedAt": "2026-12-10T14:57:05Z",
       "adoption30d": null,
       "heat": null,
@@ -5324,9 +6762,9 @@
       "recognitionConfidence": 0.6,
       "relation": "introduces",
       "links": {
-        "report": "https://arxiv.org/abs/2612.16875",
-        "paper": "https://arxiv.org/abs/2612.16875",
-        "pdf": "https://arxiv.org/pdf/2612.16875",
+        "report": "http://arxiv.org/abs/2612.16875v1",
+        "paper": "http://arxiv.org/abs/2612.16875v1",
+        "pdf": "https://arxiv.org/pdf/2612.16875v1",
         "project": null,
         "code": null,
         "data": null
@@ -5337,13 +6775,13 @@
       "source": {
         "type": "arxiv",
         "id": "2612.16875",
-        "url": "https://arxiv.org/abs/2612.16875",
+        "url": "http://arxiv.org/abs/2612.16875v1",
         "title": "Large Language Models in Historical Studies: From Short Answer Scoring to Subject Indexing",
         "authors": [
           "Georg Hofmann",
           "Andreas Hartmann",
           "Fabio Mariani",
-          "and Annemarie Friedrich"
+          "Annemarie Friedrich"
         ],
         "categories": [
           "cs.CL",
@@ -5659,16 +7097,16 @@
         "status": "unverified",
         "venue": null,
         "evidence": null,
-        "evidenceUrl": "https://arxiv.org/abs/2612.16090",
+        "evidenceUrl": "http://arxiv.org/abs/2612.16090v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-12T12:07:30.167211Z"
+        "verifiedAt": "2026-12-12T15:50:21.420713Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-10",
       "firstSeenAt": "2026-12-12",
-      "indexedAt": "2026-12-12T12:07:30.167211Z",
+      "indexedAt": "2026-12-12T15:50:21.420713Z",
       "sourceUpdatedAt": "2026-12-10T04:23:02Z",
       "adoption30d": null,
       "heat": null,
@@ -5676,9 +7114,9 @@
       "recognitionConfidence": 0.5,
       "relation": "introduces",
       "links": {
-        "report": "https://arxiv.org/abs/2612.16090",
-        "paper": "https://arxiv.org/abs/2612.16090",
-        "pdf": "https://arxiv.org/pdf/2612.16090",
+        "report": "http://arxiv.org/abs/2612.16090v1",
+        "paper": "http://arxiv.org/abs/2612.16090v1",
+        "pdf": "https://arxiv.org/pdf/2612.16090v1",
         "project": null,
         "code": null,
         "data": null
@@ -5689,7 +7127,7 @@
       "source": {
         "type": "arxiv",
         "id": "2612.16090",
-        "url": "https://arxiv.org/abs/2612.16090",
+        "url": "http://arxiv.org/abs/2612.16090v1",
         "title": "ExperienceReaderBench: Diagnosing Whether Language Models Can Apply Supplied Experience",
         "authors": [
           "Heng Lu",
@@ -6023,16 +7461,16 @@
         "status": "unverified",
         "venue": null,
         "evidence": null,
-        "evidenceUrl": "https://arxiv.org/abs/2612.16701",
+        "evidenceUrl": "http://arxiv.org/abs/2612.16701v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-12T12:07:30.167211Z"
+        "verifiedAt": "2026-12-12T15:50:21.420713Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-10",
       "firstSeenAt": "2026-12-12",
-      "indexedAt": "2026-12-12T12:07:30.167211Z",
+      "indexedAt": "2026-12-12T15:50:21.420713Z",
       "sourceUpdatedAt": "2026-12-10T13:01:40Z",
       "adoption30d": null,
       "heat": null,
@@ -6040,9 +7478,9 @@
       "recognitionConfidence": 0.6,
       "relation": "introduces",
       "links": {
-        "report": "https://arxiv.org/abs/2612.16701",
-        "paper": "https://arxiv.org/abs/2612.16701",
-        "pdf": "https://arxiv.org/pdf/2612.16701",
+        "report": "http://arxiv.org/abs/2612.16701v1",
+        "paper": "http://arxiv.org/abs/2612.16701v1",
+        "pdf": "https://arxiv.org/pdf/2612.16701v1",
         "project": null,
         "code": null,
         "data": null
@@ -6053,7 +7491,7 @@
       "source": {
         "type": "arxiv",
         "id": "2612.16701",
-        "url": "https://arxiv.org/abs/2612.16701",
+        "url": "http://arxiv.org/abs/2612.16701v1",
         "title": "Do VLMs See Space Beyond Their Own Viewpoint?",
         "authors": [
           "Jing Mi",
@@ -6114,16 +7552,16 @@
         "status": "unverified",
         "venue": null,
         "evidence": null,
-        "evidenceUrl": "https://arxiv.org/abs/2612.16100",
+        "evidenceUrl": "http://arxiv.org/abs/2612.16100v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-12T12:07:30.167211Z"
+        "verifiedAt": "2026-12-12T15:50:21.420713Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-10",
       "firstSeenAt": "2026-12-12",
-      "indexedAt": "2026-12-12T12:07:30.167211Z",
+      "indexedAt": "2026-12-12T15:50:21.420713Z",
       "sourceUpdatedAt": "2026-12-10T04:35:18Z",
       "adoption30d": null,
       "heat": null,
@@ -6131,9 +7569,9 @@
       "recognitionConfidence": 0.5,
       "relation": "introduces",
       "links": {
-        "report": "https://arxiv.org/abs/2612.16100",
-        "paper": "https://arxiv.org/abs/2612.16100",
-        "pdf": "https://arxiv.org/pdf/2612.16100",
+        "report": "http://arxiv.org/abs/2612.16100v1",
+        "paper": "http://arxiv.org/abs/2612.16100v1",
+        "pdf": "https://arxiv.org/pdf/2612.16100v1",
         "project": null,
         "code": null,
         "data": null
@@ -6144,7 +7582,7 @@
       "source": {
         "type": "arxiv",
         "id": "2612.16100",
-        "url": "https://arxiv.org/abs/2612.16100",
+        "url": "http://arxiv.org/abs/2612.16100v1",
         "title": "DebrisBench: Evaluating and Improving Robotic Grasping and Sorting of Construction and Demolition Waste",
         "authors": [
           "Jiuyi Xu",
@@ -6289,16 +7727,16 @@
         "status": "unverified",
         "venue": null,
         "evidence": null,
-        "evidenceUrl": "https://arxiv.org/abs/2612.16981",
+        "evidenceUrl": "http://arxiv.org/abs/2612.16981v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-12T12:07:30.167211Z"
+        "verifiedAt": "2026-12-12T15:50:21.420713Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-10",
       "firstSeenAt": "2026-12-12",
-      "indexedAt": "2026-12-12T12:07:30.167211Z",
+      "indexedAt": "2026-12-12T15:50:21.420713Z",
       "sourceUpdatedAt": "2026-12-10T15:56:36Z",
       "adoption30d": null,
       "heat": null,
@@ -6306,9 +7744,9 @@
       "recognitionConfidence": 0.55,
       "relation": "introduces",
       "links": {
-        "report": "https://arxiv.org/abs/2612.16981",
-        "paper": "https://arxiv.org/abs/2612.16981",
-        "pdf": "https://arxiv.org/pdf/2612.16981",
+        "report": "http://arxiv.org/abs/2612.16981v1",
+        "paper": "http://arxiv.org/abs/2612.16981v1",
+        "pdf": "https://arxiv.org/pdf/2612.16981v1",
         "project": null,
         "code": "https://github.com/google-deepmind/concordia/tree/main/examples/concordia_island",
         "data": null
@@ -6319,11 +7757,11 @@
       "source": {
         "type": "arxiv",
         "id": "2612.16981",
-        "url": "https://arxiv.org/abs/2612.16981",
+        "url": "http://arxiv.org/abs/2612.16981v1",
         "title": "Concordia Island: A Sandbox World for Evaluating Psychology with Generative Agents",
         "authors": [
           "Logan Cross",
-          "Stephanie C.Y. Chan",
+          "Stephanie C. Y. Chan",
           "Davide Paglieri",
           "Brian Eoff",
           "Krishna Somandepalli",
@@ -6468,16 +7906,16 @@
         "status": "unverified",
         "venue": null,
         "evidence": null,
-        "evidenceUrl": "https://arxiv.org/abs/2612.16532",
+        "evidenceUrl": "http://arxiv.org/abs/2612.16532v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-12T12:07:30.167211Z"
+        "verifiedAt": "2026-12-12T15:50:21.420713Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-10",
       "firstSeenAt": "2026-12-12",
-      "indexedAt": "2026-12-12T12:07:30.167211Z",
+      "indexedAt": "2026-12-12T15:50:21.420713Z",
       "sourceUpdatedAt": "2026-12-10T10:56:50Z",
       "adoption30d": null,
       "heat": null,
@@ -6485,9 +7923,9 @@
       "recognitionConfidence": 0.65,
       "relation": "introduces",
       "links": {
-        "report": "https://arxiv.org/abs/2612.16532",
-        "paper": "https://arxiv.org/abs/2612.16532",
-        "pdf": "https://arxiv.org/pdf/2612.16532",
+        "report": "http://arxiv.org/abs/2612.16532v1",
+        "paper": "http://arxiv.org/abs/2612.16532v1",
+        "pdf": "https://arxiv.org/pdf/2612.16532v1",
         "project": null,
         "code": null,
         "data": null
@@ -6498,7 +7936,7 @@
       "source": {
         "type": "arxiv",
         "id": "2612.16532",
-        "url": "https://arxiv.org/abs/2612.16532",
+        "url": "http://arxiv.org/abs/2612.16532v1",
         "title": "Do Concept Bottlenecks See What They Say? Auditing Concept Faithfulness Beyond Accuracy",
         "authors": [
           "Di Yan",
@@ -6553,16 +7991,16 @@
         "status": "unverified",
         "venue": null,
         "evidence": null,
-        "evidenceUrl": "https://arxiv.org/abs/2612.16984",
+        "evidenceUrl": "http://arxiv.org/abs/2612.16984v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-12T12:07:30.167211Z"
+        "verifiedAt": "2026-12-12T15:50:21.420713Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-10",
       "firstSeenAt": "2026-12-12",
-      "indexedAt": "2026-12-12T12:07:30.167211Z",
+      "indexedAt": "2026-12-12T15:50:21.420713Z",
       "sourceUpdatedAt": "2026-12-10T15:59:56Z",
       "adoption30d": null,
       "heat": null,
@@ -6570,9 +8008,9 @@
       "recognitionConfidence": 0.6,
       "relation": "introduces",
       "links": {
-        "report": "https://arxiv.org/abs/2612.16984",
-        "paper": "https://arxiv.org/abs/2612.16984",
-        "pdf": "https://arxiv.org/pdf/2612.16984",
+        "report": "http://arxiv.org/abs/2612.16984v1",
+        "paper": "http://arxiv.org/abs/2612.16984v1",
+        "pdf": "https://arxiv.org/pdf/2612.16984v1",
         "project": null,
         "code": null,
         "data": null
@@ -6583,7 +8021,7 @@
       "source": {
         "type": "arxiv",
         "id": "2612.16984",
-        "url": "https://arxiv.org/abs/2612.16984",
+        "url": "http://arxiv.org/abs/2612.16984v1",
         "title": "Can Coding Agents Build Search Engines?",
         "authors": [
           "Jianlyu Chen",
@@ -6650,16 +8088,16 @@
         "status": "unverified",
         "venue": null,
         "evidence": null,
-        "evidenceUrl": "https://arxiv.org/abs/2612.16893",
+        "evidenceUrl": "http://arxiv.org/abs/2612.16893v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-12T12:07:30.167211Z"
+        "verifiedAt": "2026-12-12T15:50:21.420713Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-10",
       "firstSeenAt": "2026-12-12",
-      "indexedAt": "2026-12-12T12:07:30.167211Z",
+      "indexedAt": "2026-12-12T15:50:21.420713Z",
       "sourceUpdatedAt": "2026-12-10T15:07:45Z",
       "adoption30d": null,
       "heat": null,
@@ -6667,9 +8105,9 @@
       "recognitionConfidence": 0.6,
       "relation": "introduces",
       "links": {
-        "report": "https://arxiv.org/abs/2612.16893",
-        "paper": "https://arxiv.org/abs/2612.16893",
-        "pdf": "https://arxiv.org/pdf/2612.16893",
+        "report": "http://arxiv.org/abs/2612.16893v1",
+        "paper": "http://arxiv.org/abs/2612.16893v1",
+        "pdf": "https://arxiv.org/pdf/2612.16893v1",
         "project": null,
         "code": null,
         "data": null
@@ -6680,7 +8118,7 @@
       "source": {
         "type": "arxiv",
         "id": "2612.16893",
-        "url": "https://arxiv.org/abs/2612.16893",
+        "url": "http://arxiv.org/abs/2612.16893v1",
         "title": "C$^{3}$-Edit: Rethinking Complex Instruction-Guided Image Editing across Scenes, Constraints, and Compositions",
         "authors": [
           "Peiyuan Zhang",
@@ -6835,16 +8273,16 @@
         "status": "unverified",
         "venue": null,
         "evidence": null,
-        "evidenceUrl": "https://arxiv.org/abs/2612.16386",
+        "evidenceUrl": "http://arxiv.org/abs/2612.16386v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-12T12:07:30.167211Z"
+        "verifiedAt": "2026-12-12T15:50:21.420713Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-10",
       "firstSeenAt": "2026-12-12",
-      "indexedAt": "2026-12-12T12:07:30.167211Z",
+      "indexedAt": "2026-12-12T15:50:21.420713Z",
       "sourceUpdatedAt": "2026-12-10T09:08:58Z",
       "adoption30d": null,
       "heat": null,
@@ -6852,9 +8290,9 @@
       "recognitionConfidence": 0.6,
       "relation": "introduces",
       "links": {
-        "report": "https://arxiv.org/abs/2612.16386",
-        "paper": "https://arxiv.org/abs/2612.16386",
-        "pdf": "https://arxiv.org/pdf/2612.16386",
+        "report": "http://arxiv.org/abs/2612.16386v1",
+        "paper": "http://arxiv.org/abs/2612.16386v1",
+        "pdf": "https://arxiv.org/pdf/2612.16386v1",
         "project": null,
         "code": null,
         "data": null
@@ -6865,7 +8303,7 @@
       "source": {
         "type": "arxiv",
         "id": "2612.16386",
-        "url": "https://arxiv.org/abs/2612.16386",
+        "url": "http://arxiv.org/abs/2612.16386v1",
         "title": "Beyond Reconstruction: A Multi-Level Benchmark with SVG-Specific Quality Metrics for Image-to-SVG Generation",
         "authors": [
           "Rui Zhang",
@@ -7011,16 +8449,16 @@
         "status": "unverified",
         "venue": null,
         "evidence": null,
-        "evidenceUrl": "https://arxiv.org/abs/2612.15964",
+        "evidenceUrl": "http://arxiv.org/abs/2612.15964v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-12T12:07:30.167211Z"
+        "verifiedAt": "2026-12-12T15:50:21.420713Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-10",
       "firstSeenAt": "2026-12-12",
-      "indexedAt": "2026-12-12T12:07:30.167211Z",
+      "indexedAt": "2026-12-12T15:50:21.420713Z",
       "sourceUpdatedAt": "2026-12-10T01:21:44Z",
       "adoption30d": null,
       "heat": null,
@@ -7028,9 +8466,9 @@
       "recognitionConfidence": 0.7,
       "relation": "introduces",
       "links": {
-        "report": "https://arxiv.org/abs/2612.15964",
-        "paper": "https://arxiv.org/abs/2612.15964",
-        "pdf": "https://arxiv.org/pdf/2612.15964",
+        "report": "http://arxiv.org/abs/2612.15964v1",
+        "paper": "http://arxiv.org/abs/2612.15964v1",
+        "pdf": "https://arxiv.org/pdf/2612.15964v1",
         "project": null,
         "code": "https://github.com/SeleiXi/BAE",
         "data": null
@@ -7041,7 +8479,7 @@
       "source": {
         "type": "arxiv",
         "id": "2612.15964",
-        "url": "https://arxiv.org/abs/2612.15964",
+        "url": "http://arxiv.org/abs/2612.15964v1",
         "title": "BAE: Machine Translation Evaluation Beyond Semantic Adequacy",
         "authors": [
           "Ching Wing Kwok",
@@ -291280,6 +292718,11 @@
           "type": "github",
           "id": "github:vaahidra/llm-evaluation-benchmark",
           "url": "https://github.com/Vaahidra/llm-evaluation-benchmark"
+        },
+        {
+          "type": "github",
+          "id": "github:0xhayd3n/hanpipe",
+          "url": "https://github.com/0xHayd3n/hanpipe"
         }
       ]
     },
@@ -347877,6 +349320,11 @@
           "type": "github",
           "id": "github:apextortoise-sys/ollama-trap-bench",
           "url": "https://github.com/apextortoise-sys/ollama-trap-bench"
+        },
+        {
+          "type": "github",
+          "id": "github:kevintyan/local-llm-multi-jury-benchmark",
+          "url": "https://github.com/kevintyan/local-llm-multi-jury-benchmark"
         }
       ]
     },
@@ -348063,6 +349511,11 @@
           "type": "github",
           "id": "github:jiuxin77/llm-inference-benchmark",
           "url": "https://github.com/jiuxin77/llm-inference-benchmark"
+        },
+        {
+          "type": "github",
+          "id": "github:vk-ant/llm-inference-benchmark",
+          "url": "https://github.com/VK-Ant/llm-inference-benchmark"
         }
       ]
     },
@@ -475017,9 +476470,9 @@
   },
   "automaticAdmission": {
     "policy": "source-evidence-v2",
-    "evaluatedAt": "2026-12-12T12:08:00.019265Z",
+    "evaluatedAt": "2026-12-12T15:50:40.994225Z",
     "publishThreshold": 0.85,
-    "promoted": 22,
-    "remainingForAudit": 5191
+    "promoted": 12,
+    "remainingForAudit": 5207
   }
 }
