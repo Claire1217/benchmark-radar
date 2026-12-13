@@ -26,20 +26,20 @@
 ## Hot this month
 
 <!-- GENERATED_OVERVIEW_START -->
-<sub>Updated 2026-12-12 · benchmarks first released in December 2026</sub>
+<sub>Updated 2026-12-13 · benchmarks first released in December 2026</sub>
 
 | # | Benchmark | Field | Public signals |
 |---:|---|---|---|
 | 1 | **3AGameFactory-GameBench**<br><sub>[Paper](https://arxiv.org/abs/2612.01413) · [Code](https://github.com/OpenDCAI/GameFactory-3A)</sub> | Multi-Agent & Games | 59 HF votes · 1,855 GitHub stars |
-| 2 | **EmbodiVerse**<br><sub>[Paper](https://arxiv.org/abs/2612.04362) · [Code](https://github.com/MirroS-Lab/EmbodiVerse)</sub> | Document Understanding & OCR | 126 HF votes · 209 GitHub stars |
-| 3 | **RSI-Exam 1.0**<br><sub>[Paper](https://arxiv.org/abs/2612.12838) · [Code](https://github.com/aiming-lab/RSI-Exam)</sub> | Knowledge & Expert QA | 69 HF votes · 240 GitHub stars |
+| 2 | **RSI-Exam 1.0**<br><sub>[Paper](https://arxiv.org/abs/2612.12838) · [Code](https://github.com/aiming-lab/RSI-Exam)</sub> | Knowledge & Expert QA | 82 HF votes · 267 GitHub stars |
+| 3 | **EmbodiVerse**<br><sub>[Paper](https://arxiv.org/abs/2612.04362) · [Code](https://github.com/MirroS-Lab/EmbodiVerse)</sub> | Document Understanding & OCR | 126 HF votes · 209 GitHub stars |
 | 4 | **PrevisWorld**<br><sub>[Paper](https://arxiv.org/abs/2612.02018) · [Code](https://github.com/PrevisWorld/PrevisWorld)</sub> | Instruction Following | 45 HF votes · 255 GitHub stars |
 | 5 | **Cooperation Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.15271)</sub> | Multi-Agent & Games | 2,316 dataset downloads |
-| 6 | **HieraSIA-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.16110)</sub> | Image & Visual Reasoning | 98 dataset downloads |
-| 7 | **DuplexWorld-Omni**<br><sub>[Paper](https://arxiv.org/abs/2612.14354) · [Code](https://github.com/duplexworld/duplexworld-benchmark)</sub> | Chat, Writing & Preference | 52 dataset downloads |
-| 8 | **CERA-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.10377)</sub> | Health & Medicine | 38 dataset downloads |
-| 9 | **RSI4S-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.10785) · [Code](https://github.com/PKU-YuanGroup/RSI4S)</sub> | Science | 30 GitHub stars |
-| 10 | **InSite-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.02456)</sub> | Abstract Reasoning & Planning | 0 HF votes · 151 dataset downloads |
+| 6 | **OpticsLab**<br><sub>[Paper](https://arxiv.org/abs/2612.13082) · [Code](https://github.com/qhjqhj00/OpticsLab)</sub> | Science | 48 HF votes · 41 GitHub stars |
+| 7 | **TWMI-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.13699) · [Code](https://github.com/lxysl/TWMI-Bench)</sub> | Image & Visual Reasoning | 38 HF votes · 44 GitHub stars |
+| 8 | **HieraSIA-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.16110)</sub> | Image & Visual Reasoning | 98 dataset downloads |
+| 9 | **DuplexWorld-Omni**<br><sub>[Paper](https://arxiv.org/abs/2612.14354) · [Code](https://github.com/duplexworld/duplexworld-benchmark)</sub> | Chat, Writing & Preference | 52 dataset downloads |
+| 10 | **CERA-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.10377)</sub> | Health & Medicine | 38 dataset downloads |
 
 ### Explore the library
 

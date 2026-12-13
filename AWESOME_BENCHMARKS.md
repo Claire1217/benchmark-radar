@@ -10,7 +10,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 > This is a discovery index, not an endorsement or quality leaderboard. Ambiguous candidates are held for review, and missing resources remain unknown.
 
-**Snapshot:** 2026-12-12 · **Benchmark releases:** 3362
+**Snapshot:** 2026-12-13 · **Benchmark releases:** 3362
 
 ## Contents
 
@@ -243,7 +243,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 - **ContextWeave** (2026-08-05) — ContextWeave is a longitudinal benchmark for evaluating memory in office workflows, with 1,005 executable tasks from 14 participants. It measures workspace quality and preference alignment. [Paper](https://arxiv.org/abs/2608.04830) · [HF](https://huggingface.co/papers/2608.04830)
 - **FinPerMA** (2026-08-04) — FinPerMA evaluates personalized memory in LLM agents using frozen longitudinal investor trajectories with theory-informed impact rules. It includes a Post-Shock checkpoint to assess integration of material events into p… [Paper](https://arxiv.org/abs/2608.04095) · [HF](https://huggingface.co/papers/2608.04095)
 - **IBA-Bench** (2026-08-03) — IBA-Bench evaluates LLM agents on implicit behavioral alignment using longitudinal interaction histories, across nine application domains. [Paper](https://arxiv.org/abs/2608.02171) · [HF](https://huggingface.co/papers/2608.02171)
-- **AuthMem-Bench** (2026-08-03) — AuthMem-Bench evaluates authority collapse in persistent memory for LLM agents. It uses a paired benchmark holding claims and tasks fixed while varying source authority, measuring write-time collapse, authorization erro… [Paper](https://arxiv.org/abs/2608.01679) · [HF](https://huggingface.co/papers/2608.01679)
+- **AuthMem-Bench** (2026-08-03) — AuthMem-Bench evaluates authority collapse in persistent memory for LLM agents. It uses a paired benchmark holding claims and tasks fixed while varying source authority, measuring write-time collapse, authorization erro… [Paper](https://arxiv.org/abs/2608.01679) · [HF](https://huggingface.co/papers/2608.01679) · [Code](https://github.com/InspiringGroup-NeoLab/AuthMem-Bench)
 - **Setoka** (2026-07-29) — A benchmark for evaluating memory-augmented personalized agents on hierarchical user understanding from heterogeneous data, with four levels of user understanding and psychometrics-based synthetic data. [Paper](https://arxiv.org/abs/2607.27056) · [HF](https://huggingface.co/papers/2607.27056)
 - **PM-Bench** (2026-07-14) — PM-Bench evaluates prospective memory in LLM agents through a text-based simulated seven-day week. Agents must maintain user intentions, execute delayed intentions, and monitor latent environment changes while performin… [Paper](https://arxiv.org/abs/2607.12385) · [HF](https://huggingface.co/papers/2607.12385)
 - **MemOps** (2026-07-14) — MemOps evaluates conversational memory as a sequence of lifecycle operations (remembering, forgetting, updating, reflecting) with structured traces and six categories of operation-level probes, under adjacent-evidence a… [Paper](https://arxiv.org/abs/2607.12893) · [HF](https://huggingface.co/papers/2607.12893)
@@ -2343,7 +2343,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 ## Science
 
 - **SeeChem** (2026-12-09) — We introduce SeeChem, a diagnostic benchmark for evaluating 3D molecular reasoning in VLMs. [Paper](https://arxiv.org/abs/2612.14655)
-- **OpticsLab** (2026-12-08) — Moving evaluation from reasoning to hands-on experimentation, we introduce OpticsLab, an interactive benchmark testing whether LLM agents can run laboratory experiments. [Paper](https://arxiv.org/abs/2612.13082) · [Code](https://github.com/qhjqhj00/OpticsLab)
+- **OpticsLab** (2026-12-08) — Moving evaluation from reasoning to hands-on experimentation, we introduce OpticsLab, an interactive benchmark testing whether LLM agents can run laboratory experiments. [Paper](https://arxiv.org/abs/2612.13082) · [HF](https://huggingface.co/papers/2612.13082) · [Code](https://github.com/qhjqhj00/OpticsLab)
 - **AI4Sci-Bench** (2026-12-08) — We introduce AI4Sci-Bench, a benchmark of 100 end-to-end analysis tasks built with scientists and principal investigators from more than 10 universities, institutes, and national laboratories. [Paper](https://arxiv.org/abs/2612.13502) · [HF](https://huggingface.co/papers/2612.13502)
 - **RSI4S-Bench** (2026-12-07) — We introduce RSI4S-Bench, a benchmark for evaluating RSI across 48 research projects in five scientific domains. [Paper](https://arxiv.org/abs/2612.10785) · [Code](https://github.com/PKU-YuanGroup/RSI4S)
 - **NanoFold** (2026-12-06) — To address these gaps, we introduce NanoFold, a compact, fixed-data benchmark for AF-style training studies, paired with a training codebase designed for controlled head-to-head comparison. [Paper](https://arxiv.org/abs/2612.09436)
