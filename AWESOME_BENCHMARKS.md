@@ -10,7 +10,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 > This is a discovery index, not an endorsement or quality leaderboard. Ambiguous candidates are held for review, and missing resources remain unknown.
 
-**Snapshot:** 2026-12-14 · **Benchmark releases:** 3375
+**Snapshot:** 2026-12-15 · **Benchmark releases:** 3375
 
 ## Contents
 
@@ -758,7 +758,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Cybersecurity & CTF
 
-- **CyberPlayground** (2026-12-11) — We introduce CyberPlayground, a controllable, realistic, and challenging benchmark to systematically evaluate repository-level agentic vulnerability discovery. [Paper](https://arxiv.org/abs/2612.18102)
+- **CyberPlayground** (2026-12-11) — We introduce CyberPlayground, a controllable, realistic, and challenging benchmark to systematically evaluate repository-level agentic vulnerability discovery. [Paper](https://arxiv.org/abs/2612.18102) · [HF](https://huggingface.co/papers/2612.18102)
 - **SteelYourHeart** (2026-12-03) — To address this gap, we introduce SteelYourHeart, a benchmark of 195 incomplete security fixes from 136 repositories. [Paper](https://arxiv.org/abs/2612.05531)
 - **CyberDualEval** (2026-11-23) — We introduce CyberDualEval, a benchmark with 430 vulnerable tasks for measuring dual-use cyber risk in frontier language models. [Paper](https://arxiv.org/abs/2611.30533)
 - **CrossPloit** (2026-11-12) — We introduce CrossPloit, a benchmark of 127 migration instances across 45 CVEs in the Python web ecosystem. [Paper](https://arxiv.org/abs/2611.16588)
@@ -867,7 +867,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 ## Document Understanding & OCR
 
 - **RoboKata-Bench** (2026-12-07) — To measure demonstration use, we build RoboKata-Bench, which fixes the query scene, changes the demonstration along five axes, and counts a trial as a strict success only if the robot passes the demonstrated waypoints. [Paper](https://arxiv.org/abs/2612.11911)
-- **CLoVR-Bench** (2026-12-06) — We introduce CLoVR-Bench, a comprehensive benchmark for Cross-Long-Video Reasoning with 2,000 expert-annotated QA pairs over 400 long-form videos. [Paper](https://arxiv.org/abs/2612.09789)
+- **CLoVR-Bench** (2026-12-06) — We introduce CLoVR-Bench, a comprehensive benchmark for Cross-Long-Video Reasoning with 2,000 expert-annotated QA pairs over 400 long-form videos. [Paper](https://arxiv.org/abs/2612.09789) · [HF](https://huggingface.co/papers/2612.09789)
 - **EgoLayout-Bench** (2026-12-05) — To examine whether vision-language models can generate EgoLayout, we introduce EgoLayout-Bench, which evaluates spatial attribute recovery for 7,240 specified objects across 1,584 scenes from two or three egocentric ima… [Paper](https://arxiv.org/abs/2612.08858) · [HF](https://huggingface.co/papers/2612.08858)
 - **DemoShift-Bench** (2026-12-05) — To this end, we introduce DemoShift-Bench, which pairs real human recordings with manipulation tasks and applies controlled shifts along five axes: camera viewpoint (top-view, third-person, and handheld), execution spee… [Paper](https://arxiv.org/abs/2612.08887) · [HF](https://huggingface.co/papers/2612.08887) · [Code](https://github.com/MYMY-young/DemoShift-Bench)
 - **GameStation** (2026-12-03) — To bridge this gap, we introduce GameStation, a benchmark for fine-grained evaluation of multimodal agents on long-horizon tasks in modern video games. [Paper](https://arxiv.org/abs/2612.05164) · [HF](https://huggingface.co/papers/2612.05164) · [Code](https://github.com/xrose3159/GameStation)
@@ -1548,7 +1548,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Knowledge & Expert QA
 
-- **MI-MMSearch** (2026-12-10) — To quantify these limitations, we introduce MI-MMSearch, a benchmark of 339 questions spanning 1-image, 2-image, and 3-image settings. [Paper](https://arxiv.org/abs/2612.17347)
+- **MI-MMSearch** (2026-12-10) — To quantify these limitations, we introduce MI-MMSearch, a benchmark of 339 questions spanning 1-image, 2-image, and 3-image settings. [Paper](https://arxiv.org/abs/2612.17347) · [HF](https://huggingface.co/papers/2612.17347)
 - **RoboExam** (2026-12-09) — We therefore introduce RoboExam, a benchmark and evaluation toolkit with three simulation tracks for VLM agents, ACWMs, and robot policies. [Paper](https://arxiv.org/abs/2612.15228)
 - **RSI-Exam 1.0** (2026-12-08) — We introduce RSI-Exam 1.0, a benchmark of 80 research tasks in six domains, with 35 public and 45 private tasks. [Paper](https://arxiv.org/abs/2612.12838) · [HF](https://huggingface.co/papers/2612.12838) · [Code](https://github.com/aiming-lab/RSI-Exam)
 - **GraphToolBench** (2026-12-07) — We introduce GraphToolBench, a comprehensive benchmark that covers all four tool learning stages and reduces practical constraints by providing an offline Model Context Protocol (MCP) Function library of executable Pyth… [Paper](https://arxiv.org/abs/2612.10184)
@@ -1734,7 +1734,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 - **Dash3R-Bench** (2026-12-11) — We release Dash3R-Bench with the clips, ground-truth trajectories, precomputed tracks, and evaluation code. [Paper](https://arxiv.org/abs/2612.18840)
 - **SportsMM** (2026-12-10) — To address these limitations, we introduce SportsMM, a comprehensive sports-scene multimodal understanding benchmark encompassing six diverse tasks, along with a significantly broader range of sports categories. [Paper](https://arxiv.org/abs/2612.16825)
 - **PrimateBench** (2026-12-10) — Here, we introduce PrimateBench, a large-scale video benchmark for fine-grained behavior understanding across seven primate species: rhesus macaques, slow lorises, capuchins, gorillas, mandrills, ring-tailed lemurs, and… [Paper](https://arxiv.org/abs/2612.16410)
-- **EvidenceQuest** (2026-12-10) — We introduce EvidenceQuest, a benchmark of 120 Brazilian Portuguese web-agent tasks built around four requirements: capability isolation, evaluation verifiability, grader reliability, and environmental reproducibility. [Paper](https://arxiv.org/abs/2612.16826)
+- **EvidenceQuest** (2026-12-10) — We introduce EvidenceQuest, a benchmark of 120 Brazilian Portuguese web-agent tasks built around four requirements: capability isolation, evaluation verifiability, grader reliability, and environmental reproducibility. [Paper](https://arxiv.org/abs/2612.16826) · [HF](https://huggingface.co/papers/2612.16826) · [Code](https://github.com/Polygl0t/EvidenceQuest)
 - **CCVABench** (2026-12-09) — To address this gap, we introduce CCVABench, a benchmark for measuring both task completion and SOP compliance in telecom contact centers. [Paper](https://arxiv.org/abs/2612.15236)
 - **MariBench** (2026-12-08) — We introduce MariBench, the first interactive agent benchmark for maritime operational judgment over raw AIS. [Paper](https://arxiv.org/abs/2612.12986) · [Code](https://github.com/luhe-research/MariBench)
 - **EconSecBench** (2026-12-08) — We introduce EconSecBench, a benchmark of 48 scenarios to test the ability of LLM-based agents to complete economically consequential business requests, both benign and adversarial. [Paper](https://arxiv.org/abs/2612.12320)
@@ -1783,7 +1783,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 - **MultiVerse** (2026-11-27) — We present MultiVerse, a benchmark for cross-service delegation that simulates 35 real-world services with 809 tools in a self-contained sandbox. [Paper](https://arxiv.org/abs/2611.37957) · [HF](https://huggingface.co/papers/2611.37957) · [Code](https://github.com/google-deepmind/MultiVerse)
 - **AutoAlphaBench** (2026-11-27) — We introduce AutoAlphaBench, a benchmark for autonomous research in quantitative factor discovery. [Paper](https://arxiv.org/abs/2611.37610)
 - **AstroBench** (2026-11-27) — We introduce AstroBench, a simulated benchmark in which a fixed-base arm inside a spacecraft cabin captures free-floating objects in zero gravity. [Paper](https://arxiv.org/abs/2611.37278)
-- **VComBench** (2026-11-25) — We introduce VComBench, a benchmark of 380 compositional, multi-requirement tasks spanning text-to-video, image-to-video, and reference-to-video generation. [Paper](https://arxiv.org/abs/2611.34680)
+- **VComBench** (2026-11-25) — We introduce VComBench, a benchmark of 380 compositional, multi-requirement tasks spanning text-to-video, image-to-video, and reference-to-video generation. [Paper](https://arxiv.org/abs/2611.34680) · [HF](https://huggingface.co/papers/2611.34680)
 - **SysBio-SR** (2026-11-25) — We introduce SysBio-SR, a benchmark of 198 literature-based biological ODE systems with reaction annotations spanning mass action, Michaelis--Menten, Hill, and complex kinetics. [Paper](https://arxiv.org/abs/2611.34106)
 - **IRTIQA** (2026-11-25) — We ask whether self-evolution transfers from English to Urdu, and release IRTIQA, a benchmark of aligned English, Urdu-translated, and Urdu code-switched variants of DROP, SNIPS, AppWorld, and SkillsBench, built with a… [Paper](https://arxiv.org/abs/2611.34303)
 - **EgoUseBench** (2026-11-25) — We introduce EgoUseBench, a benchmark for evaluating Ego Use across three interaction settings with different levels of first-person context. [Paper](https://arxiv.org/abs/2611.34466) · [HF](https://huggingface.co/papers/2611.34466) · [Code](https://github.com/YurunChen/EgoUseBench)
@@ -2511,7 +2511,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Spatial & 3D Reasoning
 
-- **MALiBU3D** (2026-12-11) — We introduce MALiBU3D, a large-scale multitask benchmark spanning 2,213 km$^2$ across metropolitan France and comprising 59.5 billion LiDAR points, each annotated for five tasks: land-cover segmentation, forest-cover se… [Paper](https://arxiv.org/abs/2612.18889)
+- **MALiBU3D** (2026-12-11) — We introduce MALiBU3D, a large-scale multitask benchmark spanning 2,213 km$^2$ across metropolitan France and comprising 59.5 billion LiDAR points, each annotated for five tasks: land-cover segmentation, forest-cover se… [Paper](https://arxiv.org/abs/2612.18889) · [HF](https://huggingface.co/papers/2612.18889)
 - **HeSIV-Bench** (2026-12-03) — We introduce HeSIV-Bench, a synthetic multiview benchmark of seven scenes with spatially varying materials, each in two variants, for 14 trajectories. [Paper](https://arxiv.org/abs/2612.06279)
 - **SpaReCo-Bench** (2026-12-01) — We introduce SpaReCo-Bench (Spatial Recognition and Composition), which organizes 14 tasks and 24,992 test questions around shared visual inputs to systematically evaluate spatial recognition and composition. [Paper](https://arxiv.org/abs/2612.00896)
 - **MURIS-Bench** (2026-11-30) — To advance Map Understanding and Reasoning in Indoor Spaces (MURIS), we introduce MURIS-Bench, a benchmark for direct visual-map reasoning through three continuous-coordinate tasks: ego-to-map localization (where am I),… [Paper](http://arxiv.org/abs/2611.41423v1)
@@ -2868,7 +2868,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## World Models & Physical Understanding
 
-- **OpenPhysics-Bench** (2026-12-11) — We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open research problems. [Paper](https://arxiv.org/abs/2612.18501)
+- **OpenPhysics-Bench** (2026-12-11) — We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open research problems. [Paper](https://arxiv.org/abs/2612.18501) · [HF](https://huggingface.co/papers/2612.18501)
 - **CADAgentBench** (2026-12-03) — We introduce CADAgentBench, an agentic benchmark for end-to-end mechanical engineering workflows across closed-ended reconstruction and open-ended structural design optimization. [Paper](https://arxiv.org/abs/2612.06015) · [HF](https://huggingface.co/papers/2612.06015)
 - **ContextWorld** (2026-12-01) — We introduce ContextWorld, a benchmark for evaluating in-context dynamics adaptation in action-conditioned latent world models without weight updates. [Paper](https://arxiv.org/abs/2612.01530)
 - **FrontierPhysics** (2026-11-04) — We introduce FrontierPhysics, an end-to-end benchmark with 56 tasks made by 42 physicists based on their own research, covering nine domains across theoretical, computational, and experimental physics. [Paper](https://arxiv.org/abs/2611.06910) · [HF](https://huggingface.co/papers/2611.06910)
