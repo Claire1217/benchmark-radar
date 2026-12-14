@@ -10,7 +10,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 > This is a discovery index, not an endorsement or quality leaderboard. Ambiguous candidates are held for review, and missing resources remain unknown.
 
-**Snapshot:** 2026-12-14 · **Benchmark releases:** 3362
+**Snapshot:** 2026-12-13 · **Benchmark releases:** 3375
 
 ## Contents
 
@@ -20,37 +20,37 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 - [Agent Memory & Personalization](#agent-memory--personalization) (65)
 - [Agent Security & Prompt Injection](#agent-security--prompt-injection) (75)
 - [Agent Skills & Self-Improvement](#agent-skills--self-improvement) (35)
-- [Agentic Coding & SWE](#agentic-coding--swe) (130)
+- [Agentic Coding & SWE](#agentic-coding--swe) (131)
 - [Chat, Writing & Preference](#chat,-writing--preference) (49)
 - [Code Generation](#code-generation) (95)
 - [Composite Indexes](#composite-indexes) (2)
 - [Computer Use & GUI Agents](#computer-use--gui-agents) (72)
-- [Cybersecurity & CTF](#cybersecurity--ctf) (37)
+- [Cybersecurity & CTF](#cybersecurity--ctf) (38)
 - [Deep Research & Search](#deep-research--search) (64)
 - [Document Understanding & OCR](#document-understanding--ocr) (53)
-- [Engineering & Hardware Design](#engineering--hardware-design) (39)
-- [Factuality & Hallucination](#factuality--hallucination) (40)
+- [Engineering & Hardware Design](#engineering--hardware-design) (40)
+- [Factuality & Hallucination](#factuality--hallucination) (41)
 - [Finance & Law](#finance--law) (71)
 - [Forecasting & Time Series](#forecasting--time-series) (24)
-- [Health & Medicine](#health--medicine) (131)
+- [Health & Medicine](#health--medicine) (132)
 - [Image & Video Generation](#image--video-generation) (117)
-- [Image & Visual Reasoning](#image--visual-reasoning) (151)
-- [Instruction Following](#instruction-following) (24)
+- [Image & Visual Reasoning](#image--visual-reasoning) (152)
+- [Instruction Following](#instruction-following) (25)
 - [Knowledge & Expert QA](#knowledge--expert-qa) (28)
 - [Long Context](#long-context) (8)
 - [Math Reasoning](#math-reasoning) (37)
 - [Multi-Agent & Games](#multi-agent--games) (53)
 - [Multilingual & Translation](#multilingual--translation) (40)
-- [Other benchmark tasks](#other-benchmark-tasks) (199)
-- [Professional & Enterprise Work](#professional--enterprise-work) (86)
+- [Other benchmark tasks](#other-benchmark-tasks) (202)
+- [Professional & Enterprise Work](#professional--enterprise-work) (87)
 - [Robotics & Embodied AI](#robotics--embodied-ai) (209)
 - [Safety & Alignment](#safety--alignment) (114)
 - [Science](#science) (155)
-- [Spatial & 3D Reasoning](#spatial--3d-reasoning) (91)
+- [Spatial & 3D Reasoning](#spatial--3d-reasoning) (92)
 - [Speech & Audio](#speech--audio) (65)
 - [Tool Use & Function Calling](#tool-use--function-calling) (78)
 - [Video Understanding](#video-understanding) (110)
-- [World Models & Physical Understanding](#world-models--physical-understanding) (45)
+- [World Models & Physical Understanding](#world-models--physical-understanding) (46)
 
 ## AI R&D & ML Engineering
 
@@ -394,6 +394,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Agentic Coding & SWE
 
+- **EaselBench** (2026-12-11) — In this work, we introduce EaselBench, a 1,000-task benchmark for evaluating coding agents and IGMs within a unified framework. [Paper](https://arxiv.org/abs/2612.18142)
 - **CaP-Safe** (2026-12-08) — We present CaP-Safe, an adversarial robustness benchmark with 11 manipulation tasks in Isaac Sim, each pairing a task objective with a physical safety-protected property grounded in ISO-12100. [Paper](https://arxiv.org/abs/2612.13899)
 - **ReproBoundary** (2026-12-02) — We introduce ReproBoundary, a benchmark of 47 paper-reproduction tasks from seven AI conferences, constructed through a human-LLM-assisted pipeline that fixes execution requirements, resource budgets, and evaluation pro… [Paper](https://arxiv.org/abs/2612.03381)
 - **MEDSWE-BENCH** (2026-12-01) — We introduce \textbf{\bench{}}, comprising \textbf{81} feature-level biomedical engineering tasks across \textbf{33} open-source repositories, \textbf{8} translational domains, and \textbf{8} languages. [Paper](https://arxiv.org/abs/2612.01540) · [HF](https://huggingface.co/papers/2612.01540)
@@ -757,6 +758,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Cybersecurity & CTF
 
+- **CyberPlayground** (2026-12-11) — We introduce CyberPlayground, a controllable, realistic, and challenging benchmark to systematically evaluate repository-level agentic vulnerability discovery. [Paper](https://arxiv.org/abs/2612.18102)
 - **SteelYourHeart** (2026-12-03) — To address this gap, we introduce SteelYourHeart, a benchmark of 195 incomplete security fixes from 136 repositories. [Paper](https://arxiv.org/abs/2612.05531)
 - **CyberDualEval** (2026-11-23) — We introduce CyberDualEval, a benchmark with 430 vulnerable tasks for measuring dual-use cyber risk in frontier language models. [Paper](https://arxiv.org/abs/2611.30533)
 - **CrossPloit** (2026-11-12) — We introduce CrossPloit, a benchmark of 127 migration instances across 45 CVEs in the Python web ecosystem. [Paper](https://arxiv.org/abs/2611.16588)
@@ -920,6 +922,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Engineering & Hardware Design
 
+- **DraftCAD-Bench** (2026-12-11) — We introduce DraftCAD- Bench,screening10,000candidatesfrom114,049authorized industrial source files into 9,512 validated triples that pair each drawing with an expert-written program for build123d, an open-source Python… [Paper](https://arxiv.org/abs/2612.18046)
 - **AnomCraft** (2026-12-09) — In this paper, we introduce AnomCraft, a unified data pipeline and benchmark for mask-free reference-guided anomaly generation. [Paper](https://arxiv.org/abs/2612.14961) · [HF](https://huggingface.co/papers/2612.14961) · [Code](https://github.com/mdswyz/AnomCraft)
 - **VeriScope** (2026-12-01) — We present VeriScope, an open benchmark and evaluation suite of 568 problems spanning basic combinational gates through module-level designs and a 95-task L4+ top-end slice (92 L4 system tasks plus 3 L5 stress tests). [Paper](https://arxiv.org/abs/2612.01356) · [HF](https://huggingface.co/papers/2612.01356) · [Code](https://github.com/zwpride/VeriScope) · [Data](https://huggingface.co/datasets/Multilingual-Multimodal-NLP/VeriScope)
 - **PySWBench** (2026-11-30) — We introduce PySWBench, a native CAD benchmark for common mechanical parts, covering text-to-CAD, drawing-to-CAD, and within-family modification. [Paper](http://arxiv.org/abs/2611.40526v1)
@@ -962,6 +965,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Factuality & Hallucination
 
+- **Beyond Recall** (2026-12-11) — We introduce Beyond Recall, a fine-grained benchmark for long-term agent memory containing 1,865 unique images, 85 multi-page PDF documents, and 314 videos. [Paper](https://arxiv.org/abs/2612.18117)
 - **HalluSination** (2026-12-06) — We introduce HalluSination, the first benchmark for hallucination in Sinhala. [Paper](https://arxiv.org/abs/2612.09668)
 - **SceneWright** (2026-11-30) — We introduce SceneWright, a benchmark of 50 script-built outdoor scenes paired with exact Blender ground truth. [Paper](http://arxiv.org/abs/2611.40692v1) · [HF](https://huggingface.co/papers/2611.40692)
 - **HalluWord** (2026-11-30) — HalluWord provides training data and an evaluation benchmark of 1,500 shared image--question pairs from five datasets, comprising 9,000 responses across ten question categories with balanced AI-generated and non-AI-gene… [Paper](http://arxiv.org/abs/2611.40884v1) · [HF](https://huggingface.co/papers/2611.40884) · [Code](https://github.com/Spell-shi/HalluWord)
@@ -1106,6 +1110,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Health & Medicine
 
+- **HistoGym** (2026-12-11) — We present HistoGym, an open benchmark with verified-solvable episodes at nine starting-window sizes and three lesion sizes on public breast-cancer lymph-node slides. [Paper](https://arxiv.org/abs/2612.18471) · [Code](https://github.com/zhibo-liu/histogym)
 - **OmniPathBench** (2026-12-10) — We introduce OmniPathBench, a comprehensive multimodal pathology benchmark comprising 5,662 images and 8,386 open- and closed-ended image-grounded questions. [Paper](https://arxiv.org/abs/2612.16976)
 - **CERA-Bench** (2026-12-07) — We present CERA-Bench, 200 chest CT report pairs with 489 radiologist-adjudicated errors labeled by category, anatomic region, and criticality, each reference presented in structured and prose form with identical conten… [Paper](https://arxiv.org/abs/2612.10377) · [Data](https://huggingface.co/datasets/lukeingawesome/CERA-Bench)
 - **MedDM-Bench** (2026-12-03) — We introduce MedDM-Bench, linking chest radiographs and clinical records within explicit time windows across 7,515 emergency and inpatient encounters (10,021 records) and 14 finding, risk, and visit-attribute tasks. [Paper](https://arxiv.org/abs/2612.05872) · [Code](https://github.com/byhwhite/MedDM-Bench)
@@ -1360,6 +1365,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Image & Visual Reasoning
 
+- **LedgerSVG** (2026-12-11) — To fill this gap, we present LedgerSVG, a benchmark of 168 source designs from six families and 600 test tasks with 2,840 atomic goals over five task cells, including sequential editing on the model's own outputs. [Paper](https://arxiv.org/abs/2612.18432)
 - **MTER-Bench** (2026-12-10) — We introduce MTER-Bench, which tracks the requirements that remain in effect across 1,200 instructions in 100 twelve-turn editing chains. [Paper](https://arxiv.org/abs/2612.17123) · [Code](https://github.com/ZhuJiwei111/Drift-Rehearsal)
 - **HieraSIA-Bench** (2026-12-10) — To address this gap, we introduce HieraSIA-Bench, comprising 1.828 million synthetic images from 183 generator instances across 54 families and 3 generation paradigms. [Paper](https://arxiv.org/abs/2612.16110) · [Data](https://huggingface.co/datasets/Meilinger00/HieraSIA-Bench)
 - **VisualDecision** (2026-12-09) — To bridge this gap, we introduce VisualDecision, a controlled stability benchmark comprising 386 finite-choice questions spanning six visual domains from seven datasets. [Paper](https://arxiv.org/abs/2612.14465) · [Code](https://github.com/Trilarflagz/VisualDecision)
@@ -1514,6 +1520,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Instruction Following
 
+- **REGENUI-BENCH** (2026-12-11) — We introduce ReGenUI-Bench, an interactive benchmark of 50 counterfactual stable/reversal task pairs that tests whether GenUI agents keep decisions correct as specifications evolve. [Paper](https://arxiv.org/abs/2612.18589)
 - **AgentEOS-Bench** (2026-12-04) — To address these issues, we introduce AgentEOS-Bench, a benchmark for evaluating LLM agents on multi-satellite scheduling. [Paper](https://arxiv.org/abs/2612.07180) · [Code](https://github.com/YYan99/AgentEOS-Bench)
 - **PLAIDEval** (2026-12-03) — To address these gaps, we introduce PLAIDEval, a benchmark of 1,450 items in five splits: Base, Reason, ICL, Agentic, and Unsolvable. [Paper](https://arxiv.org/abs/2612.06258) · [Code](https://github.com/IBM/PLAIDEval)
 - **PrimAsm** (2026-12-02) — We construct PrimAsm, a large-scale benchmark comprising 884K CAD part instances exported to STEP and 1.8M native, designer-authored inter-part constraints across seven primitive types. [Paper](https://arxiv.org/abs/2612.03120)
@@ -1722,6 +1729,9 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Other benchmark tasks
 
+- **VERSO-Bench** (2026-12-11) — We introduce VERSO-Bench, which labels 41K candidate-task instances as ready to use, usable but suboptimal, or unsuitable and includes paired task, state, and relation changes. [Paper](https://arxiv.org/abs/2612.18333)
+- **SCHetch** (2026-12-11) — We introduce SCHetch, a benchmark for verifiable printed circuit board (PCB) schematic reconstruction from images, which comprises 2171 samples from real hardware designs. [Paper](https://arxiv.org/abs/2612.19037)
+- **Dash3R-Bench** (2026-12-11) — We release Dash3R-Bench with the clips, ground-truth trajectories, precomputed tracks, and evaluation code. [Paper](https://arxiv.org/abs/2612.18840)
 - **SportsMM** (2026-12-10) — To address these limitations, we introduce SportsMM, a comprehensive sports-scene multimodal understanding benchmark encompassing six diverse tasks, along with a significantly broader range of sports categories. [Paper](https://arxiv.org/abs/2612.16825)
 - **PrimateBench** (2026-12-10) — Here, we introduce PrimateBench, a large-scale video benchmark for fine-grained behavior understanding across seven primate species: rhesus macaques, slow lorises, capuchins, gorillas, mandrills, ring-tailed lemurs, and… [Paper](https://arxiv.org/abs/2612.16410)
 - **EvidenceQuest** (2026-12-10) — We introduce EvidenceQuest, a benchmark of 120 Brazilian Portuguese web-agent tasks built around four requirements: capability isolation, evaluation verifiability, grader reliability, and environmental reproducibility. [Paper](https://arxiv.org/abs/2612.16826)
@@ -1924,6 +1934,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Professional & Enterprise Work
 
+- **DashWorld** (2026-12-11) — To investigate this capability, we introduce DashWorld, a benchmark comprising 188 real-world dashboards across six categories and 12 languages. [Paper](https://arxiv.org/abs/2612.17885)
 - **FDABench** (2026-12-10) — In this work, we introduce FDABench2, a benchmark that evaluates the learning capabilities of data agents through: (1) 15 real-world enterprise-level data spaces and 742 queries organized into 84 workloads that cover th… [Paper](https://arxiv.org/abs/2612.16865)
 - **OntologyBench** (2026-12-07) — We introduce OntologyBench, a benchmark of 109 enterprise data units from four public sources (Power BI projects, SQLite databases, relational databases, and multi-domain data lakes), each paired with a human-verified,… [Paper](https://arxiv.org/abs/2612.10226)
 - **FrontierCowork** (2026-11-30) — We present FrontierCowork, a benchmark of 120 tasks spanning office documents, communication, research, engineering, business operations, and media design. [Paper](http://arxiv.org/abs/2611.41685v1) · [HF](https://huggingface.co/papers/2611.41685)
@@ -2500,6 +2511,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Spatial & 3D Reasoning
 
+- **MALiBU3D** (2026-12-11) — We introduce MALiBU3D, a large-scale multitask benchmark spanning 2,213 km$^2$ across metropolitan France and comprising 59.5 billion LiDAR points, each annotated for five tasks: land-cover segmentation, forest-cover se… [Paper](https://arxiv.org/abs/2612.18889)
 - **HeSIV-Bench** (2026-12-03) — We introduce HeSIV-Bench, a synthetic multiview benchmark of seven scenes with spatially varying materials, each in two variants, for 14 trajectories. [Paper](https://arxiv.org/abs/2612.06279)
 - **SpaReCo-Bench** (2026-12-01) — We introduce SpaReCo-Bench (Spatial Recognition and Composition), which organizes 14 tasks and 24,992 test questions around shared visual inputs to systematically evaluate spatial recognition and composition. [Paper](https://arxiv.org/abs/2612.00896)
 - **MURIS-Bench** (2026-11-30) — To advance Map Understanding and Reasoning in Indoor Spaces (MURIS), we introduce MURIS-Bench, a benchmark for direct visual-map reasoning through three continuous-coordinate tasks: ego-to-map localization (where am I),… [Paper](http://arxiv.org/abs/2611.41423v1)
@@ -2856,6 +2868,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## World Models & Physical Understanding
 
+- **OpenPhysics-Bench** (2026-12-11) — We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open research problems. [Paper](https://arxiv.org/abs/2612.18501)
 - **CADAgentBench** (2026-12-03) — We introduce CADAgentBench, an agentic benchmark for end-to-end mechanical engineering workflows across closed-ended reconstruction and open-ended structural design optimization. [Paper](https://arxiv.org/abs/2612.06015) · [HF](https://huggingface.co/papers/2612.06015)
 - **ContextWorld** (2026-12-01) — We introduce ContextWorld, a benchmark for evaluating in-context dynamics adaptation in action-conditioned latent world models without weight updates. [Paper](https://arxiv.org/abs/2612.01530)
 - **FrontierPhysics** (2026-11-04) — We introduce FrontierPhysics, an end-to-end benchmark with 56 tasks made by 42 physicists based on their own research, covering nine domains across theoretical, computational, and experimental physics. [Paper](https://arxiv.org/abs/2611.06910) · [HF](https://huggingface.co/papers/2611.06910)
