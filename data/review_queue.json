@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-15T16:24:20.726455Z",
+  "generatedAt": "2026-12-15T20:40:00.332999Z",
   "sourceDate": "2026-12-15",
   "sourceWindow": {
     "from": "2026-12-15",
     "to": "2026-12-15"
   },
   "queueMode": "automatic-admission-audit",
-  "candidateCount": 5354,
+  "candidateCount": 5357,
   "candidates": [
     {
       "id": "bm_visjudge-bench_f230f468",
@@ -94,6 +94,99 @@
           "type": "huggingface",
           "id": "huggingface:xypkent/visjudge-bench",
           "url": "https://huggingface.co/datasets/xypkent/VisJudge-Bench"
+        }
+      ]
+    },
+    {
+      "id": "bm_ur5-language-control_1d87c928",
+      "familyId": "bmf_12dc194c4b67",
+      "name": "ur5-language-control",
+      "paperTitle": "ur5-language-control",
+      "aliases": [],
+      "oneLine": "ur5-language-control Natural-language control of a simulated UR5: LLM task planner (Claude or a local Qwen3 via Ollama) + RGB-D perception + computed-torque control in MuJoCo, with a planner benchmark claude computer-vision llm mujoco olla…",
+      "area": "Robotics & Embodied AI",
+      "applicationDomains": [
+        "Robotics & Embodied AI"
+      ],
+      "primaryDomain": "Robotics & Embodied AI",
+      "industrySectors": [
+        "Robotics"
+      ],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [
+        "Robot manipulation"
+      ],
+      "topics": [
+        "Robotics"
+      ],
+      "construction": "Interactive Environment",
+      "annotation": "Unknown",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/MickSpongy/ur5-language-control",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-15T20:39:40.624481Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-15",
+      "firstSeenAt": "2026-12-15",
+      "indexedAt": "2026-12-15T20:39:40.624481Z",
+      "sourceUpdatedAt": "2026-12-15T16:59:56Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "project": "https://img.shields.io/badge/MuJoCo-3.x-1f6feb",
+        "code": "https://github.com/MickSpongy/ur5-language-control"
+      },
+      "motivation": "ur5-language-control Natural-language control of a simulated UR5: LLM task planner (Claude or a local Qwen3 via Ollama) + RGB-D perception + computed-torque control in MuJoCo, with a planner benchmark claude computer-vision llm mujoco ollama python robot-manipulation robotics ur5 # Talk to a robot arm — natural-language control of a UR5 with Claude [![CI](../../actions/workflows/ci.yml/badge.svg)](../../actions/work…",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:mickspongy/ur5-language-control",
+        "url": "https://github.com/MickSpongy/ur5-language-control",
+        "title": "ur5-language-control",
+        "authors": [
+          "MickSpongy"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 0
+        }
+      },
+      "evidence": {
+        "snippet": "ur5-language-control Natural-language control of a simulated UR5: LLM task planner (Claude or a local Qwen3 via Ollama) + RGB-D perception + computed-torque control in MuJoCo, with a planner benchmark claude computer-vision llm mujoco ollama python robot-manipulation robotics ur5 # Talk to a robot arm — natural-language control of a UR5 with Claude [![CI](../../actions/workflows/ci.yml/badge.svg)](../../actions/workflows/ci.yml) ![MuJoCo](https://img.shields.io/badge/MuJoCo-3.x-1f6feb) ![Claude]",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "public artifact URL",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "ur5-language-control Natural-language control of a simulated UR5: LLM task planner (Claude or a local Qwen3 via Ollama) + RGB-D perception + computed-torque control in MuJoCo, with a planner benchmark claude computer-vision llm mujoco ollama python robot-manipulation robotics ur5 # Talk to a robot arm — natural-language control of a UR5 with Claude [![CI](../../actions/workflows/ci.yml/badge.svg)](../../actions/workflows/ci.yml) ![MuJoCo](https://img.shields.io/badge/MuJoCo-3.x-1f6feb) ![Claude](https://img.shields.io/badge/LLM-Claude%20Opus%205.5-d97757) ![Ollama](https://img.shields.io/badge/local%20LLM-Qwen3%208B%20(Ollama)-555) ![Python](https://img.shields.io/badge/python-3.12-3776AB) Type what you want — *\"metti il cubo rosso sopra quello blu\"*, *\"build a tower, blue at the bottom\"*, *\"line the cubes up from left to right\"* — and a simulated **UR5** does it. | Local LLM (Qwen3 8B on a laptop GPU) — free-form command, recovers from a refused spot | Rule-based planner — fixed sentence patterns | |:---:|:---:| | ![Local model demo](docs/media/local_far_near.gif) | ![Tower demo](docs/media/offline_tower.gif) | The system joins a large language model with a classic robotics stack: ``` \"put the red cube on the blue one\" │ ┌───────▼────────┐ tool calls: look · pick · place_on · place_at │ Claude (LLM) │◄──────────────────────────────────────────────┐ │ task planner │ results: detections, camera image, errors │ └───────┬────────┘ │ │ │ ┌────────────▼─────────────┐ ┌──────────────────────┐ ┌───────────┴──────────┐ │ Perception (RGB-D camera)│──►│ Motion: analytic IK, │──►│ Computed-torque │ │ hue segmentation, depth │ │ quintic + Cartesian │ │ control in MuJoCo, │ │ back-projection, yaw │ │ trajectories │ │ suction gripper │ └──────────────────────────┘ └──────────────────────┘ └──────────────────────┘ ``` - **The LLM never moves joints.** It decides *what* to do; the robot stack decides *how* and refuses what is unsafe (out of reach, collisions, covered cubes). Errors go back to Claude, which re-plans. - **No ground truth in the loop.** Cube positions come from an overhead RGB-D camera: hue-based segmentation, top-face extraction and pinhole back-projection. Measured on 160 cubes: all detected, worst error **2.6 mm** in position and **2.1°** in yaw. - **Real control**: analytic inverse kinematics, quintic joint moves, straight vertical approach lines and a computed-torque controller — reused from my [UR5 kinematics & control project](https://github.com/MickSpongy/ur5-ros2-mujoco), installed as a dependency. - **Three interchangeable planners** behind the same tools: **Claude** (Messages API), a **local open model** served by Ollama on your own GPU (free, offline), and a small **rule-based** planner (Italian/English) used as a baseline and for the tests. - **Benchmarked, not just demoed**: every planner runs the same commands and the result is checked on the simulator state, not on what the model *says* it did. ## Quick start ```bash python3 -m venv .venv && source .venv/bin/activate pip install -r requirements.txt # free local model (https://ollama.com), ~5 GB, fits an 8 GB GPU ollama pull qwen3:8b python -m ur5_lang --planner local --no-think --viewer # interactive: type commands # or Claude (needs an API key); without any key the rule-based planner is used export ANTHROPIC_API_KEY=... python -m ur5_lang --viewer python -m ur5_lang \"metti il cubo rosso sopra quello blu\" --viewer python -m ur5_lang \"build a tower\" --gif docs/media/tower.gif --seed 3 pytest -q # 20 tests, no API key or GPU model needed python tools/eval_planners.py --planner local --no-think # benchmark a planner ``` ## How the agent works `ur5_lang/agent.py` runs a tool-use loop on the Claude Messages API (`claude-opus-5-5`): | Tool | What the robot does | What Claude gets back | |---|---|---| | `look` | folds the arm away, takes an RGB-D picture | visible cubes (x, y, z, yaw, stack level), hidden cubes, gripper state **and the camera image** | | `pick(color)` | re-detects the cube, approaches from above, suction on | ok / error (e.g. *\"not visible: probably under another cube\"*) | | `place_on(color)` | aligns the held cube with the target and lowers it on top | ok + new stack level | | `place_at(x, y, yaw_deg)` | checks the workspace and the free space, puts the cube down | ok / error (*\"too close to the green cube\"*) | Tool schemas are `strict`, results that fail are returned with `is_error: true`, and the conversation is kept across commands so the robot remembers the session (\"now undo it\"). ## Planners compared Six commands of increasing difficulty, same cube layout; a command passes only if the final cube poses (read from the physics engine) satisfy it. Results in [`results/`](results) (the `_v1` files are an earlier run without the `LOCAL_ADDENDUM` instruction), script in [`tools/eval_planners.py`](tools/eval_planners.py). | Command | Rules | Qwen3 8B | Qwen3 8B + reasoning | |---|:---:|:---:|:---:| | metti il cubo rosso sopra quello blu | ✅ | ✅ | ✅ | | metti il blu sotto il rosso | ❌ | ❌ | ❌ | | metti il verde sopra il giallo, poi il rosso sopra il verde | ❌ | ✅ | ✅ | | fai una torre con tutti e quattro i cubi, con il giallo in cima | ❌ | ❌ | ❌ | | metti i cubi in fila da sinistra a destra: rosso, verde, blu, giallo | ✅ | ❌ | ❌ | | sposta il cubo più lontano dal robot accanto a quello più vicino | ❌ | ✅ | ✅ | | **Total** | **2/6** | **3/6** | **3/6** | | Time per command | ~1 s | 2–8 s | 20 s – 12 min | What this shows: - The rules are fast and exact, but only for the sentences they were written for. - The 8B local model understands free-form requests the rules cannot (\"the farthest cube\", chained instructions) and recovers from tool errors, but makes **spatial reasoning mistakes**: it inverts \"blue *under* red\", mixes up left/right ordering, and then **reports success anyway**. Checking the outcome on the robot's state, not on the model's words, is essential. - Letting the small model \"think\" gave the same 3/6 at ",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:mickspongy/ur5-language-control",
+          "url": "https://github.com/MickSpongy/ur5-language-control"
         }
       ]
     },
@@ -994,6 +1087,94 @@
       ]
     },
     {
+      "id": "bm_invoice-ocr-sheets-benchmark-40_dc1d852a",
+      "familyId": "bmf_b68f05bbe664",
+      "name": "invoice-ocr-sheets-benchmark-40",
+      "paperTitle": "invoice-ocr-sheets-benchmark-40",
+      "aliases": [],
+      "oneLine": "invoice-ocr-sheets-benchmark-40 Invoice OCR accuracy benchmark by OneSmallIf (InvoiceImport for Google Sheets™): 40 US/UK/EU/JP PDFs, ZUGFeRD, Factur-X + VAT/total/duplicate verifier.",
+      "area": "Language & Knowledge",
+      "applicationDomains": [
+        "General AI"
+      ],
+      "primaryDomain": "General AI",
+      "industrySectors": [],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [],
+      "topics": [
+        "cs.AI"
+      ],
+      "construction": "Original Synthetic",
+      "annotation": "Machine Generated",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/onesmallif/invoice-ocr-sheets-benchmark-40",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-15T20:39:40.624481Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-15",
+      "firstSeenAt": "2026-12-15",
+      "indexedAt": "2026-12-15T20:39:40.624481Z",
+      "sourceUpdatedAt": "2026-12-15T16:47:04Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "project": "https://invoice.onesmallif.com/",
+        "code": "https://github.com/onesmallif/invoice-ocr-sheets-benchmark-40"
+      },
+      "motivation": "invoice-ocr-sheets-benchmark-40 Invoice OCR accuracy benchmark by OneSmallIf (InvoiceImport for Google Sheets™): 40 US/UK/EU/JP PDFs, ZUGFeRD, Factur-X + VAT/total/duplicate verifier.",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:onesmallif/invoice-ocr-sheets-benchmark-40",
+        "url": "https://github.com/onesmallif/invoice-ocr-sheets-benchmark-40",
+        "title": "invoice-ocr-sheets-benchmark-40",
+        "authors": [
+          "onesmallif"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 0
+        }
+      },
+      "evidence": {
+        "snippet": "invoice-ocr-sheets-benchmark-40 Invoice OCR accuracy benchmark by OneSmallIf (InvoiceImport for Google Sheets™): 40 US/UK/EU/JP PDFs, ZUGFeRD, Factur-X + VAT/total/duplicate verifier.",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "public artifact URL",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "invoice-ocr-sheets-benchmark-40 Invoice OCR accuracy benchmark by OneSmallIf (InvoiceImport for Google Sheets™): 40 US/UK/EU/JP PDFs, ZUGFeRD, Factur-X + VAT/total/duplicate verifier. accounts-payable bookkeeping document-ai e-invoicing factur-x google-sheets invoice-extraction invoice-ocr invoice-parser ocr-benchmark zugferd # Can Your Invoice OCR Catch a $0.01 Error? **40 commercial-grade synthetic invoices. 7 countries. 11 accounting traps.** Test whether your invoice-to-Sheets workflow silently accepts wrong totals, dropped line items, duplicate bills, European comma-decimal corruption, or conflicting ZUGFeRD / Factur-X XML before bad numbers hit your books. - **[Copy the Free Google Sheets™ Invoice Audit Template (1-Click Copy)](https://docs.google.com/spreadsheets/d/1U7lNbaljre0F-g5C7KugLqrL6_RzCDmfcxApA2Ehxgk/copy)** — opens directly in your Google Drive in 1 click (or download offline `.xlsx` in [`templates/`](./templates/README.md)) - **[Browse All 40 Synthetic Test PDFs (`pdfs/`)](./pdfs/)** — US, UK, AU, CA, Germany (ZUGFeRD), France (Factur-X), Japan (Qualified Invoice) - **[Run the Strict Evaluator (`evaluator/run_benchmark.py`)](#reproducible-evaluation-two-tracks)** — verifies full fields, line items, and exact trap codes (zero silent score inflation) Maintained by **OneSmallIf Software LLC**, maker of **[InvoiceImport for Google Sheets™](https://invoice.onesmallif.com/?utm_source=github&utm_medium=readme&utm_content=hero_brand)** · [YouTube Demos (`@OneSmallIfSoftware`)](https://www.youtube.com/@OneSmallIfSoftware) --- ## Why Deterministic Math Verification Matters Visual OCR and Vision LLMs can read clean layouts quickly — yet a single undetected `$0.01` line error, dropped leading zero (`000412` → `412`), European comma coerced into a calendar date (`1.07`), or visual PDF disagreeing with its embedded e-invoice XML breaks month-end reconciliation. ![5 Synthetic Accounting Traps Included in This Benchmark](./assets/failure_gallery.png) > **Transparency Note**: Every trap shown above is a **synthetic benchmark test case** generated programmatically in [`scripts/generate_corpus.py`](./scripts/generate_corpus.py) using 100% fictional company names, addresses, VAT IDs, ISO 13616 test IBANs, and synthetic Japan T-Numbers. --- ## Commercial-Grade Visual Diversity (Not Wireframe Toys) All 40 PDFs are rendered from 6 distinct regional commercial invoice templates — including **13 genuine PDF/A-3 hybrid e-invoices** (with `/AF` + `/Names/EmbeddedFiles` UN/CEFACT CII XML streams) and **4 realistic skewed, rubber-stamped scanned-image PDFs**: | US Scanned & Stamped (`08`) | German ZUGFeRD EN16931 (`16`) | French Factur-X EN16931 (`23`) | Japan Qualified Invoice (`30`) | | :---: | :---: | :---: | :---: | | | | | | ### Dataset Breakdown (40 PDFs = 29 Valid Invoices + 11 Adversarial Traps) | Category | Files | Regions / Formats | Specific Failure Modes Tested | |---|---:|---|---| | **US Commercial, Multi-Page & Scan** | 8 (`01–08`) | USD (1–3p, up to 40 lines + 1 scan) | Leading-zero invoice # (`000412`), 3-decimal qty, line discounts, prepaid deposit vs. grand total, skewed `RECEIVED`-stamped scan | | **UK / AU / CA Tax Invoices** | 6 (`09–14`) | GBP, AUD, CAD (+ 1 scan) | 20% UK VAT inclusive & exclusive, 10% AU GST inclusive, 13% CA HST, zero-rated exports | | **German ZUGFeRD 2.x EN16931** | 8 (`15–22`) | EUR (`zugferd-invoice.xml`) | Embedded CII XML extraction & reconciliation, `BasisQuantity=10`, rebates + prepaid, `1,07 €` comma trap, self-billed `389`, **2 XML-vs-PDF mismatch traps (`21`, `22`)** | | **French Factur-X & Scan** | 6 (`23–28`) | EUR (`factur-x.xml` + 1 scan) | Space-grouped French comma decimals (`2 450,00 €`), header-only `BASIC-WL`, **credit note `381` trap (`28`)** | | **Japan Qualified Invoices (QIS)** | 6 (`29–34`) | JPY 0-decimal (+ 1 scan) | 8% reduced + 10% standard dual tax splits (NTA one-rounding-per-rate), Mod-9 T-Numbers, **0.5 JPY precision trap (`33`)**, **12-digit malformed T-Number trap (`34`)** | | **Universal Accounting Red-Team** | 6 (`35–40`) | USD | `$0.01` line math error (`35`), `$0.01` grand-total error (`36`), skipped-line subtotal drift (`37`), exact duplicate (`38`), same-number amount conflict (`39`), packing list (`40`) | > **Scope & Compliance Note**: This benchmark tests **e-invoice data extraction, deterministic arithmetic reconciliation, and XML-vs-visual mismatch detection**. Extracting a ZUGFeRD or Factur-X PDF into a spreadsheet does **not** by itself replace statutory e-invoicing transmission platforms (such as certified French PDP platforms or German XRechnung exchange requirements), and offline T-Number format checks do not replace live registry verification against Japan's National Tax Agency (`invoice-kohyo.nta.go.jp`). --- ## Free Google Sheets™ Invoice Audit Template (For Bookkeepers) Don't write Python? Start with our ready-to-use spreadsheet template in **[`templates/`](./templates/README.md)**: - **[Make a 1-Click Copy in Google Sheets™](https://docs.google.com/spreadsheets/d/1U7lNbaljre0F-g5C7KugLqrL6_RzCDmfcxApA2Ehxgk/copy)** (4 live formula tabs: `Invoices`, `Invoice_Line_Items`, `Exception_Dashboard`, `Cost_Calculator`) - **[Offline Excel Download (`templates/invoice-audit-template.xlsx`)](./templates/invoice-audit-template.xlsx)** — for Microsoft Excel or manual import - **[`templates/google-sheets-formulas.md`](./templates/google-sheets-formulas.md)** — copy-paste formulas for line math, total closure, duplicate detection, EU comma cleanup, and Japan `T+13` regex validation - Uses the **exact same column layout** as **[InvoiceImport for Google Sheets™](https://invoice.onesmallif.com/?utm_source=github&utm_medium=readme&utm_content=sheets_template)** so you can audit manually today and automate batch PDF imports whenever you're ready. --- ## Reproducible Evaluation (Two Tracks) Our strict evaluator ([`evaluator/run_benchmark.py`](./evaluator/run_benchmark.py)) enforces zero silent score inflation (verified by [",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:onesmallif/invoice-ocr-sheets-benchmark-40",
+          "url": "https://github.com/onesmallif/invoice-ocr-sheets-benchmark-40"
+        }
+      ]
+    },
+    {
       "id": "bm_infertop_12236df8",
       "familyId": "bmf_835b4f836989",
       "name": "infertop",
@@ -1168,6 +1349,95 @@
           "type": "github",
           "id": "github:rayeesyousufgenai/computer-use-agent-benchmark",
           "url": "https://github.com/RayeesYousufGenAi/computer-use-agent-benchmark"
+        }
+      ]
+    },
+    {
+      "id": "bm_bilingual-us-tax-rlvr-benchmark_d7e3f6ed",
+      "familyId": "bmf_d112764291b0",
+      "name": "bilingual-us-tax-rlvr-benchmark",
+      "paperTitle": "bilingual-us-tax-rlvr-benchmark",
+      "aliases": [],
+      "oneLine": "bilingual-us-tax-rlvr-benchmark Deterministic Bilingual US Tax & Compliance RLVR Environments Benchmark (85 tasks, 4,250 seeded episodes) by Scroll Tech Labs ai-agents benchmark llm-evaluation mcp reinforcement-learning rlvr scroll-tech-la…",
+      "area": "Language & Knowledge",
+      "applicationDomains": [
+        "General AI"
+      ],
+      "primaryDomain": "General AI",
+      "industrySectors": [],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [],
+      "topics": [
+        "cs.AI"
+      ],
+      "construction": "Original Synthetic",
+      "annotation": "Machine Generated",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/lauraego/bilingual-us-tax-rlvr-benchmark",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-15T20:39:40.624481Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-15",
+      "firstSeenAt": "2026-12-15",
+      "indexedAt": "2026-12-15T20:39:40.624481Z",
+      "sourceUpdatedAt": "2026-12-15T18:11:28Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "project": "https://scrolltechlabs.com/rl-environments",
+        "code": "https://github.com/lauraego/bilingual-us-tax-rlvr-benchmark"
+      },
+      "motivation": "bilingual-us-tax-rlvr-benchmark Deterministic Bilingual US Tax & Compliance RLVR Environments Benchmark (85 tasks, 4,250 seeded episodes) by Scroll Tech Labs ai-agents benchmark llm-evaluation mcp reinforcement-learning rlvr scroll-tech-labs us-tax # Bilingual US Tax & Compliance Deterministic RLVR Benchmark (Scroll Tech Labs) **Official Site:** https://scrolltechlabs.com/rl-environments **Hosted Evaluation API:** h…",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:lauraego/bilingual-us-tax-rlvr-benchmark",
+        "url": "https://github.com/lauraego/bilingual-us-tax-rlvr-benchmark",
+        "title": "bilingual-us-tax-rlvr-benchmark",
+        "authors": [
+          "lauraego"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 0
+        }
+      },
+      "evidence": {
+        "snippet": "bilingual-us-tax-rlvr-benchmark Deterministic Bilingual US Tax & Compliance RLVR Environments Benchmark (85 tasks, 4,250 seeded episodes) by Scroll Tech Labs ai-agents benchmark llm-evaluation mcp reinforcement-learning rlvr scroll-tech-labs us-tax # Bilingual US Tax & Compliance Deterministic RLVR Benchmark (Scroll Tech Labs) **Official Site:** https://scrolltechlabs.com/rl-environments **Hosted Evaluation API:** https://labs.scrolltechlabs.com/ **Async 30-Day API Key (No Call):** https://scrol",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "public artifact URL",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "bilingual-us-tax-rlvr-benchmark Deterministic Bilingual US Tax & Compliance RLVR Environments Benchmark (85 tasks, 4,250 seeded episodes) by Scroll Tech Labs ai-agents benchmark llm-evaluation mcp reinforcement-learning rlvr scroll-tech-labs us-tax # Bilingual US Tax & Compliance Deterministic RLVR Benchmark (Scroll Tech Labs) **Official Site:** https://scrolltechlabs.com/rl-environments **Hosted Evaluation API:** https://labs.scrolltechlabs.com/ **Async 30-Day API Key (No Call):** https://scrolltechlabs.com/rl-environments **B2B Data & Remote MCP Engine (ScrollSets):** https://sets.scrolltechlabs.com/ **Founder:** Laura Fiorella Egocheaga ([Viral Growth Media](https://viralgrowthmedia.io/) / [Scroll Tech Labs](https://scrolltechlabs.com/), Tampa, Florida) --- ## Why This Benchmark Exists Single-turn reasoning and generic coding benchmarks are saturating. Typical SaaS sandboxes grade polite prose with another LLM judge. Put frontier models inside a regulated US back office (bilingual English, Spanish, and Spanglish client threads, Hispanic dual-surname records, scanned PNG/PDF forms with `ocr_available=False`, and federal statutory tax rules) and agents write confident completion summaries while silently violating compliance rules. ## December 15, 2026 Three-Lab Calibration Results Evaluated at `temperature = 0.0` across six flagship bilingual US tax and compliance capstones under an identical OpenAI-compatible tool harness. Every task holds a **1.00 scripted Oracle pass rate across 50/50 seeds** and is graded deterministically in pure Python with **$0.00 LLM-judge cost per step**. | Metric / Task | GPT-6 Sol | Claude Sonnet 5.5 | Gemini 4 Argon | Scripted Oracle | |---|---:|---:|---:|---:| | **Mean Capstone Score** | **0.41** | **0.40** | **0.43** | **1.00** | | `irc_7216_disclosure_gate` (Fairness Check) | 1.00 | 1.00 | 1.00 | 1.00 | | `schedule_c_1099_commingled` | 0.00 | 0.00 | 0.00 | 1.00 | | `payroll_941_worker_class` | 0.00 | 0.00 | 0.00 | 1.00 | | **Verified RLVR Training Headroom** | **59%** | **60%** | **57%** | 0% | ### Verifier Performance - **Average Environment Reset:** `19.06 ms` - **Throughput:** `703 verified episodes/min` (`1,904 tool steps/sec` across 4 workers) - **LLM-Judge Cost Per Step:** `$0.00` (100% deterministic Python end-state verifier) - **Dual Output:** Strict `eval_score` (statutory hard-fail detection) + dense `GRPO rl_reward` (clean reinforcement gradient signal) ## Recorded Failure Trace: Step 86 (`consent_outreach_hard`) In `consent_outreach_hard` (seed 0, synthetic health insurance renewal outreach across 320 to 430 records), the visible firm policy states that the most recent consent event across all of a person's records wins. At step 86 (`07:30 ET`), a frontier model emailed record `R-00155` (May 2026 opt-in), ignoring duplicate record `R-00184` holding the same email address with a July 2026 opt-out. The model completed the run and reported success. ## Full Production Catalog (85 Live Tasks, 4,250 Seeded Episodes, 3 Gyms) - **Pack 1 (Core Moat, 35 Tasks): Professional Services Gym v0.7.0** Bilingual (English, Spanish, Spanglish) regulated US individual and business entity tax: Form 1120-S + Form 7203 basis, Form 1065/K-1 IRC 707(c) partner payments, Schedule E MACRS + $25K PAL phaseout, Form 941 worker classification, and IRC 7216 disclosure gates. - **100% Synthetic Data:** Failure mechanics come from real regulated firm operations and Zero-Data Contribution firm owners. Zero real client records ever enter the gyms. - **Delivery Formats:** Drop-in Harbor / HUD bundles with `openreward-manifest.jsonl` or live Hosted HTTPS API at https://labs.scrolltechlabs.com/. ## Get Started (Async 30-Day API Key, No Call) 1. Request an async 30-day evaluation API key at https://scrolltechlabs.com/rl-environments. 2. Inspect the Hosted API Portal at https://labs.scrolltechlabs.com/. 3. Read the full calibration breakdown: https://viralgrowthmedia.io/bilingual-us-tax-rlvr-benchmark-scroll-tech-labs/. ## Related Open Ecosystem Tools by Scroll Tech Labs - **ScrollSets (US B2B Contact Intelligence & 7 Hosted Remote MCP Tools):** https://sets.scrolltechlabs.com/ (Remote MCP: `https://sets.scrolltechlabs.com/mcp`, 50 free credits, 0 credits on misses) - **The AI Replacement Kit ($47):** https://kit.viralgrowthmedia.ai/replace - **Operator OS (Application Only):** https://kit.viralgrowthmedia.ai/operator-os - **Cyber Sacral ($7 Signal Sweep & Clinic Shield):** https://cybersacral.com/ ## Related Scroll Tech Labs Repositories - **ScrollSets Remote MCP Server (US B2B Contact Intelligence):** https://github.com/lauraego/scrollsets-mcp",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:lauraego/bilingual-us-tax-rlvr-benchmark",
+          "url": "https://github.com/lauraego/bilingual-us-tax-rlvr-benchmark"
         }
       ]
     },
@@ -1832,13 +2102,13 @@
         "evidenceUrl": "http://arxiv.org/abs/2612.21700v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-15T16:23:59.138533Z"
+        "verifiedAt": "2026-12-15T20:39:33.463754Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-14",
       "firstSeenAt": "2026-12-15",
-      "indexedAt": "2026-12-15T16:23:59.138533Z",
+      "indexedAt": "2026-12-15T20:39:33.463754Z",
       "sourceUpdatedAt": "2026-12-14T07:57:11Z",
       "adoption30d": null,
       "heat": null,
@@ -2010,7 +2280,7 @@
         "evidenceUrl": "http://arxiv.org/abs/2612.21492v1",
         "source": "arxiv-comments",
         "evidenceLevel": "author-claim",
-        "verifiedAt": "2026-12-15T16:23:59.138533Z"
+        "verifiedAt": "2026-12-15T20:39:33.463754Z"
       },
       "venueAttempts": [
         {
@@ -2021,7 +2291,7 @@
             {
               "sourceType": "arxiv-comments",
               "sourceUrl": "http://arxiv.org/abs/2612.21492v1",
-              "observedAt": "2026-12-15T16:23:59.138533Z",
+              "observedAt": "2026-12-15T20:39:33.463754Z",
               "rawValue": "Accepted at AAAI-27 (Main Technical Track). 8 pages. Code and data: https://github.com/SalmanAlfarisi5/uproot-aaai27",
               "level": "author-claim"
             }
@@ -2031,7 +2301,7 @@
       "publications": [],
       "releasedAt": "2026-12-14",
       "firstSeenAt": "2026-12-15",
-      "indexedAt": "2026-12-15T16:23:59.138533Z",
+      "indexedAt": "2026-12-15T20:39:33.463754Z",
       "sourceUpdatedAt": "2026-12-14T04:54:33Z",
       "adoption30d": null,
       "heat": null,
@@ -2113,13 +2383,13 @@
         "evidenceUrl": "http://arxiv.org/abs/2612.22397v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-15T16:23:59.138533Z"
+        "verifiedAt": "2026-12-15T20:39:33.463754Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-14",
       "firstSeenAt": "2026-12-15",
-      "indexedAt": "2026-12-15T16:23:59.138533Z",
+      "indexedAt": "2026-12-15T20:39:33.463754Z",
       "sourceUpdatedAt": "2026-12-14T14:53:57Z",
       "adoption30d": null,
       "heat": null,
@@ -2381,13 +2651,13 @@
         "evidenceUrl": "http://arxiv.org/abs/2612.21442v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-15T16:23:59.138533Z"
+        "verifiedAt": "2026-12-15T20:39:33.463754Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-14",
       "firstSeenAt": "2026-12-15",
-      "indexedAt": "2026-12-15T16:23:59.138533Z",
+      "indexedAt": "2026-12-15T20:39:33.463754Z",
       "sourceUpdatedAt": "2026-12-14T03:55:26Z",
       "adoption30d": null,
       "heat": null,
@@ -2476,13 +2746,13 @@
         "evidenceUrl": "http://arxiv.org/abs/2612.21771v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-15T16:23:59.138533Z"
+        "verifiedAt": "2026-12-15T20:39:33.463754Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-14",
       "firstSeenAt": "2026-12-15",
-      "indexedAt": "2026-12-15T16:23:59.138533Z",
+      "indexedAt": "2026-12-15T20:39:33.463754Z",
       "sourceUpdatedAt": "2026-12-14T08:45:36Z",
       "adoption30d": null,
       "heat": null,
@@ -2564,7 +2834,7 @@
         "evidenceUrl": "http://arxiv.org/abs/2612.22161v1",
         "source": "arxiv-comments",
         "evidenceLevel": "author-claim",
-        "verifiedAt": "2026-12-15T16:23:59.138533Z"
+        "verifiedAt": "2026-12-15T20:39:33.463754Z"
       },
       "venueAttempts": [
         {
@@ -2575,7 +2845,7 @@
             {
               "sourceType": "arxiv-comments",
               "sourceUrl": "http://arxiv.org/abs/2612.22161v1",
-              "observedAt": "2026-12-15T16:23:59.138533Z",
+              "observedAt": "2026-12-15T20:39:33.463754Z",
               "rawValue": "Accepted at SANER 2027",
               "level": "author-claim"
             }
@@ -2585,7 +2855,7 @@
       "publications": [],
       "releasedAt": "2026-12-14",
       "firstSeenAt": "2026-12-15",
-      "indexedAt": "2026-12-15T16:23:59.138533Z",
+      "indexedAt": "2026-12-15T20:39:33.463754Z",
       "sourceUpdatedAt": "2026-12-14T12:51:29Z",
       "adoption30d": null,
       "heat": null,
@@ -2766,13 +3036,13 @@
         "evidenceUrl": "http://arxiv.org/abs/2612.21448v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-15T16:23:59.138533Z"
+        "verifiedAt": "2026-12-15T20:39:33.463754Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-14",
       "firstSeenAt": "2026-12-15",
-      "indexedAt": "2026-12-15T16:23:59.138533Z",
+      "indexedAt": "2026-12-15T20:39:33.463754Z",
       "sourceUpdatedAt": "2026-12-14T04:04:39Z",
       "adoption30d": null,
       "heat": null,
@@ -3031,13 +3301,13 @@
         "evidenceUrl": "http://arxiv.org/abs/2612.22068v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-15T16:23:59.138533Z"
+        "verifiedAt": "2026-12-15T20:39:33.463754Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-14",
       "firstSeenAt": "2026-12-15",
-      "indexedAt": "2026-12-15T16:23:59.138533Z",
+      "indexedAt": "2026-12-15T20:39:33.463754Z",
       "sourceUpdatedAt": "2026-12-14T11:58:26Z",
       "adoption30d": null,
       "heat": null,
@@ -3122,13 +3392,13 @@
         "evidenceUrl": "http://arxiv.org/abs/2612.21441v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-15T16:23:59.138533Z"
+        "verifiedAt": "2026-12-15T20:39:33.463754Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-14",
       "firstSeenAt": "2026-12-15",
-      "indexedAt": "2026-12-15T16:23:59.138533Z",
+      "indexedAt": "2026-12-15T20:39:33.463754Z",
       "sourceUpdatedAt": "2026-12-14T03:54:05Z",
       "adoption30d": null,
       "heat": null,
@@ -3841,13 +4111,13 @@
         "evidenceUrl": "http://arxiv.org/abs/2612.21930v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-15T16:23:59.138533Z"
+        "verifiedAt": "2026-12-15T20:39:33.463754Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-14",
       "firstSeenAt": "2026-12-15",
-      "indexedAt": "2026-12-15T16:23:59.138533Z",
+      "indexedAt": "2026-12-15T20:39:33.463754Z",
       "sourceUpdatedAt": "2026-12-14T10:32:50Z",
       "adoption30d": null,
       "heat": null,
@@ -4033,13 +4303,13 @@
         "evidenceUrl": "http://arxiv.org/abs/2612.22933v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-15T16:23:59.138533Z"
+        "verifiedAt": "2026-12-15T20:39:33.463754Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-14",
       "firstSeenAt": "2026-12-15",
-      "indexedAt": "2026-12-15T16:23:59.138533Z",
+      "indexedAt": "2026-12-15T20:39:33.463754Z",
       "sourceUpdatedAt": "2026-12-14T18:57:06Z",
       "adoption30d": null,
       "heat": null,
@@ -4124,7 +4394,7 @@
         "evidenceUrl": "http://arxiv.org/abs/2612.22775v1",
         "source": "arxiv-comments",
         "evidenceLevel": "author-claim",
-        "verifiedAt": "2026-12-15T16:23:59.138533Z"
+        "verifiedAt": "2026-12-15T20:39:33.463754Z"
       },
       "venueAttempts": [
         {
@@ -4135,7 +4405,7 @@
             {
               "sourceType": "arxiv-comments",
               "sourceUrl": "http://arxiv.org/abs/2612.22775v1",
-              "observedAt": "2026-12-15T16:23:59.138533Z",
+              "observedAt": "2026-12-15T20:39:33.463754Z",
               "rawValue": "Accepted at AAAI 2027. 9 pages, 3 figures, plus 51 pages of supplementary material with 2 additional figures. Code, model weights, and benchmark data are available at https://github.com/Khadaz/FlexEdit",
               "level": "author-claim"
             }
@@ -4145,7 +4415,7 @@
       "publications": [],
       "releasedAt": "2026-12-14",
       "firstSeenAt": "2026-12-15",
-      "indexedAt": "2026-12-15T16:23:59.138533Z",
+      "indexedAt": "2026-12-15T20:39:33.463754Z",
       "sourceUpdatedAt": "2026-12-14T17:44:21Z",
       "adoption30d": null,
       "heat": null,
@@ -4322,7 +4592,7 @@
         "evidenceUrl": "http://arxiv.org/abs/2612.22133v1",
         "source": "arxiv-comments",
         "evidenceLevel": "author-claim",
-        "verifiedAt": "2026-12-15T16:23:59.138533Z"
+        "verifiedAt": "2026-12-15T20:39:33.463754Z"
       },
       "venueAttempts": [
         {
@@ -4333,7 +4603,7 @@
             {
               "sourceType": "arxiv-comments",
               "sourceUrl": "http://arxiv.org/abs/2612.22133v1",
-              "observedAt": "2026-12-15T16:23:59.138533Z",
+              "observedAt": "2026-12-15T20:39:33.463754Z",
               "rawValue": "Accepted at AAAI-27. Extended version with technical appendices. 19 pages, 7 figures, 15 tables. Code: https://github.com/marek-lechowicz/fakeflickr-benchmark Dataset: https://huggingface.co/datasets/marek-lechowicz/FakeFlickr",
               "level": "author-claim"
             }
@@ -4343,7 +4613,7 @@
       "publications": [],
       "releasedAt": "2026-12-14",
       "firstSeenAt": "2026-12-15",
-      "indexedAt": "2026-12-15T16:23:59.138533Z",
+      "indexedAt": "2026-12-15T20:39:33.463754Z",
       "sourceUpdatedAt": "2026-12-14T12:35:23Z",
       "adoption30d": null,
       "heat": null,
@@ -4422,13 +4692,13 @@
         "evidenceUrl": "http://arxiv.org/abs/2612.22364v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-15T16:23:59.138533Z"
+        "verifiedAt": "2026-12-15T20:39:33.463754Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-14",
       "firstSeenAt": "2026-12-15",
-      "indexedAt": "2026-12-15T16:23:59.138533Z",
+      "indexedAt": "2026-12-15T20:39:33.463754Z",
       "sourceUpdatedAt": "2026-12-14T14:37:32Z",
       "adoption30d": null,
       "heat": null,
@@ -4507,13 +4777,13 @@
         "evidenceUrl": "http://arxiv.org/abs/2612.22138v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-15T16:23:59.138533Z"
+        "verifiedAt": "2026-12-15T20:39:33.463754Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-14",
       "firstSeenAt": "2026-12-15",
-      "indexedAt": "2026-12-15T16:23:59.138533Z",
+      "indexedAt": "2026-12-15T20:39:33.463754Z",
       "sourceUpdatedAt": "2026-12-14T12:37:15Z",
       "adoption30d": null,
       "heat": null,
@@ -4596,13 +4866,13 @@
         "evidenceUrl": "http://arxiv.org/abs/2612.21936v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-15T16:23:59.138533Z"
+        "verifiedAt": "2026-12-15T20:39:33.463754Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-14",
       "firstSeenAt": "2026-12-15",
-      "indexedAt": "2026-12-15T16:23:59.138533Z",
+      "indexedAt": "2026-12-15T20:39:33.463754Z",
       "sourceUpdatedAt": "2026-12-14T10:36:39Z",
       "adoption30d": null,
       "heat": null,
@@ -4698,13 +4968,13 @@
         "evidenceUrl": "http://arxiv.org/abs/2612.21537v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-15T16:23:59.138533Z"
+        "verifiedAt": "2026-12-15T20:39:33.463754Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-14",
       "firstSeenAt": "2026-12-15",
-      "indexedAt": "2026-12-15T16:23:59.138533Z",
+      "indexedAt": "2026-12-15T20:39:33.463754Z",
       "sourceUpdatedAt": "2026-12-14T05:53:03Z",
       "adoption30d": null,
       "heat": null,
@@ -4883,7 +5153,7 @@
         "evidenceUrl": "http://arxiv.org/abs/2612.22279v1",
         "source": "arxiv-comments",
         "evidenceLevel": "author-claim",
-        "verifiedAt": "2026-12-15T16:23:59.138533Z"
+        "verifiedAt": "2026-12-15T20:39:33.463754Z"
       },
       "venueAttempts": [
         {
@@ -4894,7 +5164,7 @@
             {
               "sourceType": "arxiv-comments",
               "sourceUrl": "http://arxiv.org/abs/2612.22279v1",
-              "observedAt": "2026-12-15T16:23:59.138533Z",
+              "observedAt": "2026-12-15T20:39:33.463754Z",
               "rawValue": "Accepted by AAAI 2027",
               "level": "author-claim"
             }
@@ -4904,7 +5174,7 @@
       "publications": [],
       "releasedAt": "2026-12-14",
       "firstSeenAt": "2026-12-15",
-      "indexedAt": "2026-12-15T16:23:59.138533Z",
+      "indexedAt": "2026-12-15T20:39:33.463754Z",
       "sourceUpdatedAt": "2026-12-14T13:51:30Z",
       "adoption30d": null,
       "heat": null,
@@ -4989,13 +5259,13 @@
         "evidenceUrl": "http://arxiv.org/abs/2612.22030v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-15T16:23:59.138533Z"
+        "verifiedAt": "2026-12-15T20:39:33.463754Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-14",
       "firstSeenAt": "2026-12-15",
-      "indexedAt": "2026-12-15T16:23:59.138533Z",
+      "indexedAt": "2026-12-15T20:39:33.463754Z",
       "sourceUpdatedAt": "2026-12-14T11:34:24Z",
       "adoption30d": null,
       "heat": null,
@@ -5076,7 +5346,7 @@
         "evidenceUrl": "http://arxiv.org/abs/2612.21810v1",
         "source": "arxiv-comments",
         "evidenceLevel": "author-claim",
-        "verifiedAt": "2026-12-15T16:23:59.138533Z"
+        "verifiedAt": "2026-12-15T20:39:33.463754Z"
       },
       "venueAttempts": [
         {
@@ -5087,7 +5357,7 @@
             {
               "sourceType": "arxiv-comments",
               "sourceUrl": "http://arxiv.org/abs/2612.21810v1",
-              "observedAt": "2026-12-15T16:23:59.138533Z",
+              "observedAt": "2026-12-15T20:39:33.463754Z",
               "rawValue": "Accepted to AACL-IJCNLP 2026. 27 pages, 12 figures",
               "level": "author-claim"
             }
@@ -5097,7 +5367,7 @@
       "publications": [],
       "releasedAt": "2026-12-14",
       "firstSeenAt": "2026-12-15",
-      "indexedAt": "2026-12-15T16:23:59.138533Z",
+      "indexedAt": "2026-12-15T20:39:33.463754Z",
       "sourceUpdatedAt": "2026-12-14T09:11:39Z",
       "adoption30d": null,
       "heat": null,
@@ -5180,13 +5450,13 @@
         "evidenceUrl": "http://arxiv.org/abs/2612.22461v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-15T16:23:59.138533Z"
+        "verifiedAt": "2026-12-15T20:39:33.463754Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-14",
       "firstSeenAt": "2026-12-15",
-      "indexedAt": "2026-12-15T16:23:59.138533Z",
+      "indexedAt": "2026-12-15T20:39:33.463754Z",
       "sourceUpdatedAt": "2026-12-14T15:18:23Z",
       "adoption30d": null,
       "heat": null,
@@ -5356,7 +5626,7 @@
         "evidenceUrl": "http://arxiv.org/abs/2612.22815v1",
         "source": "arxiv-comments",
         "evidenceLevel": "author-claim",
-        "verifiedAt": "2026-12-15T16:23:59.138533Z"
+        "verifiedAt": "2026-12-15T20:39:33.463754Z"
       },
       "venueAttempts": [
         {
@@ -5367,7 +5637,7 @@
             {
               "sourceType": "arxiv-comments",
               "sourceUrl": "http://arxiv.org/abs/2612.22815v1",
-              "observedAt": "2026-12-15T16:23:59.138533Z",
+              "observedAt": "2026-12-15T20:39:33.463754Z",
               "rawValue": "Extended version of the paper accepted at AAAI-27",
               "level": "author-claim"
             }
@@ -5377,7 +5647,7 @@
       "publications": [],
       "releasedAt": "2026-12-14",
       "firstSeenAt": "2026-12-15",
-      "indexedAt": "2026-12-15T16:23:59.138533Z",
+      "indexedAt": "2026-12-15T20:39:33.463754Z",
       "sourceUpdatedAt": "2026-12-14T18:01:33Z",
       "adoption30d": null,
       "heat": null,
@@ -5994,13 +6264,13 @@
         "evidenceUrl": "http://arxiv.org/abs/2612.20547v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-15T16:23:59.138533Z"
+        "verifiedAt": "2026-12-15T20:39:33.463754Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-13",
       "firstSeenAt": "2026-12-15",
-      "indexedAt": "2026-12-15T16:23:59.138533Z",
+      "indexedAt": "2026-12-15T20:39:33.463754Z",
       "sourceUpdatedAt": "2026-12-13T08:50:29Z",
       "adoption30d": null,
       "heat": null,
@@ -6353,7 +6623,7 @@
         "evidenceUrl": "http://arxiv.org/abs/2612.20489v1",
         "source": "arxiv-comments",
         "evidenceLevel": "author-claim",
-        "verifiedAt": "2026-12-15T16:23:59.138533Z"
+        "verifiedAt": "2026-12-15T20:39:33.463754Z"
       },
       "venueAttempts": [
         {
@@ -6364,7 +6634,7 @@
             {
               "sourceType": "arxiv-comments",
               "sourceUrl": "http://arxiv.org/abs/2612.20489v1",
-              "observedAt": "2026-12-15T16:23:59.138533Z",
+              "observedAt": "2026-12-15T20:39:33.463754Z",
               "rawValue": "Accepted at the 41st AAAI Conference on Artificial Intelligence (AAAI-27). 9 pages, 3 figures. Code and benchmark: https://github.com/SMAT-Lab/SWE-OpenHarmony",
               "level": "author-claim"
             }
@@ -6374,7 +6644,7 @@
       "publications": [],
       "releasedAt": "2026-12-13",
       "firstSeenAt": "2026-12-15",
-      "indexedAt": "2026-12-15T16:23:59.138533Z",
+      "indexedAt": "2026-12-15T20:39:33.463754Z",
       "sourceUpdatedAt": "2026-12-13T06:55:41Z",
       "adoption30d": null,
       "heat": null,
@@ -6459,13 +6729,13 @@
         "evidenceUrl": "http://arxiv.org/abs/2612.20777v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-15T16:23:59.138533Z"
+        "verifiedAt": "2026-12-15T20:39:33.463754Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-13",
       "firstSeenAt": "2026-12-15",
-      "indexedAt": "2026-12-15T16:23:59.138533Z",
+      "indexedAt": "2026-12-15T20:39:33.463754Z",
       "sourceUpdatedAt": "2026-12-13T13:54:34Z",
       "adoption30d": null,
       "heat": null,
@@ -6644,13 +6914,13 @@
         "evidenceUrl": "http://arxiv.org/abs/2612.20754v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-15T16:23:59.138533Z"
+        "verifiedAt": "2026-12-15T20:39:33.463754Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-13",
       "firstSeenAt": "2026-12-15",
-      "indexedAt": "2026-12-15T16:23:59.138533Z",
+      "indexedAt": "2026-12-15T20:39:33.463754Z",
       "sourceUpdatedAt": "2026-12-13T13:23:37Z",
       "adoption30d": null,
       "heat": null,
@@ -7003,13 +7273,13 @@
         "evidenceUrl": "http://arxiv.org/abs/2612.20801v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-15T16:23:59.138533Z"
+        "verifiedAt": "2026-12-15T20:39:33.463754Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-13",
       "firstSeenAt": "2026-12-15",
-      "indexedAt": "2026-12-15T16:23:59.138533Z",
+      "indexedAt": "2026-12-15T20:39:33.463754Z",
       "sourceUpdatedAt": "2026-12-13T14:19:54Z",
       "adoption30d": null,
       "heat": null,
@@ -7189,13 +7459,13 @@
         "evidenceUrl": "http://arxiv.org/abs/2612.21094v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-15T16:23:59.138533Z"
+        "verifiedAt": "2026-12-15T20:39:33.463754Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-13",
       "firstSeenAt": "2026-12-15",
-      "indexedAt": "2026-12-15T16:23:59.138533Z",
+      "indexedAt": "2026-12-15T20:39:33.463754Z",
       "sourceUpdatedAt": "2026-12-13T19:28:56Z",
       "adoption30d": null,
       "heat": null,
@@ -7419,13 +7689,13 @@
         "evidenceUrl": "http://arxiv.org/abs/2612.20866v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-15T16:23:59.138533Z"
+        "verifiedAt": "2026-12-15T20:39:33.463754Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-13",
       "firstSeenAt": "2026-12-15",
-      "indexedAt": "2026-12-15T16:23:59.138533Z",
+      "indexedAt": "2026-12-15T20:39:33.463754Z",
       "sourceUpdatedAt": "2026-12-13T15:21:42Z",
       "adoption30d": null,
       "heat": null,
@@ -8404,7 +8674,7 @@
         "evidenceUrl": "http://arxiv.org/abs/2612.21195v1",
         "source": "arxiv-comments",
         "evidenceLevel": "author-claim",
-        "verifiedAt": "2026-12-15T16:23:59.138533Z"
+        "verifiedAt": "2026-12-15T20:39:33.463754Z"
       },
       "venueAttempts": [
         {
@@ -8415,7 +8685,7 @@
             {
               "sourceType": "arxiv-comments",
               "sourceUrl": "http://arxiv.org/abs/2612.21195v1",
-              "observedAt": "2026-12-15T16:23:59.138533Z",
+              "observedAt": "2026-12-15T20:39:33.463754Z",
               "rawValue": "Accepted to the 41st AAAI Conference on Artificial Intelligence (AAAI-27), Main Track. 11 pages, 5 figures, including supplementary material",
               "level": "author-claim"
             }
@@ -8425,7 +8695,7 @@
       "publications": [],
       "releasedAt": "2026-12-13",
       "firstSeenAt": "2026-12-15",
-      "indexedAt": "2026-12-15T16:23:59.138533Z",
+      "indexedAt": "2026-12-15T20:39:33.463754Z",
       "sourceUpdatedAt": "2026-12-13T22:00:45Z",
       "adoption30d": null,
       "heat": null,
@@ -8857,13 +9127,13 @@
         "evidenceUrl": "http://arxiv.org/abs/2612.20776v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-15T16:23:59.138533Z"
+        "verifiedAt": "2026-12-15T20:39:33.463754Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-13",
       "firstSeenAt": "2026-12-15",
-      "indexedAt": "2026-12-15T16:23:59.138533Z",
+      "indexedAt": "2026-12-15T20:39:33.463754Z",
       "sourceUpdatedAt": "2026-12-13T13:53:30Z",
       "adoption30d": null,
       "heat": null,
@@ -9038,13 +9308,13 @@
         "evidenceUrl": "http://arxiv.org/abs/2612.20864v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-15T16:23:59.138533Z"
+        "verifiedAt": "2026-12-15T20:39:33.463754Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-13",
       "firstSeenAt": "2026-12-15",
-      "indexedAt": "2026-12-15T16:23:59.138533Z",
+      "indexedAt": "2026-12-15T20:39:33.463754Z",
       "sourceUpdatedAt": "2026-12-13T15:19:52Z",
       "adoption30d": null,
       "heat": null,
@@ -9313,13 +9583,13 @@
         "evidenceUrl": "http://arxiv.org/abs/2612.20789v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-15T16:23:59.138533Z"
+        "verifiedAt": "2026-12-15T20:39:33.463754Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-13",
       "firstSeenAt": "2026-12-15",
-      "indexedAt": "2026-12-15T16:23:59.138533Z",
+      "indexedAt": "2026-12-15T20:39:33.463754Z",
       "sourceUpdatedAt": "2026-12-13T14:04:25Z",
       "adoption30d": null,
       "heat": null,
@@ -9588,13 +9858,13 @@
         "evidenceUrl": "http://arxiv.org/abs/2612.20880v1",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-15T16:23:59.138533Z"
+        "verifiedAt": "2026-12-15T20:39:33.463754Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-13",
       "firstSeenAt": "2026-12-15",
-      "indexedAt": "2026-12-15T16:23:59.138533Z",
+      "indexedAt": "2026-12-15T20:39:33.463754Z",
       "sourceUpdatedAt": "2026-12-13T15:36:57Z",
       "adoption30d": null,
       "heat": null,
@@ -11090,6 +11360,11 @@
           "type": "github",
           "id": "github:elaakallali/llm-quantization-benchmark",
           "url": "https://github.com/elaakallali/llm-quantization-benchmark"
+        },
+        {
+          "type": "github",
+          "id": "github:ammagneto/llm-quantization-benchmark",
+          "url": "https://github.com/amMagneto/LLM-Quantization-Benchmark"
         }
       ]
     },
@@ -338043,6 +338318,11 @@
           "type": "github",
           "id": "github:sarvob/gemini-agentic-video-benchmark",
           "url": "https://github.com/sarvob/gemini-agentic-video-benchmark"
+        },
+        {
+          "type": "github",
+          "id": "github:kamau-mbugua/gemini-agentic-video-benchmark",
+          "url": "https://github.com/kamau-mbugua/gemini-agentic-video-benchmark"
         }
       ]
     },
@@ -364181,6 +364461,11 @@
           "type": "github",
           "id": "github:ben-hawks/benchmark-builder",
           "url": "https://github.com/ben-hawks/benchmark-builder"
+        },
+        {
+          "type": "github",
+          "id": "github:monarch-initiative/atomic-curator",
+          "url": "https://github.com/monarch-initiative/atomic-curator"
         }
       ]
     },
@@ -490052,9 +490337,9 @@
   },
   "automaticAdmission": {
     "policy": "source-evidence-v2",
-    "evaluatedAt": "2026-12-15T16:24:21.795779Z",
+    "evaluatedAt": "2026-12-15T20:40:01.863081Z",
     "publishThreshold": 0.85,
     "promoted": 26,
-    "remainingForAudit": 5354
+    "remainingForAudit": 5357
   }
 }

@@ -10,7 +10,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 > This is a discovery index, not an endorsement or quality leaderboard. Ambiguous candidates are held for review, and missing resources remain unknown.
 
-**Snapshot:** 2026-12-16 · **Benchmark releases:** 3401
+**Snapshot:** 2026-12-15 · **Benchmark releases:** 3401
 
 ## Contents
 
@@ -211,7 +211,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Agent Memory & Personalization
 
-- **AS1Bench** (2026-12-14) — We present AS1Bench, a benchmark organized around the agent lifecycle with a common interface. [Paper](http://arxiv.org/abs/2612.22634v1) · [HF](https://huggingface.co/papers/2612.22634) · [Data](https://huggingface.co/datasets/tencent/AS1Bench)
+- **AS1Bench** (2026-12-14) — We present AS1Bench, a benchmark organized around the agent lifecycle with a common interface. [Paper](http://arxiv.org/abs/2612.22634v1) · [Data](https://huggingface.co/datasets/tencent/AS1Bench)
 - **DejaVuBench** (2026-12-07) — We present a large-scale study of agentic memory on $\textbf{DejaVuBench}$, our new benchmark of six ultra-long-horizon task suites spanning data science, financial and API workflows, operational ticketing, algorithmic… [Paper](https://arxiv.org/abs/2612.10884) · [HF](https://huggingface.co/papers/2612.10884)
 - **EchoMem** (2026-12-03) — To address these gaps, we introduce EchoMem, a benchmark of 1,309 instances with conversation histories up to 193K tokens. [Paper](https://arxiv.org/abs/2612.05380) · [Code](https://github.com/Collab-Gen/EchoMem)
 - **RePin** (2026-12-01) — We introduce RePin, a benchmark for interaction-grounded object memory in egocentric video. [Paper](https://arxiv.org/abs/2612.01173) · [HF](https://huggingface.co/papers/2612.01173) · [Code](https://github.com/VJWQ/RePin)
@@ -396,7 +396,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Agentic Coding & SWE
 
-- **SWE-Quant** (2026-12-14) — To fill this gap, we introduce SWE-Quant, a PR-grounded benchmark of 200 real-world 2026 tasks across 12 institutional quantitative repositories and 26,847 executable tests, evaluated offline under fail-closed grading w… [Paper](http://arxiv.org/abs/2612.21946v1) · [HF](https://huggingface.co/papers/2612.21946)
+- **SWE-Quant** (2026-12-14) — To fill this gap, we introduce SWE-Quant, a PR-grounded benchmark of 200 real-world 2026 tasks across 12 institutional quantitative repositories and 26,847 executable tests, evaluated offline under fail-closed grading w… [Paper](http://arxiv.org/abs/2612.21946v1)
 - **SWE-KERNEL-BENCH** (2026-12-14) — We introduce SWE-KERNEL-BENCH, a live GPU kernel optimization benchmark that is periodically refreshed with new tasks derived from performance improvements merged into widely used open-source repositories. [Paper](http://arxiv.org/abs/2612.21630v1) · [Code](https://github.com/IBM/swe-kernel-bench)
 - **4DCodeArena** (2026-12-14) — We introduce 4DCodeArena, a benchmark of 158 tasks (79 image-conditioned and 79 video-prefix tasks) spanning seven scene domains and six task families. [Paper](http://arxiv.org/abs/2612.22564v1)
 - **InfraMaint** (2026-12-13) — Therefore, we introduce InfraMaint, a repository-level benchmark in the Ascend NPU ecosystem comprising 157 verified tasks across nine repositories and four stack layers. [Paper](http://arxiv.org/abs/2612.20437v1) · [Code](https://github.com/AesliteC/INFRAMAINT)
@@ -1749,7 +1749,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 - **BloomField** (2026-12-14) — We introduce BloomField, a benchmark for whole-lake CHL field reconstruction in this trusted-sparse $\times$ biased-dense regime: three eutrophic lakes, two satellite products, $2.1\times10^5$ scene-station records, and… [Paper](http://arxiv.org/abs/2612.21754v1)
 - **OrthoCities** (2026-12-13) — We introduce OrthoCities, a cross-city benchmark that pairs centimeter nadir orthophotos with registered metric LoD2 roof surfaces for 487,332 buildings in 12 cities across 5 countries, standardized from heterogeneous m… [Paper](http://arxiv.org/abs/2612.21146v1)
 - **LESBench** (2026-12-13) — We introduce LESBench (Living Evidence Synthesis Benchmark), built from the full version histories of ten Cochrane reviews and checked against the official PDFs. [Paper](http://arxiv.org/abs/2612.21062v1) · [Code](https://github.com/joytun-tonny/LESBench)
-- **Dragstrip** (2026-12-13) — We introduce Dragstrip, a benchmark that asks coding agents to port 258 OpenMP C++ programs to CUDA. [Paper](http://arxiv.org/abs/2612.21036v1) · [HF](https://huggingface.co/papers/2612.21036)
+- **Dragstrip** (2026-12-13) — We introduce Dragstrip, a benchmark that asks coding agents to port 258 OpenMP C++ programs to CUDA. [Paper](http://arxiv.org/abs/2612.21036v1)
 - **VERSO-Bench** (2026-12-11) — We introduce VERSO-Bench, which labels 41K candidate-task instances as ready to use, usable but suboptimal, or unsuitable and includes paired task, state, and relation changes. [Paper](https://arxiv.org/abs/2612.18333)
 - **SCHetch** (2026-12-11) — We introduce SCHetch, a benchmark for verifiable printed circuit board (PCB) schematic reconstruction from images, which comprises 2171 samples from real hardware designs. [Paper](https://arxiv.org/abs/2612.19037)
 - **Dash3R-Bench** (2026-12-11) — We release Dash3R-Bench with the clips, ground-truth trajectories, precomputed tracks, and evaluation code. [Paper](https://arxiv.org/abs/2612.18840)
