@@ -10,7 +10,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 > This is a discovery index, not an endorsement or quality leaderboard. Ambiguous candidates are held for review, and missing resources remain unknown.
 
-**Snapshot:** 2026-12-17 · **Benchmark releases:** 3425
+**Snapshot:** 2026-12-16 · **Benchmark releases:** 3430
 
 ## Contents
 
@@ -24,7 +24,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 - [Chat, Writing & Preference](#chat,-writing--preference) (50)
 - [Code Generation](#code-generation) (95)
 - [Composite Indexes](#composite-indexes) (2)
-- [Computer Use & GUI Agents](#computer-use--gui-agents) (72)
+- [Computer Use & GUI Agents](#computer-use--gui-agents) (73)
 - [Cybersecurity & CTF](#cybersecurity--ctf) (38)
 - [Deep Research & Search](#deep-research--search) (64)
 - [Document Understanding & OCR](#document-understanding--ocr) (55)
@@ -32,16 +32,16 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 - [Factuality & Hallucination](#factuality--hallucination) (41)
 - [Finance & Law](#finance--law) (71)
 - [Forecasting & Time Series](#forecasting--time-series) (24)
-- [Health & Medicine](#health--medicine) (134)
+- [Health & Medicine](#health--medicine) (136)
 - [Image & Video Generation](#image--video-generation) (117)
-- [Image & Visual Reasoning](#image--visual-reasoning) (154)
+- [Image & Visual Reasoning](#image--visual-reasoning) (155)
 - [Instruction Following](#instruction-following) (25)
 - [Knowledge & Expert QA](#knowledge--expert-qa) (30)
 - [Long Context](#long-context) (8)
 - [Math Reasoning](#math-reasoning) (37)
 - [Multi-Agent & Games](#multi-agent--games) (53)
 - [Multilingual & Translation](#multilingual--translation) (40)
-- [Other benchmark tasks](#other-benchmark-tasks) (216)
+- [Other benchmark tasks](#other-benchmark-tasks) (217)
 - [Professional & Enterprise Work](#professional--enterprise-work) (87)
 - [Robotics & Embodied AI](#robotics--embodied-ai) (219)
 - [Safety & Alignment](#safety--alignment) (114)
@@ -692,6 +692,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Computer Use & GUI Agents
 
+- **DuplexGUI** (2026-12-16) — We introduce DuplexGUI, a benchmark for full-duplex GUI interaction, where bidirectional communication proceeds concurrently with task execution. [Paper](https://arxiv.org/abs/2612.26760)
 - **ClickWise** (2026-12-07) — We introduce ClickWise, a benchmark of 3,473 instruction-screenshot pairs from 97 real applications, to evaluate grounding on actionability: a model should click a target if it is visible, reachable, and enabled in the… [Paper](https://arxiv.org/abs/2612.11116) · [HF](https://huggingface.co/papers/2612.11116) · [Code](https://github.com/yoonsik-park/clickwise)
 - **MobileWorld-Safety** (2026-12-04) — To address these gaps, we introduce MobileWorld-Safety, an interactive benchmark comprising 180 tasks across 10 safety challenges, offering the broadest coverage to date and explicitly testing app-rule compliance. [Paper](https://arxiv.org/abs/2612.07271) · [HF](https://huggingface.co/papers/2612.07271) · [Code](https://github.com/Tongyi-MAI/MobileWorld-Safety)
 - **TraceScope** (2026-12-03) — We introduce TraceScope, a report-grounded multimodal benchmark that aligns clinical tasks with their evidence requirements. [Paper](https://arxiv.org/abs/2612.05242)
@@ -1124,6 +1125,8 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Health & Medicine
 
+- **Triptych** (2026-12-16) — We introduce Triptych, a repository-level benchmark that annotates each of 130 RTL bugs with three linked references, namely its root-cause statements, a violation-detecting assertion, and positive/negative stimuli. [Paper](https://arxiv.org/abs/2612.26821)
+- **BrainTRACE v2** (2026-12-16) — To bridge these gaps, we introduce BrainTRACE v2, the first benchmark to evaluate clinical brain MRI reading from initial triage to fact-scored longitudinal reports. [Paper](https://arxiv.org/abs/2612.27086)
 - **CPGTrajBench** (2026-12-15) — For evaluating dynamic decision trajectories, we introduce CPGTrajBench, a multimodal executable benchmark in which evidence is progressively revealed through agent actions. [Paper](https://arxiv.org/abs/2612.23986)
 - **SuiChat-CN** (2026-12-13) — SuiChat-CN provides a benchmark for supporting early warning in group-chat settings. [Paper](https://arxiv.org/abs/2612.20388)
 - **HistoGym** (2026-12-11) — We present HistoGym, an open benchmark with verified-solvable episodes at nine starting-window sizes and three lesion sizes on public breast-cancer lymph-node slides. [Paper](https://arxiv.org/abs/2612.18471) · [Code](https://github.com/zhibo-liu/histogym)
@@ -1381,6 +1384,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Image & Visual Reasoning
 
+- **The Unified IQA Benchmark** (2026-12-16) — We present the Unified IQA Benchmark (UIB), which treats 14 subjective datasets as measurements of one quantity, guided by perceptual sensitivity. [Paper](https://arxiv.org/abs/2612.26873) · [Code](https://github.com/Rietta5/uib-benchmark)
 - **HelioBench** (2026-12-15) — To fill this gap, we introduce HelioBench, a multispectral remote sensing vision-language benchmark for global PV assessment and energy reasoning. [Paper](https://arxiv.org/abs/2612.24001)
 - **GLOBALVQA** (2026-12-14) — To address this gap, we introduce GLOBALVQA, a challenging benchmark that characterizes the capabilities of VLMs in preserving both global and local visual perceptions. [Paper](https://arxiv.org/abs/2612.22627)
 - **LedgerSVG** (2026-12-11) — To fill this gap, we present LedgerSVG, a benchmark of 168 source designs from six families and 600 test tasks with 2,840 atomic goals over five task cells, including sequential editing on the model's own outputs. [Paper](https://arxiv.org/abs/2612.18432)
@@ -1750,6 +1754,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 ## Other benchmark tasks
 
 - **Tabular-Gauge-Bench** (2026-12-16) — To address the limitations of single-score comparisons and fragmented evaluation across data efficiency, reliability, and deployment cost, we introduce Tabular-Gauge-Benchmark, an open-source evaluation suite that unifi… [Paper](https://arxiv.org/abs/2612.25964) · [Code](https://github.com/Siri1702/Tabular-Gauge-Benchmark)
+- **MOSAIC** (2026-12-16) — To study this problem, we introduce MOSAIC, a benchmark that pairs a shared history and starting state with different later instructions, along with ground-truth annotations of the relevant events. [Paper](https://arxiv.org/abs/2612.27226)
 - **C-Bench** (2026-12-16) — We introduce C-Bench, which reframes judge evaluation as state conditional rubric compliance: each rubric is an auditable predicate exposing its trigger, prerequisite, scope, and expiry, and a judge must resolve, step b… [Paper](https://arxiv.org/abs/2612.25888) · [Code](https://github.com/zhcz328/C-Bench)
 - **STABench** (2026-12-15) — We introduce STABench, to our knowledge the first benchmark asking VLMs to predict the complete set of concurrent actions in the next surgical segment from preceding video frames and workflow history. [Paper](https://arxiv.org/abs/2612.24762)
 - **KernelRank** (2026-12-15) — We introduce KernelRank, a comprehensive benchmark for evaluating how LLMs optimize kernels through recursive self-improvement (RSI). [Paper](https://arxiv.org/abs/2612.24105)
