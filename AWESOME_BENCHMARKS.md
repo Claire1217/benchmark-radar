@@ -10,7 +10,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 > This is a discovery index, not an endorsement or quality leaderboard. Ambiguous candidates are held for review, and missing resources remain unknown.
 
-**Snapshot:** 2026-12-17 · **Benchmark releases:** 3418
+**Snapshot:** 2026-12-16 · **Benchmark releases:** 3425
 
 ## Contents
 
@@ -41,13 +41,13 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 - [Math Reasoning](#math-reasoning) (37)
 - [Multi-Agent & Games](#multi-agent--games) (53)
 - [Multilingual & Translation](#multilingual--translation) (40)
-- [Other benchmark tasks](#other-benchmark-tasks) (214)
+- [Other benchmark tasks](#other-benchmark-tasks) (216)
 - [Professional & Enterprise Work](#professional--enterprise-work) (87)
-- [Robotics & Embodied AI](#robotics--embodied-ai) (215)
+- [Robotics & Embodied AI](#robotics--embodied-ai) (219)
 - [Safety & Alignment](#safety--alignment) (114)
 - [Science](#science) (155)
 - [Spatial & 3D Reasoning](#spatial--3d-reasoning) (95)
-- [Speech & Audio](#speech--audio) (66)
+- [Speech & Audio](#speech--audio) (67)
 - [Tool Use & Function Calling](#tool-use--function-calling) (78)
 - [Video Understanding](#video-understanding) (111)
 - [World Models & Physical Understanding](#world-models--physical-understanding) (46)
@@ -211,7 +211,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Agent Memory & Personalization
 
-- **AS1Bench** (2026-12-14) — We present AS1Bench, a benchmark organized around the agent lifecycle with a common interface. [Paper](https://arxiv.org/abs/2612.22634) · [HF](https://huggingface.co/papers/2612.22634) · [Data](https://huggingface.co/datasets/tencent/AS1Bench)
+- **AS1Bench** (2026-12-14) — We present AS1Bench, a benchmark organized around the agent lifecycle with a common interface. [Paper](https://arxiv.org/abs/2612.22634) · [Data](https://huggingface.co/datasets/tencent/AS1Bench)
 - **DejaVuBench** (2026-12-07) — We present a large-scale study of agentic memory on $\textbf{DejaVuBench}$, our new benchmark of six ultra-long-horizon task suites spanning data science, financial and API workflows, operational ticketing, algorithmic… [Paper](https://arxiv.org/abs/2612.10884) · [HF](https://huggingface.co/papers/2612.10884)
 - **EchoMem** (2026-12-03) — To address these gaps, we introduce EchoMem, a benchmark of 1,309 instances with conversation histories up to 193K tokens. [Paper](https://arxiv.org/abs/2612.05380) · [Code](https://github.com/Collab-Gen/EchoMem)
 - **RePin** (2026-12-01) — We introduce RePin, a benchmark for interaction-grounded object memory in egocentric video. [Paper](https://arxiv.org/abs/2612.01173) · [HF](https://huggingface.co/papers/2612.01173) · [Code](https://github.com/VJWQ/RePin)
@@ -397,8 +397,8 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Agentic Coding & SWE
 
-- **SWE-sweep-GUI** (2026-12-15) — We propose SWE-sweep-GUI, a benchmark for evaluating the long-horizon autonomous testing ability of coding agents on real Linux desktop applications. [Paper](https://arxiv.org/abs/2612.23840) · [HF](https://huggingface.co/papers/2612.23840)
-- **SWE-Quant** (2026-12-14) — To fill this gap, we introduce SWE-Quant, a PR-grounded benchmark of 200 real-world 2026 tasks across 12 institutional quantitative repositories and 26,847 executable tests, evaluated offline under fail-closed grading w… [Paper](https://arxiv.org/abs/2612.21946) · [HF](https://huggingface.co/papers/2612.21946)
+- **SWE-sweep-GUI** (2026-12-15) — We propose SWE-sweep-GUI, a benchmark for evaluating the long-horizon autonomous testing ability of coding agents on real Linux desktop applications. [Paper](https://arxiv.org/abs/2612.23840)
+- **SWE-Quant** (2026-12-14) — To fill this gap, we introduce SWE-Quant, a PR-grounded benchmark of 200 real-world 2026 tasks across 12 institutional quantitative repositories and 26,847 executable tests, evaluated offline under fail-closed grading w… [Paper](https://arxiv.org/abs/2612.21946)
 - **SWE-KERNEL-BENCH** (2026-12-14) — We introduce SWE-KERNEL-BENCH, a live GPU kernel optimization benchmark that is periodically refreshed with new tasks derived from performance improvements merged into widely used open-source repositories. [Paper](https://arxiv.org/abs/2612.21630) · [Code](https://github.com/IBM/swe-kernel-bench)
 - **4DCodeArena** (2026-12-14) — We introduce 4DCodeArena, a benchmark of 158 tasks (79 image-conditioned and 79 video-prefix tasks) spanning seven scene domains and six task families. [Paper](https://arxiv.org/abs/2612.22564)
 - **InfraMaint** (2026-12-13) — Therefore, we introduce InfraMaint, a repository-level benchmark in the Ascend NPU ecosystem comprising 157 verified tasks across nine repositories and four stack layers. [Paper](https://arxiv.org/abs/2612.20437) · [Code](https://github.com/AesliteC/INFRAMAINT)
@@ -1749,9 +1749,11 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Other benchmark tasks
 
+- **Tabular-Gauge-Bench** (2026-12-16) — To address the limitations of single-score comparisons and fragmented evaluation across data efficiency, reliability, and deployment cost, we introduce Tabular-Gauge-Benchmark, an open-source evaluation suite that unifi… [Paper](https://arxiv.org/abs/2612.25964) · [Code](https://github.com/Siri1702/Tabular-Gauge-Benchmark)
+- **C-Bench** (2026-12-16) — We introduce C-Bench, which reframes judge evaluation as state conditional rubric compliance: each rubric is an auditable predicate exposing its trigger, prerequisite, scope, and expiry, and a judge must resolve, step b… [Paper](https://arxiv.org/abs/2612.25888) · [Code](https://github.com/zhcz328/C-Bench)
 - **STABench** (2026-12-15) — We introduce STABench, to our knowledge the first benchmark asking VLMs to predict the complete set of concurrent actions in the next surgical segment from preceding video frames and workflow history. [Paper](https://arxiv.org/abs/2612.24762)
 - **KernelRank** (2026-12-15) — We introduce KernelRank, a comprehensive benchmark for evaluating how LLMs optimize kernels through recursive self-improvement (RSI). [Paper](https://arxiv.org/abs/2612.24105)
-- **INTERVENE** (2026-12-15) — We introduce INTERVENE, a benchmark of 811 samples from 651 urban projects across 55 countries, collected using an agent-assisted pipeline with human verification. [Paper](https://arxiv.org/abs/2612.23933) · [HF](https://huggingface.co/papers/2612.23933)
+- **INTERVENE** (2026-12-15) — We introduce INTERVENE, a benchmark of 811 samples from 651 urban projects across 55 countries, collected using an agent-assisted pipeline with human verification. [Paper](https://arxiv.org/abs/2612.23933)
 - **DataAmbigBench** (2026-12-15) — We introduce DataAmbigBench, a benchmark for ambiguity-aware reasoning in data analytics. [Paper](https://arxiv.org/abs/2612.24662)
 - **StructReveal-Bench** (2026-12-14) — We introduce StructReveal-Bench, a 300-instance benchmark of statistically deceptive raw-table tasks for evaluating evidence-aware claim adjudication under evidential uncertainty across five representative workflow dema… [Paper](https://arxiv.org/abs/2612.22335)
 - **FIDA-Bench** (2026-12-14) — We introduce FIDA-Bench, a benchmark of 260 realistic agentic tasks, 152 easy and 108 challenging. [Paper](https://arxiv.org/abs/2612.21511)
@@ -2056,7 +2058,11 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Robotics & Embodied AI
 
+- **RoboRookie** (2026-12-16) — We introduce RoboRookie, a photorealistic dual-arm tabletop manipulation benchmark for generalist multimodal agents. [Paper](https://arxiv.org/abs/2612.26252)
+- **LIBERO-Belt** (2026-12-16) — We present LIBERO-Belt, a simulated benchmark that extends LIBERO along two time axes to measure where current models stand. [Paper](https://arxiv.org/abs/2612.25945)
+- **HOI2ROI-Bench** (2026-12-16) — To evaluate this setting, we introduce HOI2ROI-Bench, 346 tasks from three HOI generators in rooms reconstructed from real scans. [Paper](https://arxiv.org/abs/2612.26246)
 - **RoboTouch** (2026-12-15) — To this end, we introduce RoboTouch, a tactile robustness benchmark for vision-tactile manipulation. [Paper](https://arxiv.org/abs/2612.24575) · [Code](https://github.com/yanglei18/RoboTouch)
+- **RUABench** (2026-12-15) — To bridge this gap, we introduce the Robot-Use Agent Benchmark (RUABench), comprising 73 dynamic task configurations across household, logistics, and laboratory scenarios, four robot embodiments pairing single or dual a… [Paper](https://arxiv.org/abs/2612.25287)
 - **NavMoments** (2026-12-15) — We introduce NavMoments, a benchmark that decomposes navigation into step-level decisions across three core questions: where the robot can go now, where it should go next, and whether it remains on track. [Paper](https://arxiv.org/abs/2612.25045)
 - **GazeSafe** (2026-12-15) — We introduce GazeSafe, a physics-based benchmark for gaze-guided multi-arm safety across seven industrial workspaces (two to four arms, 5 to 34 kilogram loads) with 7,000 training demonstrations, 700 unseen trials, pert… [Paper](https://arxiv.org/abs/2612.23479)
 - **MetricComp-Bench** (2026-12-14) — We introduce MetricComp-Bench, a six-family benchmark for manipulation under geometric and compositional distribution shifts. [Paper](https://arxiv.org/abs/2612.21781)
@@ -2647,6 +2653,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Speech & Audio
 
+- **FluentS2STBench** (2026-12-16) — We introduce \textbf{FluentS2STBench}, a benchmark for playback continuity covering 13 subsets of RealSI, ACL~60/60, and FLEURS. [Paper](https://arxiv.org/abs/2612.26159)
 - **CRMVoiceBench** (2026-12-15) — We introduce CRMVoiceBench, an executable benchmark of 160 scenarios spanning sales, service, and workflows that continue across calls. [Paper](https://arxiv.org/abs/2612.23753)
 - **MusicJudge** (2026-12-07) — To address this, we introduce MusicJudge, a balanced benchmark spanning humancreated and AI-generated music across both vocal and instrumental categories. [Paper](https://arxiv.org/abs/2612.11348)
 - **AV-DuplexBench** (2026-12-07) — To address this gap, we introduce AV-DuplexBench, a unified benchmark for full-duplex audio-visual interaction. [Paper](https://arxiv.org/abs/2612.11004)
