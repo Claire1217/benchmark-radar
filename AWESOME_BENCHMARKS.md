@@ -10,7 +10,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 > This is a discovery index, not an endorsement or quality leaderboard. Ambiguous candidates are held for review, and missing resources remain unknown.
 
-**Snapshot:** 2026-12-16 · **Benchmark releases:** 3430
+**Snapshot:** 2026-12-17 · **Benchmark releases:** 3430
 
 ## Contents
 
@@ -2063,7 +2063,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Robotics & Embodied AI
 
-- **RoboRookie** (2026-12-16) — We introduce RoboRookie, a photorealistic dual-arm tabletop manipulation benchmark for generalist multimodal agents. [Paper](https://arxiv.org/abs/2612.26252)
+- **RoboRookie** (2026-12-16) — We introduce RoboRookie, a photorealistic dual-arm tabletop manipulation benchmark for generalist multimodal agents. [Paper](https://arxiv.org/abs/2612.26252) · [HF](https://huggingface.co/papers/2612.26252)
 - **LIBERO-Belt** (2026-12-16) — We present LIBERO-Belt, a simulated benchmark that extends LIBERO along two time axes to measure where current models stand. [Paper](https://arxiv.org/abs/2612.25945)
 - **HOI2ROI-Bench** (2026-12-16) — To evaluate this setting, we introduce HOI2ROI-Bench, 346 tasks from three HOI generators in rooms reconstructed from real scans. [Paper](https://arxiv.org/abs/2612.26246)
 - **RoboTouch** (2026-12-15) — To this end, we introduce RoboTouch, a tactile robustness benchmark for vision-tactile manipulation. [Paper](https://arxiv.org/abs/2612.24575) · [Code](https://github.com/yanglei18/RoboTouch)
@@ -2658,7 +2658,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Speech & Audio
 
-- **FluentS2STBench** (2026-12-16) — We introduce \textbf{FluentS2STBench}, a benchmark for playback continuity covering 13 subsets of RealSI, ACL~60/60, and FLEURS. [Paper](https://arxiv.org/abs/2612.26159)
+- **FluentS2STBench** (2026-12-16) — We introduce \textbf{FluentS2STBench}, a benchmark for playback continuity covering 13 subsets of RealSI, ACL~60/60, and FLEURS. [Paper](https://arxiv.org/abs/2612.26159) · [HF](https://huggingface.co/papers/2612.26159)
 - **CRMVoiceBench** (2026-12-15) — We introduce CRMVoiceBench, an executable benchmark of 160 scenarios spanning sales, service, and workflows that continue across calls. [Paper](https://arxiv.org/abs/2612.23753)
 - **MusicJudge** (2026-12-07) — To address this, we introduce MusicJudge, a balanced benchmark spanning humancreated and AI-generated music across both vocal and instrumental categories. [Paper](https://arxiv.org/abs/2612.11348)
 - **AV-DuplexBench** (2026-12-07) — To address this gap, we introduce AV-DuplexBench, a unified benchmark for full-duplex audio-visual interaction. [Paper](https://arxiv.org/abs/2612.11004)
