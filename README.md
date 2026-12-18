@@ -26,7 +26,7 @@
 ## Hot this month
 
 <!-- GENERATED_OVERVIEW_START -->
-<sub>Updated 2026-12-17 · benchmarks first released in December 2026</sub>
+<sub>Updated 2026-12-18 · benchmarks first released in December 2026</sub>
 
 | # | Benchmark | Field | Public signals |
 |---:|---|---|---|
@@ -34,12 +34,12 @@
 | 2 | **EmbodiVerse**<br><sub>[Paper](https://arxiv.org/abs/2612.04362) · [Code](https://github.com/MirroS-Lab/EmbodiVerse)</sub> | Document Understanding & OCR | 112 HF votes · 343 GitHub stars |
 | 3 | **RSI-Exam 1.0**<br><sub>[Paper](https://arxiv.org/abs/2612.12838) · [Code](https://github.com/aiming-lab/RSI-Exam)</sub> | Knowledge & Expert QA | 85 HF votes · 273 GitHub stars |
 | 4 | **PrevisWorld**<br><sub>[Paper](https://arxiv.org/abs/2612.02018) · [Code](https://github.com/PrevisWorld/PrevisWorld)</sub> | Instruction Following | 45 HF votes · 267 GitHub stars |
-| 5 | **OpticsLab**<br><sub>[Paper](https://arxiv.org/abs/2612.13082) · [Code](https://github.com/qhjqhj00/OpticsLab)</sub> | Science | 48 HF votes · 42 GitHub stars |
-| 6 | **TWMI-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.13699) · [Code](https://github.com/lxysl/TWMI-Bench)</sub> | Image & Visual Reasoning | 39 HF votes · 44 GitHub stars |
-| 7 | **HieraSIA-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.16110)</sub> | Image & Visual Reasoning | 437 dataset downloads |
-| 8 | **CERA-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.10377)</sub> | Health & Medicine | 59 dataset downloads |
-| 9 | **OpenPhysics-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.18501) · [Code](https://github.com/OpenRSI-Foundation/openphysics-bench)</sub> | World Models & Physical Understanding · Science | 160 HF votes · 11 GitHub stars |
-| 10 | **Cooperation Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.15271)</sub> | Multi-Agent & Games | 0 HF votes · 5,471 dataset downloads |
+| 5 | **WorldAtlas**<br><sub>[Paper](http://arxiv.org/abs/2612.29238v1) · [Code](https://github.com/OpenEnvision/WorldAtlas)</sub> | Factuality & Hallucination | 50 HF votes · 173 GitHub stars |
+| 6 | **OpticsLab**<br><sub>[Paper](https://arxiv.org/abs/2612.13082) · [Code](https://github.com/qhjqhj00/OpticsLab)</sub> | Science | 48 HF votes · 42 GitHub stars |
+| 7 | **TWMI-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.13699) · [Code](https://github.com/lxysl/TWMI-Bench)</sub> | Image & Visual Reasoning | 39 HF votes · 44 GitHub stars |
+| 8 | **HieraSIA-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.16110)</sub> | Image & Visual Reasoning | 437 dataset downloads |
+| 9 | **DriveMirror**<br><sub>[Paper](http://arxiv.org/abs/2612.29442v1) · [Code](https://github.com/H-EmbodVis/DriveMirror)</sub> | Agentic Coding & SWE | 55 GitHub stars |
+| 10 | **CERA-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.10377)</sub> | Health & Medicine | 59 dataset downloads |
 
 ### Explore the library
 
