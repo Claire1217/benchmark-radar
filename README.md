@@ -26,20 +26,20 @@
 ## Hot this month
 
 <!-- GENERATED_OVERVIEW_START -->
-<sub>Updated 2026-12-18 · benchmarks first released in December 2026</sub>
+<sub>Updated 2026-12-19 · benchmarks first released in December 2026</sub>
 
 | # | Benchmark | Field | Public signals |
 |---:|---|---|---|
 | 1 | **3AGameFactory-GameBench**<br><sub>[Paper](https://arxiv.org/abs/2612.01413) · [Code](https://github.com/OpenDCAI/GameFactory-3A)</sub> | Multi-Agent & Games | 60 HF votes · 1,913 GitHub stars |
 | 2 | **EmbodiVerse**<br><sub>[Paper](https://arxiv.org/abs/2612.04362) · [Code](https://github.com/MirroS-Lab/EmbodiVerse)</sub> | Document Understanding & OCR | 112 HF votes · 343 GitHub stars |
-| 3 | **RSI-Exam 1.0**<br><sub>[Paper](https://arxiv.org/abs/2612.12838) · [Code](https://github.com/aiming-lab/RSI-Exam)</sub> | Knowledge & Expert QA | 85 HF votes · 273 GitHub stars |
+| 3 | **RSI-Exam 1.0**<br><sub>[Paper](https://arxiv.org/abs/2612.12838) · [Code](https://github.com/aiming-lab/RSI-Exam)</sub> | Knowledge & Expert QA | 86 HF votes · 278 GitHub stars |
 | 4 | **PrevisWorld**<br><sub>[Paper](https://arxiv.org/abs/2612.02018) · [Code](https://github.com/PrevisWorld/PrevisWorld)</sub> | Instruction Following | 45 HF votes · 267 GitHub stars |
-| 5 | **WorldAtlas**<br><sub>[Paper](http://arxiv.org/abs/2612.29238v1) · [Code](https://github.com/OpenEnvision/WorldAtlas)</sub> | Factuality & Hallucination | 50 HF votes · 173 GitHub stars |
-| 6 | **OpticsLab**<br><sub>[Paper](https://arxiv.org/abs/2612.13082) · [Code](https://github.com/qhjqhj00/OpticsLab)</sub> | Science | 48 HF votes · 42 GitHub stars |
-| 7 | **TWMI-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.13699) · [Code](https://github.com/lxysl/TWMI-Bench)</sub> | Image & Visual Reasoning | 39 HF votes · 44 GitHub stars |
-| 8 | **HieraSIA-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.16110)</sub> | Image & Visual Reasoning | 437 dataset downloads |
-| 9 | **DriveMirror**<br><sub>[Paper](http://arxiv.org/abs/2612.29442v1) · [Code](https://github.com/H-EmbodVis/DriveMirror)</sub> | Agentic Coding & SWE | 55 GitHub stars |
-| 10 | **CERA-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.10377)</sub> | Health & Medicine | 59 dataset downloads |
+| 5 | **WorldAtlas**<br><sub>[Paper](http://arxiv.org/abs/2612.29238v1) · [Code](https://github.com/OpenEnvision/WorldAtlas)</sub> | Factuality & Hallucination | 56 HF votes · 175 GitHub stars |
+| 6 | **OpticsLab**<br><sub>[Paper](https://arxiv.org/abs/2612.13082) · [Code](https://github.com/qhjqhj00/OpticsLab)</sub> | Science | 49 HF votes · 44 GitHub stars |
+| 7 | **AS1Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.22634)</sub> | Agent Memory & Personalization | 14 HF votes · 903 dataset downloads |
+| 8 | **TWMI-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.13699) · [Code](https://github.com/lxysl/TWMI-Bench)</sub> | Image & Visual Reasoning | 39 HF votes · 44 GitHub stars |
+| 9 | **HieraSIA-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.16110)</sub> | Image & Visual Reasoning | 437 dataset downloads |
+| 10 | **DriveMirror**<br><sub>[Paper](http://arxiv.org/abs/2612.29442v1) · [Code](https://github.com/H-EmbodVis/DriveMirror)</sub> | Agentic Coding & SWE | 58 GitHub stars |
 
 ### Explore the library
 
