@@ -26,20 +26,20 @@
 ## Hot this month
 
 <!-- GENERATED_OVERVIEW_START -->
-<sub>Updated 2026-12-17 · benchmarks first released in December 2026</sub>
+<sub>Updated 2026-12-18 · benchmarks first released in December 2026</sub>
 
 | # | Benchmark | Field | Public signals |
 |---:|---|---|---|
-| 1 | **3AGameFactory-GameBench**<br><sub>[Paper](https://arxiv.org/abs/2612.01413) · [Code](https://github.com/OpenDCAI/GameFactory-3A)</sub> | Multi-Agent & Games | 60 HF votes · 1,881 GitHub stars |
+| 1 | **3AGameFactory-GameBench**<br><sub>[Paper](https://arxiv.org/abs/2612.01413) · [Code](https://github.com/OpenDCAI/GameFactory-3A)</sub> | Multi-Agent & Games | 60 HF votes · 1,913 GitHub stars |
 | 2 | **EmbodiVerse**<br><sub>[Paper](https://arxiv.org/abs/2612.04362) · [Code](https://github.com/MirroS-Lab/EmbodiVerse)</sub> | Document Understanding & OCR | 112 HF votes · 343 GitHub stars |
 | 3 | **RSI-Exam 1.0**<br><sub>[Paper](https://arxiv.org/abs/2612.12838) · [Code](https://github.com/aiming-lab/RSI-Exam)</sub> | Knowledge & Expert QA | 85 HF votes · 273 GitHub stars |
-| 4 | **PrevisWorld**<br><sub>[Paper](https://arxiv.org/abs/2612.02018) · [Code](https://github.com/PrevisWorld/PrevisWorld)</sub> | Instruction Following | 45 HF votes · 260 GitHub stars |
+| 4 | **PrevisWorld**<br><sub>[Paper](https://arxiv.org/abs/2612.02018) · [Code](https://github.com/PrevisWorld/PrevisWorld)</sub> | Instruction Following | 45 HF votes · 267 GitHub stars |
 | 5 | **OpticsLab**<br><sub>[Paper](https://arxiv.org/abs/2612.13082) · [Code](https://github.com/qhjqhj00/OpticsLab)</sub> | Science | 48 HF votes · 42 GitHub stars |
 | 6 | **TWMI-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.13699) · [Code](https://github.com/lxysl/TWMI-Bench)</sub> | Image & Visual Reasoning | 39 HF votes · 44 GitHub stars |
-| 7 | **HieraSIA-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.16110)</sub> | Image & Visual Reasoning | 291 dataset downloads |
-| 8 | **CERA-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.10377)</sub> | Health & Medicine | 42 dataset downloads |
-| 9 | **Cooperation Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.15271)</sub> | Multi-Agent & Games | 0 HF votes · 5,471 dataset downloads |
-| 10 | **RSI4S-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.10785) · [Code](https://github.com/PKU-YuanGroup/RSI4S)</sub> | Science | 32 GitHub stars |
+| 7 | **HieraSIA-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.16110)</sub> | Image & Visual Reasoning | 437 dataset downloads |
+| 8 | **CERA-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.10377)</sub> | Health & Medicine | 59 dataset downloads |
+| 9 | **OpenPhysics-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.18501) · [Code](https://github.com/OpenRSI-Foundation/openphysics-bench)</sub> | World Models & Physical Understanding · Science | 160 HF votes · 11 GitHub stars |
+| 10 | **Cooperation Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.15271)</sub> | Multi-Agent & Games | 0 HF votes · 5,471 dataset downloads |
 
 ### Explore the library
 
