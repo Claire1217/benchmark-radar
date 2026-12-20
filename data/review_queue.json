@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-20T01:40:25.423092Z",
+  "generatedAt": "2026-12-20T06:49:50.238297Z",
   "sourceDate": "2026-12-19",
   "sourceWindow": {
     "from": "2026-12-19",
     "to": "2026-12-19"
   },
   "queueMode": "automatic-admission-audit",
-  "candidateCount": 5569,
+  "candidateCount": 5570,
   "candidates": [
     {
       "id": "bm_xauusd-shock-mining_af4ab35c",
@@ -1268,6 +1268,95 @@
           "type": "huggingface",
           "id": "huggingface:loremi/estonian-llm-benchmark-2026",
           "url": "https://huggingface.co/datasets/loremi/estonian-llm-benchmark-2026"
+        }
+      ]
+    },
+    {
+      "id": "bm_enginehealthmonitor_4dfc21b3",
+      "familyId": "bmf_e90e33a4f31d",
+      "name": "EngineHealthMonitor",
+      "paperTitle": "EngineHealthMonitor",
+      "aliases": [],
+      "oneLine": "EngineHealthMonitor Windows app in C#/.NET 8 that turns diesel generator sensor logs into anomaly alerts, guided troubleshooting and time-to-critical maintenance forecasts.",
+      "area": "Vision & 3D",
+      "applicationDomains": [
+        "General AI"
+      ],
+      "primaryDomain": "General AI",
+      "industrySectors": [],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [],
+      "topics": [
+        "cs.AI"
+      ],
+      "construction": "Original Synthetic",
+      "annotation": "Machine Generated",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/shrenixcodes/EngineHealthMonitor",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-20T06:49:32.111282Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-19",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T06:49:32.111282Z",
+      "sourceUpdatedAt": "2026-12-20T06:22:13Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "project": "https://img.shields.io/badge/.NET-8.0-512BD4",
+        "code": "https://github.com/shrenixcodes/EngineHealthMonitor"
+      },
+      "motivation": "EngineHealthMonitor Windows app in C#/.NET 8 that turns diesel generator sensor logs into anomaly alerts, guided troubleshooting and time-to-critical maintenance forecasts.",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:shrenixcodes/enginehealthmonitor",
+        "url": "https://github.com/shrenixcodes/EngineHealthMonitor",
+        "title": "EngineHealthMonitor",
+        "authors": [
+          "shrenixcodes"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 0
+        }
+      },
+      "evidence": {
+        "snippet": "ML.NET + ScottPlot, 100% fault detection on a 20-fleet benchmark, runs on low-end PCs.",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "public artifact URL",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "EngineHealthMonitor Windows app in C#/.NET 8 that turns diesel generator sensor logs into anomaly alerts, guided troubleshooting and time-to-critical maintenance forecasts. ML.NET + ScottPlot, 100% fault detection on a 20-fleet benchmark, runs on low-end PCs. anomaly-detection condition-monitoring csharp data-visualization desktop-app diesel-engine dotnet dotnet8 genset health-monitoring industrial-iot machine-learning mlnet predictive-maintenance scottplot sensor-data time-series windows winforms xunit # Engine Health Monitor [![CI](https://github.com/shrenixcodes/EngineHealthMonitor/actions/workflows/ci.yml/badge.svg)](https://github.com/shrenixcodes/EngineHealthMonitor/actions/workflows/ci.yml) ![.NET 8](https://img.shields.io/badge/.NET-8.0-512BD4) ![Platform: Windows](https://img.shields.io/badge/platform-Windows-0078D6) ![Tests: 107 passing](https://img.shields.io/badge/tests-107%20passing-2E9E44) ![ML.NET](https://img.shields.io/badge/ML.NET-anomaly%20detection-1F4E79) A Windows desktop app in C#/.NET 8 that turns diesel genset sensor logs into anomaly alerts, guided troubleshooting and \"time to critical\" maintenance forecasts. **At a glance:** 100% fault detection with 0.0075% false alarms on a 20-fleet benchmark · correct diagnosis on 80 of 80 faulty engines · 1.7 million readings analysed in about 5 s · runs on 2-core, low-RAM PCs. [Quick start](#run-and-build) · [How it works](#how-it-works) · [Results](#evaluation-results) · [Documentation](#documentation) · [Design decisions](DECISIONS.md) ![Demo: generating a 5-engine fleet, stepping through the engines, then the Troubleshooting, Predictions and Evaluation tabs](docs/screenshots/demo.gif) *Generating a 14-day, 5-engine fleet, analysing it, and walking through each engine and tab (real time, about 35 s).* ## Features - **Load or generate data.** Open minute-by-minute engine logs from CSV, or generate a realistic synthetic fleet with injected faults (reproducible from a seed). - **Anomaly detection.** A rolling z-score, ML.NET spike detection and static warning/critical limits run on six health channels per engine. Results are merged and severity-graded. - **Dashboard.** One chart per sensor, with anomalies as red markers, limit lines and the trend projection, plus a colour-coded 0–100 health score per engine. - **Guided troubleshooting.** Flagged behaviour is matched against an editable rules file to show the likely cause, the evidence and an ordered list of checks. - **Predictive maintenance.** A load-compensated degradation trend per sensor gives estimates such as \"Oil pressure reaches critical in ~13 operating hours\", with R² confidence. Poor fits are hidden. - **Detector evaluation.** Using the generator's ground-truth labels, the app scores each detector's per-fault detection rate, false-positive rate and mean time to detection. - **Reporting.** Exports a self-contained HTML report (fleet summary, diagnoses, predictions, anomaly episodes, evaluation) plus `anomalies.csv`. - **Desktop basics.** Async loading with a progress bar, clear error dialogs that give the line number of a bad CSV row, drag-and-drop, and a single-file self-contained exe. - **Runs on low-end PCs.** A compact data model, reused charts and tuned runtime settings keep it small. A low-resource mode, switched on automatically on weak machines, skips the CPU-heavy ML.NET detector. | Dashboard | Troubleshooting | | --- | --- | | ![Dashboard: scrolling through all eight sensor charts of an engine with falling oil pressure, toggling info-level anomalies, then an engine with an exhaust temperature trend](docs/screenshots/dashboard.gif) | ![Troubleshooting tab: each engine's diagnosis, evidence and recommended checks](docs/screenshots/troubleshooting.gif) | | **Predictions** | **Evaluation** | | ![Predictions tab](docs/screenshots/predictions.png) | ![Evaluation tab](docs/screenshots/evaluation.png) | ## How it works ### Data One CSV row per operating minute: ``` Timestamp,EngineId,Rpm,LoadPercent,CoolantTempC,OilPressureBar,OilTempC,ExhaustGasTempC,VibrationMmS,FuelRateLph,FaultLabel 2025-03-03T00:00:00,GEN-01,1502.6,48.2,84.42,4.485,93.41,426.9,2.507,125.2,None ``` `FaultLabel` is optional. The generator writes it as ground truth. Detection never reads it; only the evaluation does. The **synthetic generator** models a 1500 rpm genset. Load follows a daily duty cycle with slow random wander. Temperatures follow load through a ~30-minute thermal lag, EGT and fuel rate scale with load, and oil pressure drops as the oil heats. Each faulty engine develops one fault 36–60 h before the end of the log: | Fault | Signature | | --- | --- | | CoolantLeak | coolant temperature drifts up ~0.45 °C/h | | OilPumpWear | oil pressure falls ~0.055 bar/h while oil temperature rises | | BearingWear | vibration trends up with increasingly frequent, larger spikes | | InjectorFault | EGT spikes, and fuel rate creeps up at the same load | | SensorGlitch | a single wild sample (×1.5–2 or ×0.1–0.4) with normal neighbours | ### Anomaly detection Three detectors share an `IAnomalyDetector` interface and run in parallel per engine and sensor: - **Rolling z-score:** mean and standard deviation of the previous 60 readings; |z| > 3 is Info, |z| ≥ 6 is Warning. - **ML.NET IID spike detector** (`Microsoft.ML.TimeSeries`): 99% confidence, 60-point history; a p-value ≤ 1e-4 is Warning. - **Static limits** from `rules/sensor-limits.json`: Warning and Critical. Anomalies on the same engine, sensor and minute are merged into one record that keeps the highest severity and the names of every detector that fired (for example `Limits+ZScore`). ### Troubleshooting rules `rules/troubleshooting.json` holds 11 rules. Each one has conditions on a sensor (or `any`) with a direction: `high`, `low`, `normal`, `rising`, `falling`, `spike` or `isolatedSpike`. All conditions in a rule must hold. Edit the file and press **F5** to re-run; nothing needs recompiling. ```json { \"id\": \"OIL-01\", \"title\": \"Oil pressure ",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:shrenixcodes/enginehealthmonitor",
+          "url": "https://github.com/shrenixcodes/EngineHealthMonitor"
         }
       ]
     },
@@ -4972,13 +5061,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28294",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T09:55:36Z",
       "adoption30d": null,
       "heat": null,
@@ -5060,13 +5149,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.29210",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T17:28:45Z",
       "adoption30d": null,
       "heat": null,
@@ -5158,7 +5247,7 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28517",
         "source": "arxiv-comments",
         "evidenceLevel": "author-claim",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [
         {
@@ -5169,7 +5258,7 @@
             {
               "sourceType": "arxiv-comments",
               "sourceUrl": "https://arxiv.org/abs/2612.28517",
-              "observedAt": "2026-12-20T01:40:02.202356Z",
+              "observedAt": "2026-12-20T06:49:28.384583Z",
               "rawValue": "Accepted at AAAI 2027. 9 pages, 7 figures",
               "level": "author-claim"
             }
@@ -5179,7 +5268,7 @@
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T12:16:22Z",
       "adoption30d": null,
       "heat": null,
@@ -5257,13 +5346,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.29206",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T17:27:37Z",
       "adoption30d": null,
       "heat": null,
@@ -5442,13 +5531,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28200",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T08:49:56Z",
       "adoption30d": null,
       "heat": null,
@@ -5620,13 +5709,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28594",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T13:01:28Z",
       "adoption30d": null,
       "heat": null,
@@ -5713,13 +5802,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28188",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T08:41:12Z",
       "adoption30d": null,
       "heat": null,
@@ -5889,13 +5978,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28176",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T08:30:32Z",
       "adoption30d": null,
       "heat": null,
@@ -6067,13 +6156,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.27727",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T01:24:50Z",
       "adoption30d": null,
       "heat": null,
@@ -6251,13 +6340,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28726",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T14:05:36Z",
       "adoption30d": null,
       "heat": null,
@@ -6434,13 +6523,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.29306",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T18:15:06Z",
       "adoption30d": null,
       "heat": null,
@@ -6699,13 +6788,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28470",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T12:02:51Z",
       "adoption30d": null,
       "heat": null,
@@ -6798,13 +6887,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28948",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T15:38:24Z",
       "adoption30d": null,
       "heat": null,
@@ -6894,13 +6983,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.29445",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T18:59:57Z",
       "adoption30d": null,
       "heat": null,
@@ -6982,13 +7071,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.29325",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T18:25:04Z",
       "adoption30d": null,
       "heat": null,
@@ -7163,7 +7252,7 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.29138",
         "source": "arxiv-comments",
         "evidenceLevel": "author-claim",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [
         {
@@ -7174,7 +7263,7 @@
             {
               "sourceType": "arxiv-comments",
               "sourceUrl": "https://arxiv.org/abs/2612.29138",
-              "observedAt": "2026-12-20T01:40:02.202356Z",
+              "observedAt": "2026-12-20T06:49:28.384583Z",
               "rawValue": "Accepted at ICLR 2027. Code: https://github.com/yutong-xia/MirageBench",
               "level": "author-claim"
             }
@@ -7184,7 +7273,7 @@
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T17:00:29Z",
       "adoption30d": null,
       "heat": null,
@@ -7441,13 +7530,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.27806",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T03:07:24Z",
       "adoption30d": null,
       "heat": null,
@@ -7892,13 +7981,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28153",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T08:20:31Z",
       "adoption30d": null,
       "heat": null,
@@ -7998,13 +8087,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28730",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T14:07:47Z",
       "adoption30d": null,
       "heat": null,
@@ -8090,13 +8179,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.27759",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T02:11:29Z",
       "adoption30d": null,
       "heat": null,
@@ -8184,13 +8273,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.29418",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T18:57:06Z",
       "adoption30d": null,
       "heat": null,
@@ -8365,13 +8454,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28461",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T11:58:28Z",
       "adoption30d": null,
       "heat": null,
@@ -8455,13 +8544,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28950",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T15:40:09Z",
       "adoption30d": null,
       "heat": null,
@@ -8543,13 +8632,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28293",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T09:55:12Z",
       "adoption30d": null,
       "heat": null,
@@ -8725,13 +8814,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.29443",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T18:59:51Z",
       "adoption30d": null,
       "heat": null,
@@ -8807,13 +8896,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28704",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T13:52:32Z",
       "adoption30d": null,
       "heat": null,
@@ -8894,13 +8983,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.27728",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T01:25:01Z",
       "adoption30d": null,
       "heat": null,
@@ -9067,13 +9156,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.27810",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T03:10:27Z",
       "adoption30d": null,
       "heat": null,
@@ -9154,13 +9243,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28536",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T12:27:37Z",
       "adoption30d": null,
       "heat": null,
@@ -9245,7 +9334,7 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28943",
         "source": "arxiv-comments",
         "evidenceLevel": "author-claim",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [
         {
@@ -9256,7 +9345,7 @@
             {
               "sourceType": "arxiv-comments",
               "sourceUrl": "https://arxiv.org/abs/2612.28943",
-              "observedAt": "2026-12-20T01:40:02.202356Z",
+              "observedAt": "2026-12-20T06:49:28.384583Z",
               "rawValue": "Accepted at AAAI 2027. 9 pages, 6 figures",
               "level": "author-claim"
             }
@@ -9266,7 +9355,7 @@
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T15:36:37Z",
       "adoption30d": null,
       "heat": null,
@@ -9448,7 +9537,7 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28410",
         "source": "arxiv-comments",
         "evidenceLevel": "author-claim",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [
         {
@@ -9459,7 +9548,7 @@
             {
               "sourceType": "arxiv-comments",
               "sourceUrl": "https://arxiv.org/abs/2612.28410",
-              "observedAt": "2026-12-20T01:40:02.202356Z",
+              "observedAt": "2026-12-20T06:49:28.384583Z",
               "rawValue": "accepted in WACV 2027",
               "level": "author-claim"
             }
@@ -9469,7 +9558,7 @@
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T11:07:05Z",
       "adoption30d": null,
       "heat": null,
@@ -9551,13 +9640,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28288",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T09:52:00Z",
       "adoption30d": null,
       "heat": null,
@@ -9727,7 +9816,7 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.29393",
         "source": "arxiv-comments",
         "evidenceLevel": "author-claim",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [
         {
@@ -9738,7 +9827,7 @@
             {
               "sourceType": "arxiv-comments",
               "sourceUrl": "https://arxiv.org/abs/2612.29393",
-              "observedAt": "2026-12-20T01:40:02.202356Z",
+              "observedAt": "2026-12-20T06:49:28.384583Z",
               "rawValue": "Accepted to ICLR 2027. Project page: https://apple-aiml-research.github.io/ml-flint/",
               "level": "author-claim"
             }
@@ -9748,7 +9837,7 @@
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T18:51:00Z",
       "adoption30d": null,
       "heat": null,
@@ -10193,13 +10282,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.29005",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T15:58:28Z",
       "adoption30d": null,
       "heat": null,
@@ -10371,13 +10460,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28533",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T12:25:51Z",
       "adoption30d": null,
       "heat": null,
@@ -10457,13 +10546,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28031",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T06:46:07Z",
       "adoption30d": null,
       "heat": null,
@@ -10553,13 +10642,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28378",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-20T01:40:02.202356Z"
+        "verifiedAt": "2026-12-20T06:49:28.384583Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
       "firstSeenAt": "2026-12-20",
-      "indexedAt": "2026-12-20T01:40:02.202356Z",
+      "indexedAt": "2026-12-20T06:49:28.384583Z",
       "sourceUpdatedAt": "2026-12-17T10:49:02Z",
       "adoption30d": null,
       "heat": null,
@@ -509885,9 +509974,9 @@
   },
   "automaticAdmission": {
     "policy": "source-evidence-v2",
-    "evaluatedAt": "2026-12-20T01:40:26.904000Z",
+    "evaluatedAt": "2026-12-20T06:49:51.309162Z",
     "publishThreshold": 0.85,
     "promoted": 22,
-    "remainingForAudit": 5569
+    "remainingForAudit": 5570
   }
 }
