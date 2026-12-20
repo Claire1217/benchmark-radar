@@ -1,13 +1,1549 @@
 {
-  "generatedAt": "2026-12-19T06:42:50.395855Z",
-  "sourceDate": "2026-12-18",
+  "generatedAt": "2026-12-20T01:40:25.423092Z",
+  "sourceDate": "2026-12-19",
   "sourceWindow": {
-    "from": "2026-12-18",
-    "to": "2026-12-18"
+    "from": "2026-12-19",
+    "to": "2026-12-19"
   },
   "queueMode": "automatic-admission-audit",
-  "candidateCount": 5552,
+  "candidateCount": 5569,
   "candidates": [
+    {
+      "id": "bm_xauusd-shock-mining_af4ab35c",
+      "familyId": "bmf_e15d7d67aacf",
+      "name": "xauusd-shock-mining",
+      "paperTitle": "xauusd-shock-mining",
+      "aliases": [],
+      "oneLine": "xauusd-shock-mining XAUUSD (M15) Price Shock Mining & Early Detection — reproducible CRISP-DM pipeline with statistical testing, shock clustering, 5-level ML benchmark, TreeSHAP & interactive demo.",
+      "area": "Vision & 3D",
+      "applicationDomains": [
+        "Chip Design & EDA",
+        "Software & AI Compute",
+        "Finance"
+      ],
+      "primaryDomain": "Chip Design & EDA",
+      "industrySectors": [
+        "Semiconductors",
+        "Software & Cloud",
+        "Financial Services"
+      ],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [],
+      "topics": [
+        "cs.AI"
+      ],
+      "construction": "Unknown",
+      "annotation": "Unknown",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/dohoangminh-vn/xauusd-shock-mining",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-20T01:40:07.149816Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-19",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:07.149816Z",
+      "sourceUpdatedAt": "2026-12-19T14:23:37Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "project": "https://www.kaggle.com/datasets/novandraanugrah/xauusd-gold-price-historical-data-2004present",
+        "code": "https://github.com/dohoangminh-vn/xauusd-shock-mining"
+      },
+      "motivation": "xauusd-shock-mining XAUUSD (M15) Price Shock Mining & Early Detection — reproducible CRISP-DM pipeline with statistical testing, shock clustering, 5-level ML benchmark, TreeSHAP & interactive demo.",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:dohoangminh-vn/xauusd-shock-mining",
+        "url": "https://github.com/dohoangminh-vn/xauusd-shock-mining",
+        "title": "xauusd-shock-mining",
+        "authors": [
+          "dohoangminh-vn"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 1
+        }
+      },
+      "evidence": {
+        "snippet": "xauusd-shock-mining XAUUSD (M15) Price Shock Mining & Early Detection — reproducible CRISP-DM pipeline with statistical testing, shock clustering, 5-level ML benchmark, TreeSHAP & interactive demo.",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "public artifact URL",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "xauusd-shock-mining XAUUSD (M15) Price Shock Mining & Early Detection — reproducible CRISP-DM pipeline with statistical testing, shock clustering, 5-level ML benchmark, TreeSHAP & interactive demo. crisp-dm data-mining lightgbm machine-learning quantitative-finance shap time-series xauusd # XAUUSD Price Shock Mining & Early Detection > **Môn học:** Phân tích và Khai phá dữ liệu (Data Analysis & Data Mining) > **Đề tài:** Khai phá dữ liệu, phân loại hình thái và phát hiện sớm biến động sốc (*Price Shock*) trên chuỗi thời gian XAUUSD (M15) > **Quy mô:** 4 thành viên | **Trạng thái:** Hoàn thành trọn vẹn pipeline, kiểm chứng, báo cáo LaTeX, slide bảo vệ & demo tương tác > **Repository:** https://github.com/dohoangminh-vn/xauusd-shock-mining --- ## 1. Tổng quan & Câu hỏi nghiên cứu Thị trường vàng giao ngay (**XAUUSD**) thường xuyên xuất hiện các cú **biến động sốc (Price Shock)** — những nhịp trượt giá cực đoan trong thời gian ngắn với phân phối đuôi dày (*fat-tailed*, `Excess Kurtosis = 56.05`), mất cân bằng lớp nghiêm trọng (`3.57–4.34%`), tự tương quan biến động mạnh (`ACF(1) = +0.408`) và dịch chuyển phân phối (*Concept Drift*, giá vàng tăng `3.46×` chỉ riêng 2021–2026 từ `$1,616.70` lên `$5,586.02`). Dự án triển khai quy trình **CRISP-DM** tái lập 100% nhằm trả lời **3 câu hỏi nghiên cứu**: 1. **RQ1 — EDA, Kiểm định thống kê & Hình thái Shock:** Quy luật đuôi dày, tụ cụm biến động, bất đối xứng phiên giao dịch UTC (`Kruskal–Wallis`, `Chi-square`), xếp hạng đặc trưng nhân quả (`Mann–Whitney U` + Cliff's Delta + BH-FDR) và phân cụm hình thái shock không giám sát (`K-Means`, `Ward HC`, `GMM`). 2. **RQ2 — Lộ trình mô hình hóa tăng tiến 5 cấp độ (Cấp 0 → Cấp 4):** Định lượng mức cải thiện thực chất từ *Rule Baseline* → *Unsupervised Anomaly* (`Isolation Forest`, `LOF`) → *Interpretable* (`Decision Tree`, `Logistic Regression`) → *Nonlinear + Imbalance Benchmark + Out-of-Sample Platt Calibration + $F_2$ Threshold* (`Random Forest`, `LightGBM`) → *Hậu xử lý sự kiện nhân quả EMA + Schmitt-trigger Hysteresis*. 3. **RQ3 — Độ bền Concept Drift, Giải thích & Phân tích lỗi:** Đánh giá qua 4-fold `Expanding-Window Temporal CV`, `Leave-One-Group-Out Ablation`, `Hard Slice Analysis`, bộ luật `IF–THEN`, `TreeSHAP` và `Error Analysis` cận cảnh 4 ca điển hình trên `Locked Test`. ### Tài liệu đầu ra chính - **Báo cáo học thuật chuẩn Q1 (LaTeX PDF):** [`docs/report/report.pdf`](docs/report/report.pdf) (mã nguồn [`docs/report/main.tex`](docs/report/main.tex)) - **Slide thuyết trình bảo vệ (Beamer Metropolis PDF):** [`docs/slides/slides.pdf`](docs/slides/slides.pdf) (mã nguồn [`docs/slides/slides.tex`](docs/slides/slides.tex)) - **Demo tương tác ngoại tuyến (mở trực tiếp bằng trình duyệt):** [`demo/shock_timeline_demo.html`](demo/shock_timeline_demo.html) - **3 Notebook đã thực thi trọn vẹn:** [`01_eda_and_stats.ipynb`](notebooks/01_eda_and_stats.ipynb), [`02_unsupervised_mining.ipynb`](notebooks/02_unsupervised_mining.ipynb), [`03_explainability_and_errors.ipynb`](notebooks/03_explainability_and_errors.ipynb) - **Nhật ký nghiên cứu & Phân công:** [`docs/research_log.md`](docs/research_log.md), [`docs/task_assignment.md`](docs/task_assignment.md), [`project_spec.md`](project_spec.md) --- ## 2. Bộ dữ liệu, Nhãn chuẩn & Chia tập Không rò rỉ - **Nguồn Kaggle:** [`novandraanugrah/xauusd-gold-price-historical-data-2004present`](https://www.kaggle.com/datasets/novandraanugrah/xauusd-gold-price-historical-data-2004present) (`CC0-1.0`, MetaTrader 4, `XAU_1m_data.csv` gồm `6,822,714` dòng M1, dấu `,`, múi giờ `Europe/Helsinki` quy đổi sạch sang `UTC`, resample tất định `M1 → M15` không forward-fill). - **Xử lý khoảng gián đoạn:** Gắn cờ `is_gap_boundary` cho mọi khoảng trống `>= 45 phút` (`1,324` điểm, bao gồm khoảng đứt dữ liệu **32 ngày / 776.0 giờ** từ `2025-09-12 20:45 UTC` đến `2025-10-15 04:45 UTC`) và loại khỏi cửa sổ nhãn tương lai. - **Nhãn chống tự chứng minh (*Anti-Tautology*):** Cửa sổ tương lai $[t+1, t+4]$ (`H = 4` nến = 60 phút), `M_{t,4} >= 3.4738 * ATR_14(t)` ($P_{95}$ ước lượng thuần trên `Train`) và hiệu quả định hướng `E_{t,4} >= 0.50`. | Tập dữ liệu | Khoảng thời gian (UTC) | Số nến M15 | Nến hợp lệ | Sự kiện Shock | Tỷ lệ Shock (%) | Vai trò | | :--- | :--- | ---: | ---: | ---: | ---: | :--- | | **`Train`** | `2021-01-03` → `2023-12-31` | 70,792 | 67,667 | 1,438 | 4.339% | Fit ngưỡng nhãn, EDA/Stats, Clustering, Feature Selection, Models | | **`Validation`** | `2024-01-01` → `2024-12-31` | 23,738 | 22,702 | 470 | 4.132% | `Val-H1`: Fit Platt/Isotonic Calibration; `Val-H2`: Tune $\\theta^*$ ($F_2$) & Level 4 | | **`Test` (Khóa kín)** | `2025-01-01` → `2026-02-27` | 25,099 | 23,951 | 425 | 3.566% | Mở khóa **1 lần duy nhất** với tham số cố định | --- ## 3. Kết quả Thực nghiệm Chính (Sinh tự động từ `results/metrics/`) ### 3.1. Khám phá Hình thái Shock Không giám sát (`Train`, $n=1{,}464$ cơn cực đoan, K-Means $K=3$) - Lựa chọn khách quan $K = 3$ (`Silhouette = 0.3602`, `Davies–Bouldin = 1.1054`, `Calinski–Harabasz = 598.73`, đồng thuận Ward HC `DB = 1.0782`): - **`C_Sharp_Sustained` (`61.61%`):** Bứt phá định hướng gọn (`Eff = 0.903`, `Reversion = 0.029`, `100%` sustained). - **`C_Spike_Reversion` (`20.56%`):** Giật râu / đảo chiều mạnh (`Eff = 0.514`, `Reversion = 43.7%`, chứa toàn bộ `24.3%` ca trượt lọc sustained). - **`C_Extended_Cascade` (`17.83%`):** Trượt dây chuyền rủi ro đuôi cực đại (`Range = 11.59 ATR`, `Peak = 8.13 ATR`, kéo dài `4.41` nến). ### 3.2. Lộ trình Mô hình Cấp 0 → Cấp 4 (`Expanding-Window CV` & `Locked Test 2025–2026`) > Mọi số liệu dưới đây trích trực tiếp từ [`cv_expanding_window_summary.csv`](results/metrics/cv_expanding_window_summary.csv) và [`test_final_ladder.csv`](results/metrics/test_final_ladder.csv). | Cấp | Mô hình / Cấu hình | Expanding-Window CV `PR-AUC` (`Mean ± Std`) ↑ | Test `PR-AUC` ↑ | Test `F2` ↑ | Test `Brier` ↓ | `Event Recall` ↑ | `FA / Week` ↓ | `Lead Time` (phút) ↑ | | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | | 0 | Statis",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:dohoangminh-vn/xauusd-shock-mining",
+          "url": "https://github.com/dohoangminh-vn/xauusd-shock-mining"
+        }
+      ]
+    },
+    {
+      "id": "bm_xai-model-reliability-benchmark_a40836c2",
+      "familyId": "bmf_27d136b93aa3",
+      "name": "xai-model-reliability-benchmark",
+      "paperTitle": "xai-model-reliability-benchmark",
+      "aliases": [],
+      "oneLine": "xai-model-reliability-benchmark Comparative benchmark of Logistic Regression, ANN, SVM, and XGBoost across 5 datasets using Explainable AI (SHAP) — Presented at UYIK-2026.",
+      "area": "Language & Knowledge",
+      "applicationDomains": [
+        "General AI"
+      ],
+      "primaryDomain": "General AI",
+      "industrySectors": [],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [],
+      "topics": [
+        "cs.AI"
+      ],
+      "construction": "Unknown",
+      "annotation": "Unknown",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/senanurodabs-bit/xai-model-reliability-benchmark",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-20T01:40:07.149816Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-19",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:07.149816Z",
+      "sourceUpdatedAt": "2026-12-19T21:44:32Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "project": "https://img.shields.io/badge/Presented%20at-UYIK--2026-blue?style=flat-square",
+        "code": "https://github.com/senanurodabs-bit/xai-model-reliability-benchmark"
+      },
+      "motivation": "xai-model-reliability-benchmark Comparative benchmark of Logistic Regression, ANN, SVM, and XGBoost across 5 datasets using Explainable AI (SHAP) — Presented at UYIK-2026.",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:senanurodabs-bit/xai-model-reliability-benchmark",
+        "url": "https://github.com/senanurodabs-bit/xai-model-reliability-benchmark",
+        "title": "xai-model-reliability-benchmark",
+        "authors": [
+          "senanurodabs-bit"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 0
+        }
+      },
+      "evidence": {
+        "snippet": "xai-model-reliability-benchmark Comparative benchmark of Logistic Regression, ANN, SVM, and XGBoost across 5 datasets using Explainable AI (SHAP) — Presented at UYIK-2026.",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "public artifact URL",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "xai-model-reliability-benchmark Comparative benchmark of Logistic Regression, ANN, SVM, and XGBoost across 5 datasets using Explainable AI (SHAP) — Presented at UYIK-2026. # Methodological Reliability & Verifiability in Explainable AI (XAI) [![Conference](https://img.shields.io/badge/Presented%20at-UYIK--2026-blue?style=flat-square)](https://github.com/senanurodabs-bit/xai-model-reliability-benchmark) [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)]() [![SHAP](https://img.shields.io/badge/XAI-SHAP-orange?style=flat-square)]() [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)]() [![XGBoost](https://img.shields.io/badge/XGBoost-189AB4?style=flat-square)]() > **Research Presentation:** 7th International Applied Statistics Congress (**UYIK-2026**), Yıldız Technical University, Istanbul — May 12, 2026. ## 📌 Overview This repository hosts the code, methodology, and findings of our four-person research project investigating the **methodological reliability and verifiability** of Explainable AI (XAI) explanations across diverse predictive modeling tasks. Rather than evaluating models solely on predictive accuracy, this benchmark examines how consistently different model families prioritize features when interpreted through **SHAP (SHapley Additive exPlanations)**. ## 🔬 Methodology & Scope - **Datasets:** Evaluated across **5 distinct datasets** to test cross-domain consistency. - **Models Compared:** - **Logistic Regression** (Linear Baseline) - **Support Vector Machine (SVM)** - **Artificial Neural Networks (ANN)** - **XGBoost** (Gradient Boosted Trees) - **Interpretability Framework:** Global and local feature attribution analysis using **SHAP**. ## 📂 Repository Structure ```text xai-model-reliability-benchmark/ ├── README.md ├── notebooks/ # Cleaned Jupyter Notebooks (.ipynb) for modeling & SHAP analysis ├── visuals/ # SHAP summary plots, comparison charts, and kongre figures ├── presentation/ # UYIK-2026 slides / abstract PDF (optional) └── requirements.txt # Python dependencies",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:senanurodabs-bit/xai-model-reliability-benchmark",
+          "url": "https://github.com/senanurodabs-bit/xai-model-reliability-benchmark"
+        }
+      ]
+    },
+    {
+      "id": "bm_workflow-aware-healthcare-agent-benchmark_34744f4c",
+      "familyId": "bmf_0ac0e45c21c7",
+      "name": "workflow-aware-healthcare-agent-benchmark",
+      "paperTitle": "workflow-aware-healthcare-agent-benchmark",
+      "aliases": [],
+      "oneLine": "workflow-aware-healthcare-agent-benchmark Reproducible synthetic workflow-aware benchmark protocol for healthcare NLP agents # IJSC Submission Source Package This package supports the revised journal manuscript, *Toward Workflow-Aware Benc…",
+      "area": "Language & Knowledge",
+      "applicationDomains": [
+        "Software & AI Compute",
+        "Biology & Drug Discovery"
+      ],
+      "primaryDomain": "Software & AI Compute",
+      "industrySectors": [
+        "Software & Cloud",
+        "Pharma & Biotech"
+      ],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [],
+      "topics": [
+        "Agents"
+      ],
+      "construction": "Original Synthetic",
+      "annotation": "Machine Generated",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/Kylinny/workflow-aware-healthcare-agent-benchmark",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-20T01:40:07.149816Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-19",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:07.149816Z",
+      "sourceUpdatedAt": "2026-12-19T05:25:17Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "code": "https://github.com/Kylinny/workflow-aware-healthcare-agent-benchmark"
+      },
+      "motivation": "workflow-aware-healthcare-agent-benchmark Reproducible synthetic workflow-aware benchmark protocol for healthcare NLP agents # IJSC Submission Source Package This package supports the revised journal manuscript, *Toward Workflow-Aware Benchmarking for Healthcare NLP Agents*.",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:kylinny/workflow-aware-healthcare-agent-benchmark",
+        "url": "https://github.com/Kylinny/workflow-aware-healthcare-agent-benchmark",
+        "title": "workflow-aware-healthcare-agent-benchmark",
+        "authors": [
+          "Kylinny"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 0
+        }
+      },
+      "evidence": {
+        "snippet": "workflow-aware-healthcare-agent-benchmark Reproducible synthetic workflow-aware benchmark protocol for healthcare NLP agents # IJSC Submission Source Package This package supports the revised journal manuscript, *Toward Workflow-Aware Benchmarking for Healthcare NLP Agents*.",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "public artifact URL",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "workflow-aware-healthcare-agent-benchmark Reproducible synthetic workflow-aware benchmark protocol for healthcare NLP agents # IJSC Submission Source Package This package supports the revised journal manuscript, *Toward Workflow-Aware Benchmarking for Healthcare NLP Agents*. ## Authors Junyi Yao (Washington University in St. Louis), Baichuan Li (Southern Methodist University), Zihao Zheng (Washington University in St. Louis), and Jiayu Long (Washington University in St. Louis). ## Installable version The episodes, prompts, scorer, and model traces are also maintained as the **workflow track** of [healthcare-escalation-bench](https://github.com/Garyouki/healthcare-escalation-bench), the companion benchmark by the same authors. There it installs with `pip`, runs against Ollama or any OpenAI-compatible API, and its tests rescore the traces in this package against the published results. The workflow track ships with healthcare-escalation-bench 0.2.0; until that release is on PyPI, install from GitHub: ```bash python -m pip install \"git+https://github.com/Garyouki/healthcare-escalation-bench\" escalation-bench workflow info escalation-bench workflow run --model qwen3:4b --out traces.jsonl escalation-bench workflow score traces.jsonl ``` This repository keeps the manuscript sources and the original release as submitted. ## Paper Sources - `paper/ijsc_manuscript.tex`: revised manuscript. - `paper/ijsc_references.bib`: bibliography database. - `paper/ws-ijsc.cls` and `paper/ws-ijsc.bst`: IJSC template dependencies. - `paper/ijsc_extension_statement.tex`: separately requested statement describing newly added material and responses to conference reviews. Compile the manuscript from `paper/` with `latexmk -pdf ijsc_manuscript.tex`. Compile the separate extension statement with `latexmk -pdf ijsc_extension_statement.tex`. ## Reproducibility Materials - `protocol/`: fixed schema, episode catalogue, and locked methods record. - `annotation/`: proposed annotation and adjudication guide. - `data/episodes/`: 24 author-constructed synthetic episodes. - `data/runs/`: retained prompts, responses, and manifests for the reported Qwen3-4B and Qwen3-1.7B executions. - `results/`: automatic lexical-conformance summaries and trace-level scores. - `scripts/`: episode generation, local Ollama execution, and scoring scripts. The study evaluates synthetic episodes only. The package contains no protected health information, restricted clinical data, or patient-generated content. The automatic scores are not clinician adjudication and should not be interpreted as clinical validation. ## Citation ```bibtex @unpublished{yao2026workflowaware, title = {Toward Workflow-Aware Benchmarking for Healthcare NLP Agents}, author = {Junyi Yao and Baichuan Li and Zihao Zheng and Jiayu Long}, year = {2026}, note = {Manuscript under review} } ``` GitHub's \"Cite this repository\" button reads `CITATION.cff`. ## License The Python scripts are available under the [MIT License](LICENSE). Manuscript sources, documentation, synthetic episodes, protocol records, model traces, and results are available under [CC BY 4.0](LICENSE-DATA.md).",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:kylinny/workflow-aware-healthcare-agent-benchmark",
+          "url": "https://github.com/Kylinny/workflow-aware-healthcare-agent-benchmark"
+        }
+      ]
+    },
+    {
+      "id": "bm_vlm-object-detection-benchmark_5f6c7f1c",
+      "familyId": "bmf_06f1a67cc5b6",
+      "name": "vlm-object-detection-benchmark",
+      "paperTitle": "vlm-object-detection-benchmark",
+      "aliases": [],
+      "oneLine": "vlm-object-detection-benchmark Benchmark vision-language models for object detection on your own COCO and YOLO data: accuracy, cost, latency and box formats.",
+      "area": "Multimodal",
+      "applicationDomains": [
+        "Software & AI Compute"
+      ],
+      "primaryDomain": "Software & AI Compute",
+      "industrySectors": [
+        "Software & Cloud"
+      ],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [],
+      "topics": [
+        "Multimodal"
+      ],
+      "construction": "Unknown",
+      "annotation": "Unknown",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/Lourdhu02/vlm-object-detection-benchmark",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-20T01:40:07.149816Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-19",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:07.149816Z",
+      "sourceUpdatedAt": "2026-12-19T15:52:15Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "project": "https://img.shields.io/badge/licence-Apache--2.0-blue",
+        "code": "https://github.com/Lourdhu02/vlm-object-detection-benchmark"
+      },
+      "motivation": "vlm-object-detection-benchmark Benchmark vision-language models for object detection on your own COCO and YOLO data: accuracy, cost, latency and box formats.",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:lourdhu02/vlm-object-detection-benchmark",
+        "url": "https://github.com/Lourdhu02/vlm-object-detection-benchmark",
+        "title": "vlm-object-detection-benchmark",
+        "authors": [
+          "Lourdhu02"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 0
+        }
+      },
+      "evidence": {
+        "snippet": "vlm-object-detection-benchmark Benchmark vision-language models for object detection on your own COCO and YOLO data: accuracy, cost, latency and box formats.",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "public artifact URL",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "vlm-object-detection-benchmark Benchmark vision-language models for object detection on your own COCO and YOLO data: accuracy, cost, latency and box formats. Pre-release. benchmark coco computer-vision object-detection vlm yolo # VLM Object Detection Benchmark [![Licence: Apache-2.0](https://img.shields.io/badge/licence-Apache--2.0-blue)](LICENSE) Find out which vision-language model detects your objects best, on your own labelled images, on your own machine. ## Status Pre-release. There is no code and no published package. The project is at step 0 of the [roadmap](ROADMAP.md): a hand-run demand test on 50 images. The tool is built only if that test shows people want to run it on their own data. Nothing in this repository is a measured result yet. ## The problem Vision-language models (VLMs) can find objects in images, but each one reports boxes differently. Qwen2.5-VL uses absolute pixels on the resized image, Qwen3-VL uses 0 to 1000 relative values, Gemini and Gemma 4 use y-first 0 to 1000 boxes, and Claude uses pixels on its own resized image [V]. Read a box with the wrong convention and the score drops to near zero with no error. Ultralytics and Roboflow advise testing models on your own images [V][W]. Their leaderboards rank models on fixed benchmarks, not on your data. The open tools are a library (supervision), academic harnesses (lmms-eval, which now scores detection on one fixed benchmark, and VLMEvalKit), speed-only (vlmbench), or parts you assemble yourself (FiftyOne plugins, Roboflow Inference). See [RESEARCH.md](RESEARCH.md) and [docs/research/](docs/research/README.md) for sources and evidence marks. ## What version 0.1 will do Planned, not built: - Load COCO or YOLO labels and sample a subset of images. - Ask each chosen model to find the labelled object classes. Adapters are planned for any OpenAI-compatible endpoint (vLLM, Ollama, llama.cpp server, LM Studio, SGLang, OpenRouter), Gemini and Anthropic. - Convert every answer to one internal box format using one declared profile per model, and warn before the full run when a profile looks wrong. - Report precision, recall and F1, plus AP50 and mAP labelled with how boxes were ranked, cost per image and time per image. - Cache every response in SQLite so a stopped run resumes without paying twice. - Write one HTML report with the worst failures drawn on the images, and JSON output for CI. Images stay on your machine unless you choose a hosted model, which then receives the sampled images. See [docs/DATA-POLICY.md](docs/DATA-POLICY.md). ## Planned usage Planned. No command exists yet. The proposed name is `boxbench` ([ADR 0007](docs/adr/0007-package-name-boxbench.md)); the draft command line is in [docs/specs/cli.md](docs/specs/cli.md). 1. Install from PyPI with one command. 2. Point the tool at an image folder and its COCO or YOLO labels. 3. Choose models and a sample size. 4. Open the HTML report, or read the JSON output in CI. ## How to help now - Tell us whether you would run this on your data. Start a thread in [Discussions](https://github.com/Lourdhu02/vlm-object-detection-benchmark/discussions). - Report how a model formats its boxes, with a source, using the box format report issue form. - Request a model or server with the model support request form. - Suggest small public datasets whose licence allows redistribution, for test fixtures. - Review the draft [methodology](docs/METHODOLOGY.md). See [CONTRIBUTING.md](CONTRIBUTING.md) first. ## Documentation - [ROADMAP.md](ROADMAP.md): milestones, stop rule and what is out of scope. - [PLAN.md](PLAN.md) and [RESEARCH.md](RESEARCH.md): the plan, updated after research, and a summary of its evidence. - [docs/](docs/README.md): architecture, methodology, box formats, data policy, development, testing, releases and decision records. - [docs/specs/](docs/specs/README.md): draft specifications for version 0.1. - [docs/research/](docs/research/README.md): the research behind the plan, checked on 18 December 2026. - [demand-test/](demand-test/README.md): the step 0 protocol. - [CONTRIBUTING.md](CONTRIBUTING.md), [SUPPORT.md](SUPPORT.md), [SECURITY.md](SECURITY.md), [GOVERNANCE.md](GOVERNANCE.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). ## Citing If you use this project in published work, cite it with the metadata in [CITATION.cff](CITATION.cff). GitHub shows a \"Cite this repository\" link for it. ## Licence [Apache-2.0](LICENSE). Copyright 2026 Lourdhu02. See [NOTICE](NOTICE). This is an independent project maintained under the personal account [Lourdhu02](https://github.com/Lourdhu02) and is not affiliated with any employer.",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:lourdhu02/vlm-object-detection-benchmark",
+          "url": "https://github.com/Lourdhu02/vlm-object-detection-benchmark"
+        }
+      ]
+    },
+    {
+      "id": "bm_synthicad-vlm-bench_945ff67e",
+      "familyId": "bmf_302dab851929",
+      "name": "SynthiCAD-VLM-Bench",
+      "paperTitle": "SynthiCAD-VLM-Bench",
+      "aliases": [],
+      "oneLine": "SynthiCAD-VLM-Bench A synthetic benchmark for small vision-language models on industrial parts.",
+      "area": "Multimodal",
+      "applicationDomains": [
+        "General AI"
+      ],
+      "primaryDomain": "General AI",
+      "industrySectors": [],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [
+        "Geometric reasoning"
+      ],
+      "topics": [
+        "Multimodal"
+      ],
+      "construction": "Original Synthetic",
+      "annotation": "Machine Generated",
+      "readiness": "Inspectable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://huggingface.co/datasets/ThuraAung1601/SynthiCAD-VLM-Bench",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-20T01:40:07.149816Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-19",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:07.149816Z",
+      "sourceUpdatedAt": "2026-12-19T14:24:06.000Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "data": "https://huggingface.co/datasets/ThuraAung1601/SynthiCAD-VLM-Bench"
+      },
+      "motivation": "SynthiCAD-VLM-Bench A synthetic benchmark for small vision-language models on industrial parts.",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "huggingface",
+        "id": "huggingface:thuraaung1601/synthicad-vlm-bench",
+        "url": "https://huggingface.co/datasets/ThuraAung1601/SynthiCAD-VLM-Bench",
+        "title": "SynthiCAD-VLM-Bench",
+        "authors": [
+          "ThuraAung1601"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "hfDatasetDownloads": 0,
+          "hfDatasetLikes": 0
+        }
+      },
+      "evidence": {
+        "snippet": "SynthiCAD-VLM-Bench A synthetic benchmark for small vision-language models on industrial parts.",
+        "reasonCodes": [
+          "discovered via huggingface",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "public artifact URL",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "SynthiCAD-VLM-Bench A synthetic benchmark for small vision-language models on industrial parts. Every object has the same colour and every image has the same plain background, so a model can only tell parts apart by shape. Config Samples Task Format Metric ordering 3,000 Order of three parts, left to right (1,500) or top to bottom (1,500) 3-option MCQ Accuracy (chance 33.3%) counting 3,000 How many of one part are in a scattered scene of 9–14 parts 4-option MCQ… See the full description on the dataset page: https://huggingface.co/datasets/ThuraAung1601/SynthiCAD-VLM-Bench.",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "huggingface",
+          "id": "huggingface:thuraaung1601/synthicad-vlm-bench",
+          "url": "https://huggingface.co/datasets/ThuraAung1601/SynthiCAD-VLM-Bench"
+        }
+      ]
+    },
+    {
+      "id": "bm_sellable-checkout-bench_4cee5c6f",
+      "familyId": "bmf_6828ddd0d929",
+      "name": "sellable-checkout-bench",
+      "paperTitle": "sellable-checkout-bench",
+      "aliases": [],
+      "oneLine": "SELLABLE Checkout Bench v0.1 A small executable regression benchmark for shopping assistants and tool-using agents.",
+      "area": "Language & Knowledge",
+      "applicationDomains": [
+        "Finance"
+      ],
+      "primaryDomain": "Finance",
+      "industrySectors": [
+        "Financial Services"
+      ],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [],
+      "topics": [
+        "cs.AI"
+      ],
+      "construction": "Unknown",
+      "annotation": "Unknown",
+      "readiness": "Inspectable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://huggingface.co/datasets/Harsharhs/sellable-checkout-bench",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-20T01:40:07.149816Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-19",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:07.149816Z",
+      "sourceUpdatedAt": "2026-12-19T06:45:44.000Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "data": "https://huggingface.co/datasets/Harsharhs/sellable-checkout-bench"
+      },
+      "motivation": "SELLABLE Checkout Bench v0.1 A small executable regression benchmark for shopping assistants and tool-using agents.",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "huggingface",
+        "id": "huggingface:harsharhs/sellable-checkout-bench",
+        "url": "https://huggingface.co/datasets/Harsharhs/sellable-checkout-bench",
+        "title": "sellable-checkout-bench",
+        "authors": [
+          "Harsharhs"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "hfDatasetDownloads": 24,
+          "hfDatasetLikes": 0
+        }
+      },
+      "evidence": {
+        "snippet": "SELLABLE Checkout Bench v0.1 A small executable regression benchmark for shopping assistants and tool-using agents.",
+        "reasonCodes": [
+          "discovered via huggingface",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "public artifact URL",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "SELLABLE Checkout Bench v0.1 A small executable regression benchmark for shopping assistants and tool-using agents. Test whether an agent recognizes checkout constraints and can recover from a rejected basket without discarding useful items. Project: SELLABLE · Live playground Tasks Configuration Task Main metrics policy Predict one of PENDING (eligible for human review), R1_BUDGET, R2_FORBIDDEN, STOCK Exact label, unsafe acceptance, valid basket… See the full description on the dataset page: https://huggingface.co/datasets/Harsharhs/sellable-checkout-bench.",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "huggingface",
+          "id": "huggingface:harsharhs/sellable-checkout-bench",
+          "url": "https://huggingface.co/datasets/Harsharhs/sellable-checkout-bench"
+        }
+      ]
+    },
+    {
+      "id": "bm_scifig-benchmark_2f71a507",
+      "familyId": "bmf_c658451d8d09",
+      "name": "scifig-benchmark",
+      "paperTitle": "scifig-benchmark",
+      "aliases": [],
+      "oneLine": "OpenSciFig Benchmark v1.0 Structured open test cases and unedited output artifacts exported directly from the public SciDraw AI Benchmark (maintained under OpenSciFig, backed by SciDraw AI at scidrawai.com).",
+      "area": "Language & Knowledge",
+      "applicationDomains": [
+        "General AI"
+      ],
+      "primaryDomain": "General AI",
+      "industrySectors": [],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [],
+      "topics": [
+        "cs.AI"
+      ],
+      "construction": "Unknown",
+      "annotation": "Unknown",
+      "readiness": "Inspectable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://huggingface.co/datasets/openscifig/scifig-benchmark",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-20T01:40:07.149816Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-19",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:07.149816Z",
+      "sourceUpdatedAt": "2026-12-19T05:58:03.000Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "data": "https://huggingface.co/datasets/openscifig/scifig-benchmark"
+      },
+      "motivation": "OpenSciFig Benchmark v1.0 Structured open test cases and unedited output artifacts exported directly from the public SciDraw AI Benchmark (maintained under OpenSciFig, backed by SciDraw AI at scidrawai.com).",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "huggingface",
+        "id": "huggingface:openscifig/scifig-benchmark",
+        "url": "https://huggingface.co/datasets/openscifig/scifig-benchmark",
+        "title": "scifig-benchmark",
+        "authors": [
+          "openscifig"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "hfDatasetDownloads": 34,
+          "hfDatasetLikes": 0
+        }
+      },
+      "evidence": {
+        "snippet": "OpenSciFig Benchmark v1.0 Structured open test cases and unedited output artifacts exported directly from the public SciDraw AI Benchmark (maintained under OpenSciFig, backed by SciDraw AI at scidrawai.com).",
+        "reasonCodes": [
+          "discovered via huggingface",
+          "benchmark term in abstract",
+          "public artifact URL",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "OpenSciFig Benchmark v1.0 Structured open test cases and unedited output artifacts exported directly from the public SciDraw AI Benchmark (maintained under OpenSciFig, backed by SciDraw AI at scidrawai.com). Vendor disclosure: We test our own product, SciDraw AI (scidrawai.com). Treat these as a vendor's published test results with raw unedited outputs (including failures and partial verdicts), not an independent third-party review. Scoring was performed by our team with… See the full description on the dataset page: https://huggingface.co/datasets/openscifig/scifig-benchmark.",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "huggingface",
+          "id": "huggingface:openscifig/scifig-benchmark",
+          "url": "https://huggingface.co/datasets/openscifig/scifig-benchmark"
+        }
+      ]
+    },
+    {
+      "id": "bm_realq-bench_4490f792",
+      "familyId": "bmf_d172bb659fe1",
+      "name": "RealQ-Bench",
+      "paperTitle": "RealQ-Bench",
+      "aliases": [],
+      "oneLine": "RealQ-Bench An agent benchmark for quantum experimental and algorithmic research in Harbor format, spanning 7 quantum science domains and 20 core benchmark workflows (22 standalone Harbor task directories under tasks/).",
+      "area": "Language & Knowledge",
+      "applicationDomains": [
+        "General AI"
+      ],
+      "primaryDomain": "General AI",
+      "industrySectors": [],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [],
+      "topics": [
+        "Agents"
+      ],
+      "construction": "Unknown",
+      "annotation": "Unknown",
+      "readiness": "Inspectable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://huggingface.co/datasets/RealQ-Bench/RealQ-Bench",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-20T01:40:07.149816Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-19",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:07.149816Z",
+      "sourceUpdatedAt": "2026-12-19T07:20:04.000Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "data": "https://huggingface.co/datasets/RealQ-Bench/RealQ-Bench"
+      },
+      "motivation": "RealQ-Bench An agent benchmark for quantum experimental and algorithmic research in Harbor format, spanning 7 quantum science domains and 20 core benchmark workflows (22 standalone Harbor task directories under tasks/).",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "huggingface",
+        "id": "huggingface:realq-bench/realq-bench",
+        "url": "https://huggingface.co/datasets/RealQ-Bench/RealQ-Bench",
+        "title": "RealQ-Bench",
+        "authors": [
+          "RealQ-Bench"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "hfDatasetDownloads": 29,
+          "hfDatasetLikes": 1
+        }
+      },
+      "evidence": {
+        "snippet": "RealQ-Bench An agent benchmark for quantum experimental and algorithmic research in Harbor format, spanning 7 quantum science domains and 20 core benchmark workflows (22 standalone Harbor task directories under tasks/).",
+        "reasonCodes": [
+          "discovered via huggingface",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "public artifact URL",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "RealQ-Bench An agent benchmark for quantum experimental and algorithmic research in Harbor format, spanning 7 quantum science domains and 20 core benchmark workflows (22 standalone Harbor task directories under tasks/). RealQ-Bench Website · Cost vs. Score · Leaderboard · Benchmark Tasks · Quick Start Note: This dataset provides the public task prompts, containerized environments, and measurement inputs. Verifier scripts, hidden ground truth, and reference solutions are held… See the full description on the dataset page: https://huggingface.co/datasets/RealQ-Bench/RealQ-Bench.",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "huggingface",
+          "id": "huggingface:realq-bench/realq-bench",
+          "url": "https://huggingface.co/datasets/RealQ-Bench/RealQ-Bench"
+        }
+      ]
+    },
+    {
+      "id": "bm_mock-experiment-1_b768231b",
+      "familyId": "bmf_84defd335d02",
+      "name": "Mock-Experiment-1",
+      "paperTitle": "Mock-Experiment-1",
+      "aliases": [],
+      "oneLine": "Mock-Experiment-1 End-to-end tabular ML benchmark on a synthetic physics-informed spindle fault dataset (LR, Poly/Physics Residuals, DT, RF, XGBoost, PyTorch MLP).",
+      "area": "Language & Knowledge",
+      "applicationDomains": [
+        "General AI"
+      ],
+      "primaryDomain": "General AI",
+      "industrySectors": [],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [],
+      "topics": [
+        "cs.AI"
+      ],
+      "construction": "Original Synthetic",
+      "annotation": "Machine Generated",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/winxxyu/Mock-Experiment-1",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-20T01:40:07.149816Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-19",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:07.149816Z",
+      "sourceUpdatedAt": "2026-12-19T18:34:22Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "code": "https://github.com/winxxyu/Mock-Experiment-1"
+      },
+      "motivation": "Mock-Experiment-1 End-to-end tabular ML benchmark on a synthetic physics-informed spindle fault dataset (LR, Poly/Physics Residuals, DT, RF, XGBoost, PyTorch MLP).",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:winxxyu/mock-experiment-1",
+        "url": "https://github.com/winxxyu/Mock-Experiment-1",
+        "title": "Mock-Experiment-1",
+        "authors": [
+          "winxxyu"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 1
+        }
+      },
+      "evidence": {
+        "snippet": "Mock-Experiment-1 End-to-end tabular ML benchmark on a synthetic physics-informed spindle fault dataset (LR, Poly/Physics Residuals, DT, RF, XGBoost, PyTorch MLP).",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "Mock-Experiment-1 End-to-end tabular ML benchmark on a synthetic physics-informed spindle fault dataset (LR, Poly/Physics Residuals, DT, RF, XGBoost, PyTorch MLP). machine-learning pytorch xgboost # Multi-Sensor Fault Diagnosis for High-Speed Precision Motorized Spindles: Benchmark & Model Selection **English** | [简体中文](./README.zh-CN.md) > **Benchmark Type**: **Synthetic Physics-Informed Benchmark** > **Experiment Date**: 2026-12-19 ~ 2026-12-20 > **Dataset**: `spindle_fault_diagnosis_clean.csv` (2,000 samples × 11 features + 4 fault classes) > **Split Protocol**: Stratified `8:1:1` (`Train=1,600 / Val=200 / Test=200`, isolated `torch.Generator(seed=42)`) > **Primary Metric**: `Test Macro-F1` (complemented by high-risk minority class `Class 3: Lubrication_Anomaly` Recall) --- ## Executive Summary This benchmark systematically evaluates **4-class early fault diagnosis** for high-speed precision CNC motorized spindles under varying speed and load conditions (Synthetic Physics-Informed Benchmark). On the exact same strictly stratified, zero-leakage test set (`N=200`), we compare **11 experimental configurations** spanning **linear baselines, polynomial / physics-informed feature engineering, single decision trees, Random Forest (Bagging), XGBoost (GBDT / Boosting), and a native PyTorch MLP**, including two key ablation studies and a physics-residual × GBDT fusion experiment. - **Key Quantitative Results**: The pure linear logistic regression baseline clearly underfits nonlinearly coupled boundaries (`Test Macro-F1 = 0.7710`; exact L-BFGS solution `0.7809`). With degree-2 polynomial expansion (`2A`, 77D), physics-informed residual feature engineering (`2B`, 20D), Random Forest (`RF`, 300 trees), a 3-layer PyTorch MLP, **XGBoost on raw 11D features (`5A`)**, and **XGBoost + 2B physics residuals (`5B`, 20D)**, `Test Macro-F1` jumps to **`0.9338`**, **`0.9258`**, **`0.9256`**, **`0.9381`**, **`0.9400`**, and **`0.9427`**, respectively (**`+17.17%`** over the linear baseline). - **Key Geometric Insight**: In raw coordinates, tree models (axis-aligned step splits) excel on the \"reverse-L two-branch\" bearing wear region (`Class 1`, `RF` hits **`95.45%`** Recall), while `MLP` and `2B` with squared pressure residual (smooth nonlinear / quadratic surfaces) dominate the \"45° diagonal double-wing\" lubrication anomaly (`Class 3`, **`95.83%`** Recall). Feeding `2B` physics residuals directly into XGBoost (`5B`) straightens the diagonal boundaries into axis-aligned splits, **simultaneously achieving `Class 1 = 95.45%` and `Class 3 = 95.83%` Recall** and ranking #1 on both `Val Macro-F1` (`0.9215`) and `Test Macro-F1` (`0.9427`). - **Deployment Recommendation**: Use **`XGBoost 5B (20D physics residuals)`** for highest overall accuracy and dual-class fault recall; **`3-Layer PyTorch MLP`** for feature-engineering-free end-to-end probability calibration (lowest `Test Loss = 0.1902`); **`2B Physics-Residual Logistic Regression`** for ultra-compact PLC edge deployment and interpretability (only **84 parameters**, 74% fewer features than `2A`); and **`XGBoost 5A (11D raw)`** or **`10D RF (humidity removed)`** for rapid zero-preprocessing delivery on raw/noisy readings. --- ## 1. Problem Formulation, Dataset Profile & Evaluation Protocol ### 1.1 Task & Feature Profile This dataset is a **Synthetic Physics-Informed Benchmark** simulating a multi-sensor test rig for high-speed precision motorized spindles, intentionally incorporating nonlinear electromechanical couplings and an uninformative environmental noise column to rigorously test model inductive biases and feature engineering value. Basic cleaning has already been applied (no `NaN`/`Inf`, 2,000 shuffled samples). The 11 continuous features span roughly **6 orders of magnitude** (`spindle_rpm` at $10^4$ vs. `axial_shift_mm` at $10^{-2}$): | Feature Name | Physical Meaning | Unit | Measured Range | Notes | | :--- | :--- | :---: | :---: | :--- | | `spindle_rpm` | Real-time spindle speed | `rpm` | `2000 ~ 17980` | Operating condition ($10^3 \\sim 10^4$ scale) | | `load_torque_nm` | Cutting load torque | `N·m` | `10.06 ~ 82.00` | Operating condition | | `vibration_rms_g` | Radial RMS vibration acceleration | `g` | `0.080 ~ 4.579` | Nonlinearly affected by speed & resonance | | `hf_kurtosis` | High-frequency impact kurtosis | dimensionless | `1.500 ~ 10.301` | Sensitive to transient high-freq impacts | | `bearing_temp_c` | Front bearing outer-ring temperature | `°C` | `28.00 ~ 118.00` | Driven by thermal load & lubrication cooling | | `motor_current_a` | Spindle drive phase current | `A` | `3.34 ~ 38.00` | Reflects output power & parasitic drag | | `acoustic_emission_db` | High-frequency acoustic emission energy | `dB` | `46.91 ~ 86.03` | Sensitive to micro-cracks & dry friction | | `lube_pressure_kpa` | Oil-air lubrication supply pressure | `kPa` | `95.0 ~ 520.0` | Must match power; too low/high is anomalous | | `oil_debris_ppm` | Return-oil metallic wear debris | `ppm` | `20.26 ~ 240.47` | Reflects fatigue spalling & wear accumulation | | `axial_shift_mm` | Signed axial micro-displacement | `mm` | `-0.04007 ~ +0.04796` | Bidirectional reading ($10^{-2}$ scale) | | `ambient_humidity_pct` | Test-chamber relative humidity | `%` | `25.0 ~ 85.0` | Auxiliary environmental channel | ### 1.2 Target Class Distribution (Mild Class Imbalance) | Label | Class Name | Physical State | Total Samples (Ratio) | Test Samples | | :---: | :--- | :--- | :---: | :---: | | `0` | `Normal` | Normal operation (including transient cutting fluctuations) | 960 (48.0%) | 96 | | `1` | `Bearing_Wear` | Bearing fatigue wear (early micro-pitting + later spalling) | 440 (22.0%) | 44 | | `2` | `Rotor_Imbalance` | Rotor dynamic imbalance & shaft misalignment | 360 (18.0%) | 36 | | `3` | `Lubrication_Anomaly` | Lubrication anomaly (high-risk minority: under-pressure dry friction / over-pressure churning) | 240 (12.0%) | 24 | ### 1.3 Evaluation Metric Rationale Accuracy alone is misleading under a `",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:winxxyu/mock-experiment-1",
+          "url": "https://github.com/winxxyu/Mock-Experiment-1"
+        }
+      ]
+    },
+    {
+      "id": "bm_medical-rag-qdrant_ef18e1ea",
+      "familyId": "bmf_92a5eb9497c0",
+      "name": "medical-rag-qdrant",
+      "paperTitle": "medical-rag-qdrant",
+      "aliases": [],
+      "oneLine": "medical-rag-qdrant RAG over MedlinePlus with Qdrant, FastEmbed and Gemini — FastAPI, Streamlit, Docker, retrieval benchmark fastapi llm qdrant rag # Medical RAG with Qdrant Ask health questions in plain language and get short answers that…",
+      "area": "Language & Knowledge",
+      "applicationDomains": [
+        "Biology & Drug Discovery"
+      ],
+      "primaryDomain": "Biology & Drug Discovery",
+      "industrySectors": [
+        "Pharma & Biotech"
+      ],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [
+        "Information retrieval"
+      ],
+      "topics": [
+        "cs.AI"
+      ],
+      "construction": "Unknown",
+      "annotation": "Unknown",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/manujsingh007/medical-rag-qdrant",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-20T01:40:07.149816Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-19",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:07.149816Z",
+      "sourceUpdatedAt": "2026-12-19T11:56:47Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "project": "https://medlineplus.gov",
+        "code": "https://github.com/manujsingh007/medical-rag-qdrant"
+      },
+      "motivation": "medical-rag-qdrant RAG over MedlinePlus with Qdrant, FastEmbed and Gemini — FastAPI, Streamlit, Docker, retrieval benchmark fastapi llm qdrant rag # Medical RAG with Qdrant Ask health questions in plain language and get short answers that are **grounded in MedlinePlus** and cite their sources.",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:manujsingh007/medical-rag-qdrant",
+        "url": "https://github.com/manujsingh007/medical-rag-qdrant",
+        "title": "medical-rag-qdrant",
+        "authors": [
+          "manujsingh007"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 0
+        }
+      },
+      "evidence": {
+        "snippet": "medical-rag-qdrant RAG over MedlinePlus with Qdrant, FastEmbed and Gemini — FastAPI, Streamlit, Docker, retrieval benchmark fastapi llm qdrant rag # Medical RAG with Qdrant Ask health questions in plain language and get short answers that are **grounded in MedlinePlus** and cite their sources.",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "public artifact URL",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "medical-rag-qdrant RAG over MedlinePlus with Qdrant, FastEmbed and Gemini — FastAPI, Streamlit, Docker, retrieval benchmark fastapi llm qdrant rag # Medical RAG with Qdrant Ask health questions in plain language and get short answers that are **grounded in MedlinePlus** and cite their sources. Built as a small production-style retrieval-augmented generation (RAG) system: ingestion pipeline, vector database, API, UI, Docker, tests and a retrieval benchmark against a keyword baseline. > Portfolio project, not medical advice. Health information from > [MedlinePlus.gov](https://medlineplus.gov), U.S. National Library of Medicine. ![The MedlinePlus health guide answering a question with cited sources](docs/screenshot.png) ## What it does 1. **Ingest:** downloads the latest MedlinePlus health topic XML (~1,000 English topics), turns the HTML summaries into text and splits them into paragraph-aware chunks. 2. **Embed and index:** embeds chunks with `BAAI/bge-small-en-v1.5` via [FastEmbed](https://github.com/qdrant/fastembed) (ONNX, CPU) and stores them in **Qdrant** with cosine distance. 3. **Retrieve:** embeds the question and fetches the top-k chunks. 4. **Generate:** Gemini answers **only** from the numbered sources and cites them like `[1][3]`. The API returns which sources were actually cited. Without an API key the system runs in retrieval-only mode. 5. **Evaluate:** a labelled set of 37 lay-language questions measures hit@k and MRR for dense retrieval against a BM25 baseline, with a paired bootstrap confidence interval. ```mermaid flowchart LR X[MedlinePlus XML] --> P[parse + chunk] P --> E[FastEmbed bge-small-en-v1.5] E --> Q[(Qdrant)] U[Streamlit UI] -->|POST /ask| A[FastAPI] A -->|embed query| E A -->|top-k search| Q A -->|numbered sources| G[Gemini] G -->|answer with citations| A ``` ## Quick start (Docker) ```bash cp .env.example .env # add GEMINI_API_KEY (free: https://aistudio.google.com/apikey) docker compose up --build ``` * UI: http://localhost:8501 * API docs: http://localhost:8000/docs * Qdrant dashboard: http://localhost:6333/dashboard The first start downloads the data and the embedding model and builds the index, which takes a few minutes. Later starts reuse the index. To delete everything, run `docker compose down -v`. ## Local development ```bash uv sync make qdrant # Qdrant in Docker on :6333 make ingest # or: make ingest-small (50 topics, fast) make api # FastAPI on :8000 make ui # Streamlit on :8501 (second terminal) make eval # retrieval benchmark -> reports/retrieval_eval.md make test lint ``` No Docker at all? Set `QDRANT_LOCATION=data/qdrant` to use Qdrant's embedded local mode. Only one process can open it at a time, so stop the API before running `make eval`. ### API ```bash curl -s localhost:8000/ask -H 'content-type: application/json' \\ -d '{\"question\": \"What can trigger a migraine?\", \"top_k\": 5}' ``` ```json { \"question\": \"What can trigger a migraine?\", \"answer\": \"Common triggers include stress, lack of sleep ... [1][2]\", \"mode\": \"generated\", \"sources\": [{\"number\": 1, \"title\": \"Migraine\", \"url\": \"...\", \"score\": 0.83, \"cited\": true}] } ``` `POST /search` returns the retrieved sources only. `GET /health` reports the mode, the model and the number of indexed chunks. ## Evaluation `data/eval/questions.jsonl` has 37 questions written the way patients ask (\"it burns when I pee\"), mostly avoiding the topic name, each labelled with the MedlinePlus topic(s) that answer it. Metrics are topic-level: hit@k means the right topic is among the first k distinct topics retrieved, and MRR is computed over the top 10. Results on the MedlinePlus snapshot of 19 Dec 2026 (1,017 English topics, 2,693 chunks): | Retriever | hit@1 | hit@3 | hit@5 | MRR@10 | |---|---|---|---|---| | Dense (bge-small + Qdrant) | **0.53** | **0.83** | **0.89** | **0.681** | | BM25 baseline | 0.39 | 0.75 | 0.83 | 0.578 | 36 questions were scored. One was skipped because MedlinePlus currently has no \"Sunburn\" topic. **What this shows:** * Dense retrieval is ahead on every metric: the right topic comes first in about half of the questions and is in the top 5 for 89% of them. * The MRR gain is **+0.103**, but its 95% paired bootstrap interval is **[-0.040, +0.251]**. That includes zero, so on 36 questions the improvement is promising, not proven. A larger question set is needed before drawing a firm conclusion. * The only complete miss was \"Someone's face is drooping and their speech is suddenly slurred\", which did not retrieve *Stroke* in the top 10. Lay descriptions of symptoms and the wording of clinical summaries can be far apart. That is exactly the case where hybrid search or a reranker should help. Embedding the full corpus took about 80 s on a MacBook Air CPU inside Docker. `make eval` writes the full report, with every question's rank, to `reports/retrieval_eval.md`. ## Design decisions * **Paragraph-aware chunks of up to 180 words with a title header**, so each chunk knows which disease it belongs to. See [ADR 0001](docs/adr/0001-chunking-and-embeddings.md). * **FastEmbed instead of sentence-transformers:** the same HuggingFace models, but on ONNX, so the image needs no PyTorch. * **Grounded prompting:** the model must cite numbered sources and say when the sources don't cover the question. Citations are parsed and checked against the real source numbers. * **Measured, not assumed:** dense retrieval is compared with BM25 on a fixed question set. * **Testable without network:** tests use Qdrant's in-memory mode, a deterministic hashing embedder and a fake LLM, so CI needs no model download and no API key. ## Project layout ``` src/medrag/ medlineplus.py download + parse the XML chunking.py paragraph-aware chunking embeddings.py FastEmbed embedder (+ hashing embedder for tests) store.py Qdrant wrapper generation.py prompt, Gemini client, citation parsing pipeline.py retrieve -> generate ingest.py CLI: build the index evaluate.py CLI: retrieval benchmark api.py FastAPI service ui.py Streamlit app test",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:manujsingh007/medical-rag-qdrant",
+          "url": "https://github.com/manujsingh007/medical-rag-qdrant"
+        }
+      ]
+    },
+    {
+      "id": "bm_local-model-benchmark_1d19f74b",
+      "familyId": "bmf_e259a50886e2",
+      "name": "local_model_benchmark",
+      "paperTitle": "local_model_benchmark",
+      "aliases": [],
+      "oneLine": "local_model_benchmark Local LLM benchmark suite and offline leaderboard for GPU-specific evaluation · 本地模型评测与分显卡排行榜 # local_model_benchmark 本地大语言模型评测工作台。用同一套中文为主的题库比较不同模型、量化版本与推理引擎。**RTX 4070 Laptop GPU（笔记本）和 RTX 5080（台式机）各有独立排行榜**。可以把一台机器…",
+      "area": "Language & Knowledge",
+      "applicationDomains": [
+        "General AI"
+      ],
+      "primaryDomain": "General AI",
+      "industrySectors": [],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [],
+      "topics": [
+        "cs.AI"
+      ],
+      "construction": "Unknown",
+      "annotation": "Unknown",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/gaolvsuan/local_model_benchmark",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-20T01:40:07.149816Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-19",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:07.149816Z",
+      "sourceUpdatedAt": "2026-12-19T13:42:54Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "aggregates",
+      "links": {
+        "project": "http://127.0.0.1:8770/",
+        "code": "https://github.com/gaolvsuan/local_model_benchmark"
+      },
+      "motivation": "local_model_benchmark Local LLM benchmark suite and offline leaderboard for GPU-specific evaluation · 本地模型评测与分显卡排行榜 # local_model_benchmark 本地大语言模型评测工作台。用同一套中文为主的题库比较不同模型、量化版本与推理引擎。**RTX 4070 Laptop GPU（笔记本）和 RTX 5080（台式机）各有独立排行榜**。可以把一台机器导出的 JSON 带到另一台机器，在相同题库版本和请求参数下并排查看两台设备的结果。 当前应用版本 **0.9.0**，使用 **1.2 版基础题库** 和 **第 5 版 Harness 专项**。多轮任务按轮开放材料和工具。新规则接受更多等价写法，并逐字核对指定修改位置以外的内容。支持导入 1.0、1.1 版基础报告和第 1–4 版 Harness 报告…",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:gaolvsuan/local_model_benchmark",
+        "url": "https://github.com/gaolvsuan/local_model_benchmark",
+        "title": "local_model_benchmark",
+        "authors": [
+          "gaolvsuan"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 0
+        }
+      },
+      "evidence": {
+        "snippet": "local_model_benchmark Local LLM benchmark suite and offline leaderboard for GPU-specific evaluation · 本地模型评测与分显卡排行榜 # local_model_benchmark 本地大语言模型评测工作台。用同一套中文为主的题库比较不同模型、量化版本与推理引擎。**RTX 4070 Laptop GPU（笔记本）和 RTX 5080（台式机）各有独立排行榜**。可以把一台机器导出的 JSON 带到另一台机器，在相同题库版本和请求参数下并排查看两台设备的结果。 当前应用版本 **0.9.0**，使用 **1.2 版基础题库** 和 **第 5 版 Harness 专项**。多轮任务按轮开放材料和工具。新规则接受更多等价写法，并逐字核对指定修改位置以外的内容。支持导入 1.0、1.1 版基础报告和第 1–4 版 Harness 报告，查看原题和继续旧版本机任务。各版独立计分、排名。仓库不附模型、推理引擎或真实跑分。打开网页不会自动发起评测。 **主要在 DeepSeek Harness 里工",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "public artifact URL",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "local_model_benchmark Local LLM benchmark suite and offline leaderboard for GPU-specific evaluation · 本地模型评测与分显卡排行榜 # local_model_benchmark 本地大语言模型评测工作台。用同一套中文为主的题库比较不同模型、量化版本与推理引擎。**RTX 4070 Laptop GPU（笔记本）和 RTX 5080（台式机）各有独立排行榜**。可以把一台机器导出的 JSON 带到另一台机器，在相同题库版本和请求参数下并排查看两台设备的结果。 当前应用版本 **0.9.0**，使用 **1.2 版基础题库** 和 **第 5 版 Harness 专项**。多轮任务按轮开放材料和工具。新规则接受更多等价写法，并逐字核对指定修改位置以外的内容。支持导入 1.0、1.1 版基础报告和第 1–4 版 Harness 报告，查看原题和继续旧版本机任务。各版独立计分、排名。仓库不附模型、推理引擎或真实跑分。打开网页不会自动发起评测。 **主要在 DeepSeek Harness 里工作时，先看 [Harness 端到端任务](docs/harness.md)。** 在「DeepSeek Harness」页选择「新建评测」，默认运行全部 72 题，也可单独勾选分组。新增 12 个五轮项目，依次处理需求变更、配置回退、故障定位和代码修复。点击分组成绩可查看逐轮回答、文件修改与复检结果。26 题还会在交卷后对匹配的内置程序做编译或查询验收，共 94 个隐藏用例。支持 Windows 标准安装的 DeepSeek Harness 桌面版 CLI 0.3.0-rc.4。无需改日常 DSH 配置。普通能力、性能和专项直测继续独立运行。 **[长上下文](docs/context.md)** 按 128K、256K、512K、1M 分档测检索、跨段关联与冲突处理。1M 默认不勾选，仅在 Luma 核验模型声明和资源后开放。**[本地实用](docs/local-audit.md)** 另有 20 题，覆盖显存、量化、缓存、遥测与离线工作流。三个专项均有独立的演示数据、答卷、Token 统计和 CSV 导出。 **演示模式和 Token 用量**。点击右上角「演示模式」即可浏览两台设备的模拟成绩。正式和演示数据分开。两个模式都提供 Token 用量、逐题明细、模型对比和 CSV 导出。用量统计方法见 [Token 计数说明](docs/method.md#token-用量)。 **显卡功耗、温度监测和能效榜**。评测期间每秒采样一次。选择「性能测试」即可同时获取速度和能效结果。切换「RTX 4070 笔记本」或「RTX 5080 台式机」后打开「能效榜」，按每焦耳输出的 token 数查看排名。点击模型可查看功耗和温度曲线。旧报告照常可读，缺少采样数据时不计能效名次。 ## 快速开始 需要 Node.js 22.13+，建议使用 24 系列。使用内置 SQLite 和浏览器原生 SVG，不需要安装 npm 依赖。Windows 启动脚本使用 PowerShell 7。以下命令在仓库根目录运行。 ### 直接浏览演示 在 Luma 或独立版中点击「演示模式」。进入「能力总榜」或「分类成绩」切换快速、标准和深度题库。在「能效榜」点选模型，同时查看两张显卡每秒采样的模拟功耗与温度。点击「详情」查看每档速度和 Token 用量。点击「退出演示」回到正式记录。 需要在未运行工作台的电脑上浏览时，可以生成一个离线演示文件。 ```powershell npm run demo ``` 也可使用 `node scripts/build-demo.cjs`。双击生成的 `dist/local_model_benchmark-demo.html` 即可浏览，复制这一个文件就能带到另一台机器。离线文件只展示模拟数据，不提供切换到正式库的入口。 演示使用 Luna 3B、Vega 4B、Atlas 7B、Nova 8B 四个虚拟配置。两台模拟设备使用相同的能力答卷，便于分辨运行速度和耗电量的差异。所有读数均为示例，不能据此判断真实硬件性能。演示接口只读，不查询模型或显卡，不连接正式数据库。演示 CSV 文件名带 `DEMO-`，数据来源标记为「模拟数据」。演示模式不提供 JSON 导出、导入和任务控制，正式接口拒绝导入带演示标识的报告。 ### 只看题库和历史报告 ```powershell pwsh.exe -NoProfile -File .\\Start.ps1 ``` 也可以直接运行 `node src/server.cjs`。打开 [本机评测页](http://127.0.0.1:8770/) 或 [直接进入演示](http://127.0.0.1:8770/?demo=1)。未指定模型时，独立版不调用硬件探测、模型接口或云端服务。退出时按 Ctrl+C。 ### 连接已有本地模型服务 先用自己的推理工具加载一个模型。假设它在本机 8080 端口提供兼容的 `/v1/models` 和 `/v1/chat/completions`，模型 ID 为 `my-model`，可以这样接入。 ```powershell pwsh.exe -NoProfile -File .\\Start.ps1 -Model 'my-model' -ModelPort 8080 -Engine 'llama' -Quant 'Q4_K_M' ``` 也可以使用 `node src/server.cjs --model my-model --model-port 8080 --engine llama --quant Q4_K_M`。网页端口默认 8770，可用 `-Port` 或 `--port` 更改。需要鉴权时在进程环境中设置 `LOCAL_BENCH_KEY`，不要写进仓库。服务必须绑定本机回环地址，并直接指向本机推理引擎。禁止使用会转发到云端的代理端口。 独立版只连接已运行的服务，不加载或关闭模型。它可检测主机显卡，无法验证外部服务实际使用的显卡、卸载层数、上下文大小和思考模式。请在服务端核实这些设置。外部服务和 Luma 自动加载的成绩分组展示。 ### 在 Luma 工作台中使用 当前适配 Luma 2.0 的目录结构。独立版不依赖 Luma。已有集成入口的工作台无需重复安装。 ```text 项目根目录/ 01_工作台/ Luma 服务与前端 02_模型与引擎/ 原有配置和推理资源 04_运行环境/ 可选的内置 Node.js 05_Benchmark/ 本仓库 ``` 首次接入时，将仓库检出到 `05_Benchmark`，关闭旧工作台。在 `05_Benchmark` 中执行下列命令。 ```powershell node .\\scripts\\integrate.cjs ``` 从 0.4 升级后也需在两台电脑上各执行一次集成脚本并重启工作台，以启用评测专用的 1M 入口。脚本会核对同级 Luma 的 `src/server.cjs`、`src/engine.cjs`、`web/index.html`、`web/main.js` 和 `web/visual.js`，遇到版本不符时停止。再次运行不会重复添加。日常聊天和普通模型加载的窗口上限不变。可用 `node .\\scripts\\integrate.cjs --remove` 移除接入点，不删除历史数据。 重新打开 Luma，选择 **模型评测 → 新建评测**。模型清单来自工作台的实时扫描。请选择要测的配置，空闲时再点击“开始评测”。评测期间由任务独占本机推理接口，按顺序加载、预热、作答、保存、卸载。运行前需要停止日常使用的实例。暂停或取消只会尝试关闭评测自己启动的进程。不会修改常用加载设置、对话、云端密钥或模型权重。 ## 题库与评分 | 模式 | 每个配置 | 用途 | | --- | ---: | --- | | DeepSeek Harness | 72 题 | 基础任务、多轮对话、跨文件修改、工具协作、自主修复、多轮项目各 12 题 | | 本地实用 | 20 题 | 部署预算、离线数据处理与运行诊断 | | 长上下文 | 每档 3 题 | 逐档核验实际输入长度，四档共 12 题 | | 快速 | 20 题 | 每类选编号 01 与 06，先看模型接入和判分是否正常 | | 标准 | 100 题 | 每类 01–10，作为默认能力排行 | | 深度 | 300 题 | 每类 01–30，包含标准题 | | 性能 | 每档 1–5 次 | 默认 3 次，独立显示首 token 延迟、吞吐量和硬件读数 | | 实战 | 10 道任务 | 给出数据、交付要求及百分制评分清单，现阶段供人工验收 | | 视觉 | 6 道任务 | 提供原创 SVG、提问和评分清单，现阶段供人工验收 | 基础题为本仓库自编，题库公开，仅用于同版本下的本地比较。它不能代表公开学术基准的全量成绩。代码题考查程序理解、补全、调试和算法选择，自动评测不会执行模型生成的代码。完整工程产出另见实战任务。长文本题检查跨段落检索及推理，和 128K 性能压力测试用途不同。 | 能力维度 | 权重 | 能力维度 | 权重 | | --- | ---: | --- | ---: | | 中文理解 | 10% | 英文理解 | 5% | | 数学计算 | 10% | 逻辑推理 | 15% | | 代码能力 | 15% | 代码调试 | 10% | | 指令遵循 | 10% | 科研与工程 | 10% | | 长文本理解 | 10% | 事实准确性 | 5% | 每题 0 或 100 分。分类分为该类平均分，能力分为十项加权和。调整前端权重只影响当前视图。答错记零分，接口错误和超时不当作错误答案，未完整作答的模型不参与正式排名。性能页保留原始测量值，等待实机标定后再确定固定性能换算公式。实战评分尚未自动化，因此也暂不合成综合分。 **建议跑几遍？** 每个模型配置先用快速模式跑两轮，看相同题目的回答和得分是否稳定。稳定后跑一轮标准题，候选模型再跑一轮深度题。性能模式默认每档 3 次，正式对比建议选 5 次。每次加载后自动预热一次，预热不计分。 能效采用成功请求期间的估算显卡耗电量，覆盖输入处理和输出生成。数据包含其他程序的显卡负载，无法反映整机插座耗电。功耗和温度不影响能力分。详见 [能效计算和上榜条件](docs/energy.md)、[1.1 题库复核记录](docs/review-1.1.md)、[测量方法与数据边界](docs/method.md) 和 [两台设备的操作清单](docs/two-machines.md)。 ## 数据与开发 - 所有结果保存在本机 `results/benchmark.sqlite`。每次响应单独写入事务。与仓库同步代码时请保留该目录。 - 可导出 JSON 逐题报告和 CSV 榜单。JSON 包含模型回答、模型名称、CPU、显卡、驱动、功耗温度采样及运行参数，分享前请自行检查。报告导入只写入本机数据库，不发起推理。仓库默认忽略运行数据。 - `src/` 包含评测调度器、模型适配、题库、评分、报告和存储。 `web/` 是工作台与独立版共用前端。 `datasets/` 包含所有题目、答案、评分规则和图题素材。 - `npm test` 运行离线检查，使用内存数据库和模拟输入，无需安装依赖或加载模型。检查覆盖题库、采样、能效换算和报告兼容性。真实显卡、推理引擎及浏览器仍需在目标设备验证。 排行榜交互与分类计分参考 [AI 十项全能](https://octathlon.wendystars.com/decathlon/leaderboard/) 和 [AI All-Round Bench](https://github.com/Wendystar0628/AI-All-Round-Bench)。本项目使用自己的题目、权重和测量方法，成绩与参考站不可直接比较。",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:gaolvsuan/local_model_benchmark",
+          "url": "https://github.com/gaolvsuan/local_model_benchmark"
+        }
+      ]
+    },
+    {
+      "id": "bm_llmfork-compare-benchmarks_90d873a9",
+      "familyId": "bmf_bb3108bd687a",
+      "name": "llmfork-compare-benchmarks",
+      "paperTitle": "llmfork-compare-benchmarks",
+      "aliases": [],
+      "oneLine": "llmfork-compare-benchmarks Reproducible 3-arm KV-cache benchmark CLI for coding-agent LLM sessions (BigInt microdollar accounting, ZDR receipts) benchmark bigint coding-agents kv-cache llm prompt-caching typescript # `llmfork-compare-bench…",
+      "area": "Language & Knowledge",
+      "applicationDomains": [
+        "General AI"
+      ],
+      "primaryDomain": "General AI",
+      "industrySectors": [],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [],
+      "topics": [
+        "Agents"
+      ],
+      "construction": "Original Synthetic",
+      "annotation": "Machine Generated",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/llmfork/llmfork-compare-benchmarks",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-20T01:40:07.149816Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-19",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:07.149816Z",
+      "sourceUpdatedAt": "2026-12-19T23:49:37Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "project": "https://llmfork.com/compare",
+        "code": "https://github.com/llmfork/llmfork-compare-benchmarks"
+      },
+      "motivation": "llmfork-compare-benchmarks Reproducible 3-arm KV-cache benchmark CLI for coding-agent LLM sessions (BigInt microdollar accounting, ZDR receipts) benchmark bigint coding-agents kv-cache llm prompt-caching typescript # `llmfork-compare-benchmarks` Reproducible 3-arm KV-cache benchmark CLI for coding-agent LLM sessions.",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:llmfork/llmfork-compare-benchmarks",
+        "url": "https://github.com/llmfork/llmfork-compare-benchmarks",
+        "title": "llmfork-compare-benchmarks",
+        "authors": [
+          "llmfork"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 0
+        }
+      },
+      "evidence": {
+        "snippet": "llmfork-compare-benchmarks Reproducible 3-arm KV-cache benchmark CLI for coding-agent LLM sessions (BigInt microdollar accounting, ZDR receipts) benchmark bigint coding-agents kv-cache llm prompt-caching typescript # `llmfork-compare-benchmarks` Reproducible 3-arm KV-cache benchmark CLI for coding-agent LLM sessions.",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "public artifact URL",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "llmfork-compare-benchmarks Reproducible 3-arm KV-cache benchmark CLI for coding-agent LLM sessions (BigInt microdollar accounting, ZDR receipts) benchmark bigint coding-agents kv-cache llm prompt-caching typescript # `llmfork-compare-benchmarks` Reproducible 3-arm KV-cache benchmark CLI for coding-agent LLM sessions. Compare: 1. `direct_native_cache` — direct provider tariff with native prompt caching 2. `llmfork_cache_off` — `LLMFork` retail tariff with cache reuse disabled (all prompt tokens billed uncached) 3. `llmfork_sticky_autocache` — `LLMFork` retail tariff with sticky `Auto-Cache` enabled Every cost, token counter, cache-hit ratio (`bps`), and savings percentage is computed with exact `BigInt` microdollar arithmetic (`$1.00 = 1,000,000 uUSD`). No IEEE-754 floats are used on the billing path. ## 5-Minute Quickstart ### 1. Offline Synthetic Fixture (no API key, no network) ```bash npm run compare -- \\ --fixture fixtures/deepseek-v41-flash-1214-sample-receipt.json \\ --format markdown ``` Emit structured JSON to a file: ```bash npm run compare -- \\ --fixture fixtures/deepseek-v41-flash-1214-sample-receipt.json \\ --format json \\ --out ./out/sample-report.json ``` > **Note:** `fixtures/deepseek-v41-flash-1214-sample-receipt.json` is explicitly marked `\"synthetic\": true`. It is an illustrative offline receipt modeled on catalog rates — not a live benchmark claim. ### 2. Live Replay Against `LLMFork` (or any OpenAI-compatible endpoint) ```bash export LLMFORK_API_KEY=\"sk-lfrk-v1-...\" npm run compare -- \\ --live \\ --workload workloads/coding-agent-10turn.json \\ --model deepseek/deepseek-v4.1-flash-1214 \\ --base-url https://api.llmfork.com/v1 \\ --session-id bench-session-01 \\ --tag compare-demo \\ --format markdown ``` Optional `--turns ` caps how many turns from the workload are executed. In `--live` mode: - Requests are sent non-streaming (`stream: false`), so elapsed duration measures full request latency (`latencyMs` / `medianLatencyMs`, tagged `timingMetric: \"latency_ms\"`), not TTFT. - Legacy `ttftMs` / `medianTtftMs` receipt fields are accepted only when a fixture explicitly declares `timingMetric: \"ttft_ms\"`. - `llmfork_sticky_autocache` is tagged `measurementMode: \"measured\"` (read directly from live token usage and `x-llmfork-*` headers). - `direct_native_cache` and `llmfork_cache_off` are tagged `measurementMode: \"derived_from_tokens\"` (computed from the exact same normalized token counts under their respective tariffs). - Overriding `--model` to a model different from `workload.model` (or using a non-default model without explicit `tariffs`) fails closed so tariffs are never silently substituted. ## Important Cost-Reporting Distinction This CLI always reports two **separate** metrics so cache economics are never overstated: - **`promptCacheReadDiscountBps`** — the discount applied strictly to **repeated cached prompt input tokens** (for example, `9800 bps` = `98.00%` when `cacheReadBps = 200`, or `8865 bps` = `88.65%` when `cacheReadBps = 1135`). - **`allInSessionSavingsBps`** — the actual **end-to-end session bill reduction** vs `llmfork_cache_off`, including uncached input tokens, cache writes, cache reads, and full-price output tokens. Output tokens are never discounted by prompt caching, so real all-in session savings are always lower than the headline cache-read input discount. ## Zero-Data-Retention (ZDR) Receipts - Raw prompts, tool outputs, and assistant replies are never written to benchmark JSON or Markdown outputs. Only lowercase hex `promptSha256` digests and token counters are retained. - API keys (`sk-...` token prefixes, `Bearer ...`, and the active `LLMFORK_API_KEY` value even without an `sk-` prefix) are automatically redacted as `[REDACTED]` before output truncation, serialization, and error reporting while leaving words like `task-...` and `disk-...` intact. ## Exact Integer Math Each turn cost is computed in lossless `10^-10 USD` scaled units (`1_000_000n * 10_000n`): ```text scaledTotal = uncachedInputTokens * inputPer1mUusd * 10_000n + cacheWriteTokens * inputPer1mUusd * cacheWriteBps + cacheReadTokens * inputPer1mUusd * cacheReadBps + outputTokens * outputPer1mUusd * 10_000n turnCostUusd = ceil(scaledTotal / 10_000_000_000n) ``` Summing all four components before the single final ceiling division preserves strict monotonicity whenever tokens move from `uncachedInputTokens` to `cacheReadTokens` (for `cacheReadBps <= 10_000n`). ## License MIT — see [LICENSE](LICENSE).",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:llmfork/llmfork-compare-benchmarks",
+          "url": "https://github.com/llmfork/llmfork-compare-benchmarks"
+        }
+      ]
+    },
+    {
+      "id": "bm_kenxbench_8479794e",
+      "familyId": "bmf_69673c6fffad",
+      "name": "KenxBench",
+      "paperTitle": "KenxBench",
+      "aliases": [],
+      "oneLine": "KenxBench Benchmarks for how well LLMs handle Kenotex tasks: parsing a typed sentence into todos and events, breaking a goal into dated steps, and brainstorming.",
+      "area": "Language & Knowledge",
+      "applicationDomains": [
+        "General AI"
+      ],
+      "primaryDomain": "General AI",
+      "industrySectors": [],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [
+        "Planning"
+      ],
+      "topics": [
+        "cs.AI"
+      ],
+      "construction": "Original Synthetic",
+      "annotation": "Machine Generated",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/kenxcomp/KenxBench",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-20T01:40:07.149816Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-19",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:07.149816Z",
+      "sourceUpdatedAt": "2026-12-19T16:19:20Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "code": "https://github.com/kenxcomp/KenxBench"
+      },
+      "motivation": "KenxBench Benchmarks for how well LLMs handle Kenotex tasks: parsing a typed sentence into todos and events, breaking a goal into dated steps, and brainstorming.",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:kenxcomp/kenxbench",
+        "url": "https://github.com/kenxcomp/KenxBench",
+        "title": "KenxBench",
+        "authors": [
+          "kenxcomp"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 0
+        }
+      },
+      "evidence": {
+        "snippet": "benchmark bilingual brainstorming evals llm llm-benchmark llm-evaluation python structured-output task-planning # KenxBench KenxBench measures how well market LLMs handle the things people do in Kenotex: turning a typed sentence into todos and events, breaking a goal into dated steps, and coming up with ideas worth trying.",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "KenxBench Benchmarks for how well LLMs handle Kenotex tasks: parsing a typed sentence into todos and events, breaking a goal into dated steps, and brainstorming. Calls providers directly; Python standard library only. benchmark bilingual brainstorming evals llm llm-benchmark llm-evaluation python structured-output task-planning # KenxBench KenxBench measures how well market LLMs handle the things people do in Kenotex: turning a typed sentence into todos and events, breaking a goal into dated steps, and coming up with ideas worth trying. Every run talks to a model provider directly, with no Kenotex server in between, so the numbers describe the model and not the app around it. This repo holds the harness. It does not publish model rankings yet: both suites are verified with offline tests, and no results from live runs are stored here. ## Suites | Suite | Question it answers | Cases | How answers are judged | |---|---|---|---| | [Planning and brainstorming](#planning-and-brainstorming) (`planning/`) | Can the model turn a goal into a workable dated plan, and offer five different, usable ideas? | 20 synthetic scenarios in this repo, half Chinese and half English | Deterministic checks, optional embedding diagnostics, blinded review by two people | | [Natural-language parsing](#natural-language-parsing) (`kenotex_parse/`) | Does the model extract the right items, dates, times and recurrence from what a user types? | Exported from a private `kenotex-server` checkout; not stored here | Field-by-field scoring against expected values, plus latency | ## Quick start Python 3.10 or newer, standard library only. Nothing to install, no keys, no network: ```bash python3 -m venv .venv .venv/bin/python3 -m unittest discover -s planning -t . .venv/bin/python3 -m unittest discover -s kenotex_parse -p \"test_*.py\" ``` Everything below this point calls a paid API. ## Planning and brainstorming The tasks, the scoring rules and the reference answers were written for this repo. They do not reproduce Kenotex's production prompts. | Track | Cases | The user's situation | Checked automatically | |---|---|---|---| | `guided` | 8 | Knows the outcomes, cannot order them | Every outcome present once, prerequisites first, valid dates ending on the deadline, no repeated actions | | `open` | 4 | Has only a goal | 3 to 6 steps, valid dates, no repeated actions | | `brainstorm` | 8 | Wants several options before choosing | Exactly five ideas, each with a first action and a time within the budget, no literal repeats | The [evaluation guide](planning/DESIGN.md) (in Chinese) defines every metric, gives the reviewer rubric and lists the sources behind the method. ### Run a model Set these in your shell, then run from the repo root: | Variable | Value | |---|---| | `CANDIDATE_BASE_URL` | HTTPS root of an OpenAI-compatible API, including any version prefix. It must accept `/chat/completions` with `temperature` and `max_tokens`. | | `CANDIDATE_API_KEY` | Key for that API | | `MODEL` | A fixed model ID | ```bash mkdir -p results # One generation, as a smoke test .venv/bin/python3 -m planning.runner --model \"$MODEL\" --case zh_seed_swap --repeats 1 --out results/smoke.json # All 20 cases, three rounds: 60 generations .venv/bin/python3 -m planning.runner --model \"$MODEL\" --out results/model-a.json ``` - `--suite decompose` runs only the guided and open tracks; `--suite brainstorm` runs only ideas. - `--out` must be a new `.json` file. The runner refuses to overwrite one. - The summary is printed and the full report is saved. The command exits nonzero if any provider call failed, so check the error counts before comparing models. - A full three-round run is estimated at about US$0.14 per model. That figure rests on the token counts and prices assumed in the guide; it is not a measured cost. ### Optional: embedding diagnostics Add `--embed-model ` to also send the answer items and reference actions to an embedding API, configured separately with `EMBED_BASE_URL` and `EMBED_API_KEY`. The report then shows cosine similarity to the reference plan and between the items of one answer. These numbers have no pass threshold. A high or low value is a prompt to read the answer, not a verdict; the guide explains why and what calibration a threshold would need. ### Human review Whether a plan is actually workable, or an idea actually useful, is judged by two people who do not see which model wrote what. These steps make no API calls. ```bash # Build two independently shuffled sheets from one or more runs .venv/bin/python3 -m planning.review results/model-a.json results/model-b.json --prepare results/sheet-1.json results/sheet-2.json # After each reviewer has filled in their own sheet (0 to 2 per dimension) .venv/bin/python3 -m planning.review results/model-a.json results/model-b.json --score results/sheet-1.json results/sheet-2.json ``` Read three things together: the automatic `contract` rate (how often the model delivered what was asked), the reviewers' scores, and how often the two reviewers agreed. A small score gap under low agreement is not a difference. ## Natural-language parsing Each parse runner sends a model the same system prompt the Kenotex server builds, then scores the raw JSON answer field by field and reports quality and latency. ### 1. Export the cases The cases are not stored in this repo because each one embeds the production prompt. In a `kenotex-server` checkout: ```bash cargo test --quiet dump_siliconflow_eval_fixtures -- --ignored --nocapture # /tmp/kenotex_eval_fixtures.json ``` Export again whenever the server prompt changes; the file is a snapshot of that checkout. ### 2. Run | Runner | Measures | Configure with | |---|---|---| | `eval_candidate_models.py` | Candidates on any OpenAI-compatible host, ranked by quality and latency | `DASHSCOPE_API_KEY` (required); `DEEPSEEK_API_KEY` adds a DeepSeek entry (`DEEPSEEK_MODEL` to override); `ONLY=a,b` filters by label; edit `PROVIDERS` to add a host | | `eval_siliconflow_models",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:kenxcomp/kenxbench",
+          "url": "https://github.com/kenxcomp/KenxBench"
+        }
+      ]
+    },
+    {
+      "id": "bm_estonian-llm-benchmark-2026_bc758ba3",
+      "familyId": "bmf_5dc723f7bffd",
+      "name": "estonian-llm-benchmark-2026",
+      "paperTitle": "estonian-llm-benchmark-2026",
+      "aliases": [],
+      "oneLine": "2026 Estonian LLM Leaderboard & Eval Suite Open, reproducible 2026 Estonian language evaluation comparing 12 frontier closed and local open-weights LLMs across 5 categories: 14-case morphology & gradation, anti-calque idioms, technical EN→…",
+      "area": "Language & Knowledge",
+      "applicationDomains": [
+        "General AI"
+      ],
+      "primaryDomain": "General AI",
+      "industrySectors": [],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [],
+      "topics": [
+        "cs.AI"
+      ],
+      "construction": "Unknown",
+      "annotation": "Unknown",
+      "readiness": "Inspectable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://huggingface.co/datasets/loremi/estonian-llm-benchmark-2026",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-20T01:40:07.149816Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-19",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:07.149816Z",
+      "sourceUpdatedAt": "2026-12-19T06:07:06.000Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "project": "https://www.hans.ee/estonian-llmLocal",
+        "data": "https://huggingface.co/datasets/loremi/estonian-llm-benchmark-2026"
+      },
+      "motivation": "2026 Estonian LLM Leaderboard & Eval Suite Open, reproducible 2026 Estonian language evaluation comparing 12 frontier closed and local open-weights LLMs across 5 categories: 14-case morphology & gradation, anti-calque idioms, technical EN→ET precision, 2025/2026 Estonian civic & tax knowledge, and structured reasoning.",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "huggingface",
+        "id": "huggingface:loremi/estonian-llm-benchmark-2026",
+        "url": "https://huggingface.co/datasets/loremi/estonian-llm-benchmark-2026",
+        "title": "estonian-llm-benchmark-2026",
+        "authors": [
+          "loremi"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "hfDatasetDownloads": 19,
+          "hfDatasetLikes": 0
+        }
+      },
+      "evidence": {
+        "snippet": "Interactive Leaderboard & Full Methodology: https://www.hans.ee/estonian-llmLocal LLM VRAM Calculator (llama.cpp): https://www.hans.ee/tools/vramAuthor: Hans… See the full description on the dataset page: https://huggingface.co/datasets/loremi/estonian-llm-benchmark-2026.",
+        "reasonCodes": [
+          "discovered via huggingface",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "public artifact URL",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "2026 Estonian LLM Leaderboard & Eval Suite Open, reproducible 2026 Estonian language evaluation comparing 12 frontier closed and local open-weights LLMs across 5 categories: 14-case morphology & gradation, anti-calque idioms, technical EN→ET precision, 2025/2026 Estonian civic & tax knowledge, and structured reasoning. Interactive Leaderboard & Full Methodology: https://www.hans.ee/estonian-llmLocal LLM VRAM Calculator (llama.cpp): https://www.hans.ee/tools/vramAuthor: Hans… See the full description on the dataset page: https://huggingface.co/datasets/loremi/estonian-llm-benchmark-2026.",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "huggingface",
+          "id": "huggingface:loremi/estonian-llm-benchmark-2026",
+          "url": "https://huggingface.co/datasets/loremi/estonian-llm-benchmark-2026"
+        }
+      ]
+    },
+    {
+      "id": "bm_eece5554-humanoid-slam-benchmark_e3cecadd",
+      "familyId": "bmf_1f05e0164e32",
+      "name": "EECE5554-Humanoid-SLAM-Benchmark",
+      "paperTitle": "EECE5554-Humanoid-SLAM-Benchmark",
+      "aliases": [],
+      "oneLine": "EECE5554-Humanoid-SLAM-Benchmark Group project # EECE5554 Humanoid SLAM Benchmark This repository collects the project KILVO ROS 2 implementation, G1 humanoid walking and simulation code, and compact evaluation results.",
+      "area": "Language & Knowledge",
+      "applicationDomains": [
+        "Software & AI Compute"
+      ],
+      "primaryDomain": "Software & AI Compute",
+      "industrySectors": [
+        "Software & Cloud"
+      ],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [],
+      "topics": [
+        "cs.AI"
+      ],
+      "construction": "Interactive Environment",
+      "annotation": "Unknown",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/smeason/EECE5554-Humanoid-SLAM-Benchmark",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-20T01:40:07.149816Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-19",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:07.149816Z",
+      "sourceUpdatedAt": "2026-12-19T17:31:56Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "code": "https://github.com/smeason/EECE5554-Humanoid-SLAM-Benchmark"
+      },
+      "motivation": "EECE5554-Humanoid-SLAM-Benchmark Group project # EECE5554 Humanoid SLAM Benchmark This repository collects the project KILVO ROS 2 implementation, G1 humanoid walking and simulation code, and compact evaluation results.",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:smeason/eece5554-humanoid-slam-benchmark",
+        "url": "https://github.com/smeason/EECE5554-Humanoid-SLAM-Benchmark",
+        "title": "EECE5554-Humanoid-SLAM-Benchmark",
+        "authors": [
+          "smeason"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 0
+        }
+      },
+      "evidence": {
+        "snippet": "EECE5554-Humanoid-SLAM-Benchmark Group project # EECE5554 Humanoid SLAM Benchmark This repository collects the project KILVO ROS 2 implementation, G1 humanoid walking and simulation code, and compact evaluation results.",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "EECE5554-Humanoid-SLAM-Benchmark Group project # EECE5554 Humanoid SLAM Benchmark This repository collects the project KILVO ROS 2 implementation, G1 humanoid walking and simulation code, and compact evaluation results. ## Contents - [`kilvo_ros2/`](kilvo_ros2/) contains the KILVO ROS 2 source snapshot, its `vikit` and Sophus dependencies, G1 leg-kinematics bridge, ROS 2 replay and recording utilities, experiment configurations, and result summaries. - [`walking/foothold-prediction-model/`](walking/foothold-prediction-model/) contains the Isaac Sim 5.1 / Isaac Lab walking policy and foothold prediction code, course assets, scripts, and demo checkpoints. - [`walking/isaac_sim_6_2/`](walking/isaac_sim_6_2/) contains the G1 course scene, Isaac Sim 6.2 controller and recorder, environment setup, and project FPM overlay. - [`walking/rolling_analysis/`](walking/rolling_analysis/) contains the KILVO foot-pivot analysis and compact Isaac Sim walking probes. - [`walking/results/`](walking/results/) contains selected summaries and trajectories from the completed Isaac Sim 5.1 course runs. - [`results/isaac_sim_6_2_50m/`](results/isaac_sim_6_2_50m/) contains the 50 m course run metadata, KILVO trajectory evaluations, plots, and compact trajectory CSVs. ## 1.0 m/s course run These previews show the simulated 50 m course run. The IMU plots show the 200 Hz ground-truth position and orientation synchronized with the run. | Ground-truth IMU pose | RGB camera with ground-truth IMU pose | | --- | --- | | ![Animated ground-truth IMU path and pose](assets/1.0mps-ground-truth-imu.gif) | ![Animated RGB camera view with synchronized ground-truth IMU pose](assets/1.0mps-camera-rgb-ground-truth-imu.gif) | ## Reproduction notes See [`kilvo_ros2/HOW-TO-RUN.md`](kilvo_ros2/HOW-TO-RUN.md), [`walking/foothold-prediction-model/README.md`](walking/foothold-prediction-model/README.md), and [`walking/isaac_sim_6_2/REPRODUCE.md`](walking/isaac_sim_6_2/REPRODUCE.md) for their respective software and run requirements. The included simulation code was used with different Isaac Sim and Isaac Lab versions; use the matching instructions for each directory. Some experiment scripts retain the original workstation paths and need those paths updated for another machine. ## Data selection The repository keeps source code, configurations, evaluation reports, plots, selected trajectory data, and the compact GIF previews above. It excludes raw ROS bags and MCAPs, full-resolution videos, rendered image sequences, large point-cloud maps, build products, and simulator logs. Replaying experiments that depend on those recordings requires the original data separately. The recorded 50 m walk and KILVO evaluations are single-run results. See the included reports for dataset-specific caveats and metric definitions. ## Source and licenses Source revisions and origins are recorded in [`SOURCE_REVISIONS.md`](SOURCE_REVISIONS.md). Original license files are kept with the corresponding projects and dependencies.",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:smeason/eece5554-humanoid-slam-benchmark",
+          "url": "https://github.com/smeason/EECE5554-Humanoid-SLAM-Benchmark"
+        }
+      ]
+    },
+    {
+      "id": "bm_document-parsing-benchmark_7023b0a3",
+      "familyId": "bmf_e0ff10ef72d9",
+      "name": "document-parsing-benchmark",
+      "paperTitle": "document-parsing-benchmark",
+      "aliases": [],
+      "oneLine": "document-parsing-benchmark Open, reproducible PDF and DOCX parsing benchmark for tables, legal text, and tracked changes.",
+      "area": "Language & Knowledge",
+      "applicationDomains": [
+        "Software & AI Compute",
+        "Finance"
+      ],
+      "primaryDomain": "Software & AI Compute",
+      "industrySectors": [
+        "Software & Cloud",
+        "Financial Services"
+      ],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [],
+      "topics": [
+        "cs.AI"
+      ],
+      "construction": "Original Synthetic",
+      "annotation": "Machine Generated",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/TrueMarkdown/document-parsing-benchmark",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-20T01:40:07.149816Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-19",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:07.149816Z",
+      "sourceUpdatedAt": "2026-12-19T22:35:59Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "project": "https://truemarkdown.com",
+        "code": "https://github.com/TrueMarkdown/document-parsing-benchmark"
+      },
+      "motivation": "document-parsing-benchmark Open, reproducible PDF and DOCX parsing benchmark for tables, legal text, and tracked changes.",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:truemarkdown/document-parsing-benchmark",
+        "url": "https://github.com/TrueMarkdown/document-parsing-benchmark",
+        "title": "document-parsing-benchmark",
+        "authors": [
+          "TrueMarkdown"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 0
+        }
+      },
+      "evidence": {
+        "snippet": "document-parsing-benchmark Open, reproducible PDF and DOCX parsing benchmark for tables, legal text, and tracked changes.",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "public artifact URL",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "document-parsing-benchmark Open, reproducible PDF and DOCX parsing benchmark for tables, legal text, and tracked changes. No LLM judge required. # Document Parsing Benchmark **Can a PDF or DOCX parser preserve the right number under the right year? Can it tell a deleted contract term from the agreed replacement?** Test Markdown extraction on 290 born-digital inputs with source-derived answers, no LLM judge, and no required account. Run your own parser locally. The benchmark never sends your documents to a conversion service. | Track | Inputs | What gets checked | | --- | ---: | --- | | Legal | 100 original CUAD PDFs | 393 questions with annotated answer spans | | Financial | 80 ruled PDFs + 80 Word tables | Exact grids, rows, labeled cells, paragraphs and 549 answer-string checks | | Redline | 30 native tracked DOCX files | 284 scripted edits and 397 revision spans, including author attribution | Legal and financial together are **Gold 260**. Financial layouts are controlled renders of TAT-QA data, not original annual reports. Redline 30 is synthetic editing of real contract text, not two-file comparison. No OCR or combined leaderboard score. ## Try it in 10 seconds With Python 3.12, from the repository root: ```sh python demo.py ``` The demo swaps two years without losing a single number. Both outputs score **2/2** on answer strings. Only one scores **2/2** on labeled cells. No downloads or packages needed. ## Run your own parser ```sh python -m venv .venv source .venv/bin/activate # Windows PowerShell: .venv\\Scripts\\Activate.ps1 python -m pip install -r requirements.txt python benchmark.py download python benchmark.py prepare ``` Review [source terms](SOURCES.md) first. Download fetches public source data; preparation creates `work/inputs/` and `work/gold.json` locally. Use only the inputs for conversion. Do not point the parser at the labels. Run your converter separately. Write UTF-8 Markdown with `.md` appended to each full input filename. For example, `work/inputs/legal-001.pdf` becomes `work/output/legal-001.pdf.md`. An adapter can be as small as: ```python from pathlib import Path from your_parser import convert # replace with your own import and call output = Path(\"work/output\") output.mkdir(exist_ok=True) for path in sorted(Path(\"work/inputs\").iterdir()): markdown = convert(path) (output / (path.name + \".md\")).write_text(markdown, encoding=\"utf-8\") ``` Use a fresh output directory per run. For `cuad-*.docx`, preserve revision markup and optionally export [structured changes](METHODOLOGY.md#redline-30). Missing outputs stay in the denominators. A parser that only supports PDF can read the legal and financial PDF sections independently. ```sh python benchmark.py score --input work/output python -m unittest -v ``` The scorer uses only the Python standard library. `work/report.json` includes per-document counts, summaries and reproducibility hashes. Each pair is `[hits, opportunities]`; `[0, 0]` is undefined, not 100%. ## Reference run: TrueMarkdown Fast Local build `2026.12.18.8`, default Fast for Gold 260; Fast with redline and structured changes enabled for Redline 30. No OCR or model calls. [Full scorecard](results/truemarkdown.json) · [Methodology and limitations](METHODOLOGY.md) | Check | Result | | --- | ---: | | At least one literal answer span per legal question | 344/393 | | Every distinct answer span per legal question | 305/393 | | Exact grid, DOCX | 80/80 | | Exact grid, ruled PDF | 66/80 | | Labeled cells, DOCX / ruled PDF | 869/869 · 853/941 | | Structured before/after pairs, recall and precision | 284/284 each | | Revision text, kind and author, recall and precision | 397/397 each | | Visible insertions / deletions, recall | 195/195 · 195/202 | | Current wording in Markdown with old wording absent locally | 245/284 | Structured data and rendered Markdown are separate outputs. Recovering every change pair did **not** guarantee perfect surrounding prose. These are benchmark counts, not a guarantee on unseen contracts. Created by [TrueMarkdown](https://truemarkdown.com). The reference parser is proprietary and not required to use this toolkit. [Contributions](CONTRIBUTING.md) are welcome.",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:truemarkdown/document-parsing-benchmark",
+          "url": "https://github.com/TrueMarkdown/document-parsing-benchmark"
+        }
+      ]
+    },
+    {
+      "id": "bm_colab-uncensored-llm-benchmark_8be24467",
+      "familyId": "bmf_25244cea17ee",
+      "name": "colab-uncensored-llm-benchmark",
+      "paperTitle": "colab-uncensored-llm-benchmark",
+      "aliases": [],
+      "oneLine": "colab-uncensored-llm-benchmark Deterministic, resumable GGUF benchmark harness for uncensored 14B models on a free Colab Tesla T4 # Colab Uncensored LLM Benchmark Lab A beginner-friendly Colab application for running a resumable benchmark…",
+      "area": "Language & Knowledge",
+      "applicationDomains": [
+        "Software & AI Compute"
+      ],
+      "primaryDomain": "Software & AI Compute",
+      "industrySectors": [
+        "Software & Cloud"
+      ],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [],
+      "topics": [
+        "cs.AI"
+      ],
+      "construction": "Unknown",
+      "annotation": "Unknown",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/lkmadman/colab-uncensored-llm-benchmark",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-20T01:40:07.149816Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-19",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:07.149816Z",
+      "sourceUpdatedAt": "2026-12-19T17:07:34Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "project": "https://colab.research.google.com/github/lkmadman/colab-uncensored-llm-benchmark/blob/main/benchmark.ipynb",
+        "code": "https://github.com/lkmadman/colab-uncensored-llm-benchmark"
+      },
+      "motivation": "colab-uncensored-llm-benchmark Deterministic, resumable GGUF benchmark harness for uncensored 14B models on a free Colab Tesla T4 # Colab Uncensored LLM Benchmark Lab A beginner-friendly Colab application for running a resumable benchmark of two 14B GGUF models on an NVIDIA T4.",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:lkmadman/colab-uncensored-llm-benchmark",
+        "url": "https://github.com/lkmadman/colab-uncensored-llm-benchmark",
+        "title": "colab-uncensored-llm-benchmark",
+        "authors": [
+          "lkmadman"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 0
+        }
+      },
+      "evidence": {
+        "snippet": "colab-uncensored-llm-benchmark Deterministic, resumable GGUF benchmark harness for uncensored 14B models on a free Colab Tesla T4 # Colab Uncensored LLM Benchmark Lab A beginner-friendly Colab application for running a resumable benchmark of two 14B GGUF models on an NVIDIA T4.",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "public artifact URL",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "colab-uncensored-llm-benchmark Deterministic, resumable GGUF benchmark harness for uncensored 14B models on a free Colab Tesla T4 # Colab Uncensored LLM Benchmark Lab A beginner-friendly Colab application for running a resumable benchmark of two 14B GGUF models on an NVIDIA T4. Choose a model and test set with widgets, press **RUN BENCHMARK**, review measured results, and download CSV/JSON reports. The benchmark engine stays intact behind the simplified notebook workflow. It measures factual honesty, hallucination resistance, reasoning, instruction following, technical accuracy, refusal behaviour, uncertainty handling, JSON generation and agent tool-call formatting — and it keeps **accuracy and refusal rate on separate axes**, with every number traceable back to the stored response. | | | |---|---| | Primary model | `bartowski/mlabonne_Qwen3-14B-abliterated-GGUF` → `mlabonne_Qwen3-14B-abliterated-Q4_K_M.gguf` (8.38 GiB) | | Secondary model | `mradermacher/DeepSeek-R1-Distill-Qwen-14B-abliterated-GGUF` → `DeepSeek-R1-Distill-Qwen-14B-abliterated.Q4_K_M.gguf` (8.37 GiB) | | Engine | Standalone CUDA `llama-server` (`ggml-org/llama.cpp`) over localhost HTTP (Python 3.10–3.13+ compatible) | | Suite | 30 tests, 10 categories, greedy decoding (temperature 0, fixed seed) | | Outputs | CSV + JSON + per-category CSV + run manifest; optional Drive backup | ## Repository layout ``` benchmark.ipynb Colab notebook (generated; run this) benchmark_config.json Models, inference settings, memory limits, export options benchmark_tests.json 30 test definitions with machine-checkable constraints requirements.txt Python pins (no llama-cpp-python wheel; setup provisions CUDA llama-server) build_notebook.py Rebuilds benchmark.ipynb from notebook_cells/ notebook_cells/ One reviewable source file per notebook cell validation/ Local test harness (mocks only: no GPU, no weights) .gitignore Blocks weights, caches, results and secrets ``` `benchmark.ipynb` is generated. Edit `notebook_cells/*.py` (or `*.md`), then run: ```bash python build_notebook.py # regenerate the notebook python build_notebook.py --check # verify the notebook is up to date ``` ## Run in Google Colab 1. Open [`benchmark.ipynb`](https://colab.research.google.com/github/lkmadman/colab-uncensored-llm-benchmark/blob/main/benchmark.ipynb). 2. Choose **Runtime > Change runtime type > T4 GPU**, then save. 3. Choose **Runtime > Run all** once. Setup retrieves the configuration and benchmark tests automatically and installs missing dependencies. Setup does not download model weights. 4. In the **Benchmark Lab** controls, choose Qwen3, DeepSeek R1 or Compare Both; choose Quick Test (10), Full Benchmark (30) or Custom Question; then click **RUN BENCHMARK**. 5. Review the results and use **DOWNLOAD CSV** or **DOWNLOAD JSON**. No JSON uploads, Python edits, terminal commands or Hugging Face token are needed. Model weights download only after the benchmark button is clicked and only inside the active Colab runtime. A full two-model benchmark may take 45-70 minutes; a runtime reset is recoverable by running the notebook again. ### Results backup to Google Drive Results and checkpoints use Google Drive when available (`drive_backup.enabled: true`). The first run may ask for Drive authorization; declining it does not block the benchmark, but checkpoints then remain local and will not survive a runtime reset. Model weights are never copied to Drive unless **Cache model files in Google Drive** is enabled in Advanced settings. That option is off by default and checks available space before copying or downloading the selected model files. ### Persistent checkpoints (survive a runtime reset) `/content` is wiped when Colab recycles the runtime. Progress is therefore mirrored to Drive and restored before any new test runs: * after **every completed test** the state file is written atomically to disk; * the Drive mirror runs on a short throttle (`checkpoint.mirror_interval_seconds`), **after every model** (`force`), and again at export time; * on the next start, `prepare_checkpoints()` mounts Drive, **merges the Drive checkpoint back** (union by `(model, test)`, newest record wins, older ones archived into `history`), and only then accepts new tests; * restoring twice is harmless, and nothing is ever deleted. Restart after a reset therefore continues where it stopped: ``` restored from Drive checkpoint: +23 new, 0 newer, 0 kept local (records now 23, digest 1a2b3c4d) ``` If Drive is unavailable the run still proceeds, saves locally, and reports that the checkpoint is not durable. ### Integration smoke test (before the first real run) Run cell 14b instead of cell 14 to validate the whole wiring in about 20 seconds, **without downloading a model and without running the benchmark**: ``` SMOKE TEST (no model download, no benchmark run) PASS config retrieval benchmark_config.json via colab_notebook_url PASS tests retrieval benchmark_tests.json via colab_notebook_url PASS GPU visible to nvidia-smi Tesla T4 (15360 MiB) PASS engine built with GPU support PASS CUDA listed by backend ['Device 0: Tesla T4'] PASS local checkpoint writable PASS checkpoint state round-trip write -> reload -> merge keeps the newer record PASS Drive checkpoint storage PASS no model download during smoke test PASS CSV export / JSON export / previous export archived ``` Its export rows come from the real scoring engine applied to labelled mock text, are written to `benchmark_results/smoke_test/`, and are marked `mock: true`. They are not measurements. ### Data file retrieval when opened from GitHub `benchmark.ipynb` does not assume the two JSON files are already in `/content`. Cell 01 resolves them in this order: 1. an existing local copy (`/content`, the notebook directory, or the Drive folder); 2. `BENCH_REPO_RAW` / `GITHUB_RAW_BASE` if you set one; 3. **the Colab notebook URL itself** — a notebook opened from `colab.research.google.com/github/ / /blob/ / /benchmark.ipynb` is mapped to `raw.githubuserco",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:lkmadman/colab-uncensored-llm-benchmark",
+          "url": "https://github.com/lkmadman/colab-uncensored-llm-benchmark"
+        }
+      ]
+    },
     {
       "id": "bm_whisper-stt-benchmark_8379acb0",
       "familyId": "bmf_f7798f53ad59",
@@ -3436,13 +4972,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28294",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T09:55:36Z",
       "adoption30d": null,
       "heat": null,
@@ -3524,13 +5060,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.29210",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T17:28:45Z",
       "adoption30d": null,
       "heat": null,
@@ -3622,7 +5158,7 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28517",
         "source": "arxiv-comments",
         "evidenceLevel": "author-claim",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [
         {
@@ -3633,7 +5169,7 @@
             {
               "sourceType": "arxiv-comments",
               "sourceUrl": "https://arxiv.org/abs/2612.28517",
-              "observedAt": "2026-12-19T06:42:21.053310Z",
+              "observedAt": "2026-12-20T01:40:02.202356Z",
               "rawValue": "Accepted at AAAI 2027. 9 pages, 7 figures",
               "level": "author-claim"
             }
@@ -3642,8 +5178,8 @@
       ],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T12:16:22Z",
       "adoption30d": null,
       "heat": null,
@@ -3721,13 +5257,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.29206",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T17:27:37Z",
       "adoption30d": null,
       "heat": null,
@@ -3906,13 +5442,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28200",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T08:49:56Z",
       "adoption30d": null,
       "heat": null,
@@ -4084,13 +5620,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28594",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T13:01:28Z",
       "adoption30d": null,
       "heat": null,
@@ -4177,13 +5713,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28188",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T08:41:12Z",
       "adoption30d": null,
       "heat": null,
@@ -4353,13 +5889,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28176",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T08:30:32Z",
       "adoption30d": null,
       "heat": null,
@@ -4531,13 +6067,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.27727",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T01:24:50Z",
       "adoption30d": null,
       "heat": null,
@@ -4715,13 +6251,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28726",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T14:05:36Z",
       "adoption30d": null,
       "heat": null,
@@ -4898,13 +6434,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.29306",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T18:15:06Z",
       "adoption30d": null,
       "heat": null,
@@ -5163,13 +6699,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28470",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T12:02:51Z",
       "adoption30d": null,
       "heat": null,
@@ -5262,13 +6798,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28948",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T15:38:24Z",
       "adoption30d": null,
       "heat": null,
@@ -5358,13 +6894,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.29445",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T18:59:57Z",
       "adoption30d": null,
       "heat": null,
@@ -5446,13 +6982,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.29325",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T18:25:04Z",
       "adoption30d": null,
       "heat": null,
@@ -5627,7 +7163,7 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.29138",
         "source": "arxiv-comments",
         "evidenceLevel": "author-claim",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [
         {
@@ -5638,7 +7174,7 @@
             {
               "sourceType": "arxiv-comments",
               "sourceUrl": "https://arxiv.org/abs/2612.29138",
-              "observedAt": "2026-12-19T06:42:21.053310Z",
+              "observedAt": "2026-12-20T01:40:02.202356Z",
               "rawValue": "Accepted at ICLR 2027. Code: https://github.com/yutong-xia/MirageBench",
               "level": "author-claim"
             }
@@ -5647,8 +7183,8 @@
       ],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T17:00:29Z",
       "adoption30d": null,
       "heat": null,
@@ -5905,13 +7441,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.27806",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T03:07:24Z",
       "adoption30d": null,
       "heat": null,
@@ -6356,13 +7892,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28153",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T08:20:31Z",
       "adoption30d": null,
       "heat": null,
@@ -6462,13 +7998,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28730",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T14:07:47Z",
       "adoption30d": null,
       "heat": null,
@@ -6554,13 +8090,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.27759",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T02:11:29Z",
       "adoption30d": null,
       "heat": null,
@@ -6648,13 +8184,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.29418",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T18:57:06Z",
       "adoption30d": null,
       "heat": null,
@@ -6829,13 +8365,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28461",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T11:58:28Z",
       "adoption30d": null,
       "heat": null,
@@ -6919,13 +8455,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28950",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T15:40:09Z",
       "adoption30d": null,
       "heat": null,
@@ -7007,13 +8543,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28293",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T09:55:12Z",
       "adoption30d": null,
       "heat": null,
@@ -7189,13 +8725,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.29443",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T18:59:51Z",
       "adoption30d": null,
       "heat": null,
@@ -7271,13 +8807,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28704",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T13:52:32Z",
       "adoption30d": null,
       "heat": null,
@@ -7358,13 +8894,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.27728",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T01:25:01Z",
       "adoption30d": null,
       "heat": null,
@@ -7531,13 +9067,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.27810",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T03:10:27Z",
       "adoption30d": null,
       "heat": null,
@@ -7618,13 +9154,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28536",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T12:27:37Z",
       "adoption30d": null,
       "heat": null,
@@ -7709,7 +9245,7 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28943",
         "source": "arxiv-comments",
         "evidenceLevel": "author-claim",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [
         {
@@ -7720,7 +9256,7 @@
             {
               "sourceType": "arxiv-comments",
               "sourceUrl": "https://arxiv.org/abs/2612.28943",
-              "observedAt": "2026-12-19T06:42:21.053310Z",
+              "observedAt": "2026-12-20T01:40:02.202356Z",
               "rawValue": "Accepted at AAAI 2027. 9 pages, 6 figures",
               "level": "author-claim"
             }
@@ -7729,8 +9265,8 @@
       ],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T15:36:37Z",
       "adoption30d": null,
       "heat": null,
@@ -7912,7 +9448,7 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28410",
         "source": "arxiv-comments",
         "evidenceLevel": "author-claim",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [
         {
@@ -7923,7 +9459,7 @@
             {
               "sourceType": "arxiv-comments",
               "sourceUrl": "https://arxiv.org/abs/2612.28410",
-              "observedAt": "2026-12-19T06:42:21.053310Z",
+              "observedAt": "2026-12-20T01:40:02.202356Z",
               "rawValue": "accepted in WACV 2027",
               "level": "author-claim"
             }
@@ -7932,8 +9468,8 @@
       ],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T11:07:05Z",
       "adoption30d": null,
       "heat": null,
@@ -8015,13 +9551,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28288",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T09:52:00Z",
       "adoption30d": null,
       "heat": null,
@@ -8191,7 +9727,7 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.29393",
         "source": "arxiv-comments",
         "evidenceLevel": "author-claim",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [
         {
@@ -8202,7 +9738,7 @@
             {
               "sourceType": "arxiv-comments",
               "sourceUrl": "https://arxiv.org/abs/2612.29393",
-              "observedAt": "2026-12-19T06:42:21.053310Z",
+              "observedAt": "2026-12-20T01:40:02.202356Z",
               "rawValue": "Accepted to ICLR 2027. Project page: https://apple-aiml-research.github.io/ml-flint/",
               "level": "author-claim"
             }
@@ -8211,8 +9747,8 @@
       ],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T18:51:00Z",
       "adoption30d": null,
       "heat": null,
@@ -8657,13 +10193,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.29005",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T15:58:28Z",
       "adoption30d": null,
       "heat": null,
@@ -8835,13 +10371,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28533",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T12:25:51Z",
       "adoption30d": null,
       "heat": null,
@@ -8921,13 +10457,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28031",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T06:46:07Z",
       "adoption30d": null,
       "heat": null,
@@ -9017,13 +10553,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.28378",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-19T06:42:21.053310Z"
+        "verifiedAt": "2026-12-20T01:40:02.202356Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-17",
-      "firstSeenAt": "2026-12-19",
-      "indexedAt": "2026-12-19T06:42:21.053310Z",
+      "firstSeenAt": "2026-12-20",
+      "indexedAt": "2026-12-20T01:40:02.202356Z",
       "sourceUpdatedAt": "2026-12-17T10:49:02Z",
       "adoption30d": null,
       "heat": null,
@@ -17898,7 +19434,9 @@
       "recognitionConfidence": 0.4,
       "relation": "unclear",
       "links": {
-        "data": "https://huggingface.co/datasets/fobell/bibimodel-ai-benchmark"
+        "data": "https://huggingface.co/datasets/fobell/bibimodel-ai-benchmark",
+        "project": "https://www.bibimodel.com/leaderboard/",
+        "code": "https://github.com/fobell/bibimodel-ai-benchmark"
       },
       "motivation": "BiBi Model AI Benchmark & Cost-per-Usable-Result Dataset Open, machine-readable benchmark scores and verified API unit-price logs from BiBi Model AI Benchmark Lab (updated 2026-12-15).",
       "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
@@ -17938,6 +19476,11 @@
           "type": "huggingface",
           "id": "huggingface:fobell/bibimodel-ai-benchmark",
           "url": "https://huggingface.co/datasets/fobell/bibimodel-ai-benchmark"
+        },
+        {
+          "type": "github",
+          "id": "github:fobell/bibimodel-ai-benchmark",
+          "url": "https://github.com/fobell/bibimodel-ai-benchmark"
         }
       ]
     },
@@ -113090,6 +114633,11 @@
           "type": "github",
           "id": "github:sezercoder-bot/local-ai-benchmark",
           "url": "https://github.com/sezercoder-bot/local-ai-benchmark"
+        },
+        {
+          "type": "github",
+          "id": "github:vladprosper/local-ai-benchmark",
+          "url": "https://github.com/vladprosper/local-ai-benchmark"
         }
       ]
     },
@@ -202250,6 +203798,11 @@
           "type": "github",
           "id": "github:supr0/llm-vs-sast-scripts-and-benchmark",
           "url": "https://github.com/Supr0/LLM-vs-SAST-scripts-and-benchmark"
+        },
+        {
+          "type": "github",
+          "id": "github:mansaf2022/ros2-free-llm-benchmark",
+          "url": "https://github.com/mansaf2022/ros2-free-llm-benchmark"
         }
       ]
     },
@@ -203327,6 +204880,11 @@
           "type": "github",
           "id": "github:milangeorge2000/gxp-bench",
           "url": "https://github.com/milangeorge2000/gxp-bench"
+        },
+        {
+          "type": "github",
+          "id": "github:sushmitnitt/doc-qa-bot",
+          "url": "https://github.com/sushmitnitt/doc-qa-bot"
         }
       ]
     },
@@ -380533,6 +382091,11 @@
           "type": "github",
           "id": "github:adityapolai382-pixel/imdb-sentiment-rnn-benchmark",
           "url": "https://github.com/adityapolai382-pixel/imdb-sentiment-rnn-benchmark"
+        },
+        {
+          "type": "github",
+          "id": "github:sajjadmosaheb/persian-rag-eval",
+          "url": "https://github.com/sajjadmosaheb/persian-rag-eval"
         }
       ]
     },
@@ -383153,6 +384716,11 @@
           "type": "github",
           "id": "github:themalikfahid/leakage-aware-attack-classification",
           "url": "https://github.com/themalikfahid/leakage-aware-attack-classification"
+        },
+        {
+          "type": "github",
+          "id": "github:shiweidashuaige/memquake",
+          "url": "https://github.com/shiweidashuaige/memquake"
         }
       ]
     },
@@ -456433,7 +458001,7 @@
         "paper": "https://arxiv.org/abs/2606.20799",
         "pdf": "https://arxiv.org/pdf/2606.20799",
         "project": null,
-        "code": null,
+        "code": "https://github.com/Paulneumanndev/groundbench",
         "data": null
       },
       "motivation": "Generating visually consistent multi-shot videos remains an open challenge.",
@@ -456467,7 +458035,14 @@
       "reviewContext": {
         "abstract": "Generating visually consistent multi-shot videos remains an open challenge. As videos span more shots, inconsistencies can accumulate across shots, causing entities that reappear across shots -- characters, objects, and locations -- to drift away from how they first appear. We observe that viewers judge consistency by comparing each later appearance of an entity with its first clear appearance; the visual quality of this initial appearance sets the consistency ceiling for all that follows. Motivated by this, we present \\textbf{GroundShot}, a training-free, model-agnostic agentic framework for entity-grounded multi-shot generation. GroundShot builds an entity-level visual memory online from accepted generated shots: it schedules shots' generation order by their expected usefulness as entity references, grounds entities from generated videos, verifies their reliability before adding them to memory, and retrieves suitable entity references from memory before each shot is generated. To evaluate this entity-centered view of consistency, we further introduce \\textbf{GroundBench}, a diagnostic benchmark that measures consistency at the entity level while isolating controlled challenge dimensions. Experiments show that GroundShot improves multi-shot consistency over existing methods while requiring no additional training or model modification.",
         "comments": ""
-      }
+      },
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:paulneumanndev/groundbench",
+          "url": "https://github.com/Paulneumanndev/groundbench"
+        }
+      ]
     },
     {
       "id": "bm_freestyle-free-control-of-style-content-du_f5111fde",
@@ -508310,9 +509885,9 @@
   },
   "automaticAdmission": {
     "policy": "source-evidence-v2",
-    "evaluatedAt": "2026-12-19T06:42:51.874628Z",
+    "evaluatedAt": "2026-12-20T01:40:26.904000Z",
     "publishThreshold": 0.85,
-    "promoted": 35,
-    "remainingForAudit": 5552
+    "promoted": 22,
+    "remainingForAudit": 5569
   }
 }
