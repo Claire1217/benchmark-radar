@@ -10,25 +10,25 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 > This is a discovery index, not an endorsement or quality leaderboard. Ambiguous candidates are held for review, and missing resources remain unknown.
 
-**Snapshot:** 2026-12-21 · **Benchmark releases:** 3455
+**Snapshot:** 2026-12-20 · **Benchmark releases:** 3464
 
 ## Contents
 
 - [AI R&D & ML Engineering](#ai-rd--ml-engineering) (53)
 - [AI-Content Detection & Forensics](#ai-content-detection--forensics) (26)
-- [Abstract Reasoning & Planning](#abstract-reasoning--planning) (69)
+- [Abstract Reasoning & Planning](#abstract-reasoning--planning) (70)
 - [Agent Memory & Personalization](#agent-memory--personalization) (66)
 - [Agent Security & Prompt Injection](#agent-security--prompt-injection) (75)
-- [Agent Skills & Self-Improvement](#agent-skills--self-improvement) (36)
-- [Agentic Coding & SWE](#agentic-coding--swe) (138)
+- [Agent Skills & Self-Improvement](#agent-skills--self-improvement) (37)
+- [Agentic Coding & SWE](#agentic-coding--swe) (139)
 - [Chat, Writing & Preference](#chat,-writing--preference) (51)
 - [Code Generation](#code-generation) (95)
 - [Composite Indexes](#composite-indexes) (2)
-- [Computer Use & GUI Agents](#computer-use--gui-agents) (74)
+- [Computer Use & GUI Agents](#computer-use--gui-agents) (75)
 - [Cybersecurity & CTF](#cybersecurity--ctf) (38)
 - [Deep Research & Search](#deep-research--search) (64)
 - [Document Understanding & OCR](#document-understanding--ocr) (55)
-- [Engineering & Hardware Design](#engineering--hardware-design) (43)
+- [Engineering & Hardware Design](#engineering--hardware-design) (44)
 - [Factuality & Hallucination](#factuality--hallucination) (43)
 - [Finance & Law](#finance--law) (71)
 - [Forecasting & Time Series](#forecasting--time-series) (24)
@@ -36,12 +36,12 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 - [Image & Video Generation](#image--video-generation) (117)
 - [Image & Visual Reasoning](#image--visual-reasoning) (155)
 - [Instruction Following](#instruction-following) (25)
-- [Knowledge & Expert QA](#knowledge--expert-qa) (30)
+- [Knowledge & Expert QA](#knowledge--expert-qa) (32)
 - [Long Context](#long-context) (8)
 - [Math Reasoning](#math-reasoning) (38)
 - [Multi-Agent & Games](#multi-agent--games) (53)
 - [Multilingual & Translation](#multilingual--translation) (40)
-- [Other benchmark tasks](#other-benchmark-tasks) (224)
+- [Other benchmark tasks](#other-benchmark-tasks) (226)
 - [Professional & Enterprise Work](#professional--enterprise-work) (87)
 - [Robotics & Embodied AI](#robotics--embodied-ai) (220)
 - [Safety & Alignment](#safety--alignment) (114)
@@ -139,6 +139,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Abstract Reasoning & Planning
 
+- **SafeEnvBench** (2026-12-18) — Furthermore, we construct SafeEnvBench, a new benchmark to evaluate embodied LVLMs' safety across diverse multimodal environments, with human-curated, high-quality samples. [Paper](https://arxiv.org/abs/2612.29963) · [Code](https://github.com/Daisy-Zhang/CoEnv)
 - **RiverBio** (2026-12-14) — We introduce RiverBio, a counterfactual benchmark built from 3,267 fish environmental DNA samples across 1,300 Chinese river sites, paired with Sentinel-2 imagery and river-network records. [Paper](https://arxiv.org/abs/2612.21481)
 - **vEM-Bench** (2026-12-08) — To address this gap, we introduce vEM-Bench, a benchmark with 235 tasks from 16 data sources spanning five structural categories, including neurons, mitochondria, and synapses. [Paper](https://arxiv.org/abs/2612.12808) · [HF](https://huggingface.co/papers/2612.12808) · [Code](https://github.com/fenglingbai/vEM-Bench)
 - **TradeCraft** (2026-12-06) — We introduce TradeCraft, a benchmark for evaluating LLM agents as financial decision makers under modern, general-purpose agent harnesses. [Paper](https://arxiv.org/abs/2612.09395)
@@ -358,6 +359,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Agent Skills & Self-Improvement
 
+- **CHARM** (2026-12-18) — To investigate this phenomenon, we introduce CHARM (Capability-to-Harm Assessment of Robotic Manipulation), a benchmark for evaluating capability-to-harm generalization using matched benign-hazardous task pairs that rel… [Paper](https://arxiv.org/abs/2612.30271)
 - **FalseLead** (2026-12-14) — We introduce FALSELEAD, a benchmark that evaluates this ability using experimental records from a real language model training project. [Paper](https://arxiv.org/abs/2612.23467)
 - **MM-SkillBench** (2026-12-10) — To address this gap, we introduce MM-SkillBench, a large-scale multimodal skill benchmark. [Paper](https://arxiv.org/abs/2612.17174) · [Code](https://github.com/HiDream-ai/MM-SkillRouter)
 - **GDPJudgeBench** (2026-12-08) — To understand when skill evolution succeeds, we introduce GDPJudgeBench, a diagnostic benchmark for trajectory critique and validation. [Paper](https://arxiv.org/abs/2612.13587)
@@ -397,6 +399,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Agentic Coding & SWE
 
+- **DeeperSWE** (2026-12-18) — Auditing 12,550 failed assertions on our benchmark shows that 89.8% reflect requirements inferable from the issue and remaining code, and we exclude the remaining false-negative tests for accurate scoring. [Paper](https://arxiv.org/abs/2612.30583)
 - **TwinEnv-Bench** (2026-12-17) — We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and single-variable shifted Linux sandboxes under identical explicit-contract prompts, w… [Paper](https://arxiv.org/abs/2612.28863)
 - **DriveMirror** (2026-12-17) — We therefore introduce DriveMirror, a benchmark for constructing executable Blender scenes from complex real-world driving clips. [Paper](https://arxiv.org/abs/2612.29442) · [Code](https://github.com/H-EmbodVis/DriveMirror)
 - **SWE-sweep-GUI** (2026-12-15) — We propose SWE-sweep-GUI, a benchmark for evaluating the long-horizon autonomous testing ability of coding agents on real Linux desktop applications. [Paper](http://arxiv.org/abs/2612.23840v1) · [HF](https://huggingface.co/papers/2612.23840)
@@ -695,6 +698,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Computer Use & GUI Agents
 
+- **BioVirtualCellBench** (2026-12-18) — We introduce BioVirtualCellBench, a benchmark of 100 single-gene and two-gene perturbation tasks drawn from 15 public single-cell datasets across 9 studies, spanning CRISPR interference, CRISPR activation, open reading… [Paper](https://arxiv.org/abs/2612.30162) · [Data](https://huggingface.co/datasets/human-intelligence-ai/BioVirtualCellBench)
 - **DOE-Bench** (2026-12-17) — We introduce DOE-Benchmark to examine where this guidance holds and where case-specific checks are needed. [Paper](https://arxiv.org/abs/2612.28262)
 - **DuplexGUI** (2026-12-16) — We introduce DuplexGUI, a benchmark for full-duplex GUI interaction, where bidirectional communication proceeds concurrently with task execution. [Paper](https://arxiv.org/abs/2612.26760)
 - **ClickWise** (2026-12-07) — We introduce ClickWise, a benchmark of 3,473 instruction-screenshot pairs from 97 real applications, to evaluate grounding on actionability: a model should click a target if it is visible, reachable, and enabled in the… [Paper](https://arxiv.org/abs/2612.11116) · [HF](https://huggingface.co/papers/2612.11116) · [Code](https://github.com/yoonsik-park/clickwise)
@@ -938,6 +942,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Engineering & Hardware Design
 
+- **PrimePCB** (2026-12-18) — To bridge this gap, we present PrimePCB, a benchmark derived from real-world open hardware that challenges agents to place and route unrouted, scrambled boards from scratch under strict conjunctive acceptance across fou… [Paper](https://arxiv.org/abs/2612.31262)
 - **PeptSol** (2026-12-14) — We introduce PeptSol, an open benchmark of 1388 hand-curated protected-peptide solubility observations with chemistry-aware splits and strong fingerprint baselines. [Paper](https://arxiv.org/abs/2612.22369) · [HF](https://huggingface.co/papers/2612.22369)
 - **DeepPCB** (2026-12-14) — DeepPCB is a benchmark of 14 printed circuit board (PCB) layout tasks drawn from 11 open-source hardware designs. [Paper](https://arxiv.org/abs/2612.22897) · [Code](https://github.com/arx-lab/deeppcb)
 - **SILICONBENCH** (2026-12-13) — We introduce SILICONBENCH, a full-stack hardware agent benchmark of 94 repository-level tasks curated from 30 real-world open-source SystemVerilog repositories and packaged in the standardized Harbor architecture. [Paper](https://arxiv.org/abs/2612.20526)
@@ -1578,6 +1583,8 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Knowledge & Expert QA
 
+- **SonoArena** (2026-12-18) — Building on this formulation, we introduce SonoArena, an interactive benchmark in which ultrasound agents sequentially acquire diagnostic evidence and decide what to report. [Paper](https://arxiv.org/abs/2612.30897) · [Code](https://github.com/ale256/SonoArena)
+- **Patch-Bench** (2026-12-18) — Following Workflow Analyzer, we present Patch-Bench, which contains 100 synthetic coding tasks constructed from existing skill-use tasks with functionally benign but security-relevant minimization requirements. [Paper](https://arxiv.org/abs/2612.30302) · [Code](https://github.com/teapotliid/patchbench)
 - **SMF-Bench** (2026-12-15) — We introduce SMF-Bench, the first LLM knowledge benchmark for sheet metal forming, with 2,839 questions that are each traced to a page of their source, and use it to assess ten proprietary and open-weight LLMs. [Paper](http://arxiv.org/abs/2612.23759v1)
 - **OmniMRExam** (2026-12-15) — To address this gap, we introduce OmniMRExam, a large-scale, multicenter MRI benchmark comprising 4,177 examinations, 44,140 3D image volumes, and 8,500 vision-language tasks from over 15 clinical centers, covering 53 a… [Paper](http://arxiv.org/abs/2612.24124v1) · [Code](https://github.com/Frankenstein2026/OmniMRExam)
 - **MI-MMSearch** (2026-12-10) — To quantify these limitations, we introduce MI-MMSearch, a benchmark of 339 questions spanning 1-image, 2-image, and 3-image settings. [Paper](https://arxiv.org/abs/2612.17347) · [HF](https://huggingface.co/papers/2612.17347)
@@ -1763,6 +1770,8 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 ## Other benchmark tasks
 
 - **ODADi** (2026-12-18) — We introduce ODADi, the first open benchmark for joint online detection and attribution of forest disturbances, assembling 5.0M Sentinel-1 and 1.5M Sentinel-2 images into expert-annotated, multi-year time series monitor… [Paper](https://arxiv.org/abs/2612.29827)
+- **LR-Bench** (2026-12-18) — To diagnose this failure, we introduce LR-Bench, a benchmark of 8,048 human-annotated binary QA pairs over 2,942 in-the-wild images and 1,809 video clips, spanning appearance, action & pose, spatial relation, and tempor… [Paper](https://arxiv.org/abs/2612.30357)
+- **CoTWatch** (2026-12-18) — To facilitate our experiments, we introduce CoTWatch, a benchmark of seven mid-reasoning monitoring tasks labeled by the monitored model's own behavior, with a multilingual split in Chinese, German, Persian, and Swahili. [Paper](https://arxiv.org/abs/2612.30946)
 - **Iditarod** (2026-12-17) — We address this gap with Iditarod, the first multitask benchmark for distributed trace representation learning on real-world data. [Paper](https://arxiv.org/abs/2612.29133) · [HF](https://huggingface.co/papers/2612.29133)
 - **FrontierCutBench** (2026-12-17) — We introduce FrontierCutBench, an end-to-end benchmark of 225 real-world tasks across 9 categories spanning everyday post-production on short-to-long audiovisual footage alongside frontier Code2Video and programmatic cr… [Paper](https://arxiv.org/abs/2612.29424) · [HF](https://huggingface.co/papers/2612.29424)
 - **CryptoBench-SC** (2026-12-17) — We present CryptoBench-SC, a verifiable execution-based benchmark for evaluating agents in symmetric cryptanalysis. [Paper](https://arxiv.org/abs/2612.29063)
