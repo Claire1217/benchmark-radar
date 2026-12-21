@@ -10,7 +10,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 > This is a discovery index, not an endorsement or quality leaderboard. Ambiguous candidates are held for review, and missing resources remain unknown.
 
-**Snapshot:** 2026-12-21 · **Benchmark releases:** 3454
+**Snapshot:** 2026-12-20 · **Benchmark releases:** 3455
 
 ## Contents
 
@@ -41,7 +41,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 - [Math Reasoning](#math-reasoning) (38)
 - [Multi-Agent & Games](#multi-agent--games) (53)
 - [Multilingual & Translation](#multilingual--translation) (40)
-- [Other benchmark tasks](#other-benchmark-tasks) (223)
+- [Other benchmark tasks](#other-benchmark-tasks) (224)
 - [Professional & Enterprise Work](#professional--enterprise-work) (87)
 - [Robotics & Embodied AI](#robotics--embodied-ai) (220)
 - [Safety & Alignment](#safety--alignment) (114)
@@ -1762,6 +1762,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Other benchmark tasks
 
+- **ODADi** (2026-12-18) — We introduce ODADi, the first open benchmark for joint online detection and attribution of forest disturbances, assembling 5.0M Sentinel-1 and 1.5M Sentinel-2 images into expert-annotated, multi-year time series monitor… [Paper](https://arxiv.org/abs/2612.29827)
 - **Iditarod** (2026-12-17) — We address this gap with Iditarod, the first multitask benchmark for distributed trace representation learning on real-world data. [Paper](https://arxiv.org/abs/2612.29133) · [HF](https://huggingface.co/papers/2612.29133)
 - **FrontierCutBench** (2026-12-17) — We introduce FrontierCutBench, an end-to-end benchmark of 225 real-world tasks across 9 categories spanning everyday post-production on short-to-long audiovisual footage alongside frontier Code2Video and programmatic cr… [Paper](https://arxiv.org/abs/2612.29424) · [HF](https://huggingface.co/papers/2612.29424)
 - **CryptoBench-SC** (2026-12-17) — We present CryptoBench-SC, a verifiable execution-based benchmark for evaluating agents in symmetric cryptanalysis. [Paper](https://arxiv.org/abs/2612.29063)
