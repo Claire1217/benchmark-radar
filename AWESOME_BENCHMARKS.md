@@ -10,7 +10,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 > This is a discovery index, not an endorsement or quality leaderboard. Ambiguous candidates are held for review, and missing resources remain unknown.
 
-**Snapshot:** 2026-12-20 · **Benchmark releases:** 3464
+**Snapshot:** 2026-12-21 · **Benchmark releases:** 3464
 
 ## Contents
 
@@ -942,7 +942,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Engineering & Hardware Design
 
-- **PrimePCB** (2026-12-18) — To bridge this gap, we present PrimePCB, a benchmark derived from real-world open hardware that challenges agents to place and route unrouted, scrambled boards from scratch under strict conjunctive acceptance across fou… [Paper](https://arxiv.org/abs/2612.31262)
+- **PrimePCB** (2026-12-18) — To bridge this gap, we present PrimePCB, a benchmark derived from real-world open hardware that challenges agents to place and route unrouted, scrambled boards from scratch under strict conjunctive acceptance across fou… [Paper](https://arxiv.org/abs/2612.31262) · [HF](https://huggingface.co/papers/2612.31262)
 - **PeptSol** (2026-12-14) — We introduce PeptSol, an open benchmark of 1388 hand-curated protected-peptide solubility observations with chemistry-aware splits and strong fingerprint baselines. [Paper](https://arxiv.org/abs/2612.22369) · [HF](https://huggingface.co/papers/2612.22369)
 - **DeepPCB** (2026-12-14) — DeepPCB is a benchmark of 14 printed circuit board (PCB) layout tasks drawn from 11 open-source hardware designs. [Paper](https://arxiv.org/abs/2612.22897) · [Code](https://github.com/arx-lab/deeppcb)
 - **SILICONBENCH** (2026-12-13) — We introduce SILICONBENCH, a full-stack hardware agent benchmark of 94 repository-level tasks curated from 30 real-world open-source SystemVerilog repositories and packaged in the standardized Harbor architecture. [Paper](https://arxiv.org/abs/2612.20526)
@@ -1771,7 +1771,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 - **ODADi** (2026-12-18) — We introduce ODADi, the first open benchmark for joint online detection and attribution of forest disturbances, assembling 5.0M Sentinel-1 and 1.5M Sentinel-2 images into expert-annotated, multi-year time series monitor… [Paper](https://arxiv.org/abs/2612.29827)
 - **LR-Bench** (2026-12-18) — To diagnose this failure, we introduce LR-Bench, a benchmark of 8,048 human-annotated binary QA pairs over 2,942 in-the-wild images and 1,809 video clips, spanning appearance, action & pose, spatial relation, and tempor… [Paper](https://arxiv.org/abs/2612.30357)
-- **CoTWatch** (2026-12-18) — To facilitate our experiments, we introduce CoTWatch, a benchmark of seven mid-reasoning monitoring tasks labeled by the monitored model's own behavior, with a multilingual split in Chinese, German, Persian, and Swahili. [Paper](https://arxiv.org/abs/2612.30946)
+- **CoTWatch** (2026-12-18) — To facilitate our experiments, we introduce CoTWatch, a benchmark of seven mid-reasoning monitoring tasks labeled by the monitored model's own behavior, with a multilingual split in Chinese, German, Persian, and Swahili. [Paper](https://arxiv.org/abs/2612.30946) · [HF](https://huggingface.co/papers/2612.30946) · [Code](https://github.com/namazifard/cotwatch)
 - **Iditarod** (2026-12-17) — We address this gap with Iditarod, the first multitask benchmark for distributed trace representation learning on real-world data. [Paper](https://arxiv.org/abs/2612.29133) · [HF](https://huggingface.co/papers/2612.29133)
 - **FrontierCutBench** (2026-12-17) — We introduce FrontierCutBench, an end-to-end benchmark of 225 real-world tasks across 9 categories spanning everyday post-production on short-to-long audiovisual footage alongside frontier Code2Video and programmatic cr… [Paper](https://arxiv.org/abs/2612.29424) · [HF](https://huggingface.co/papers/2612.29424)
 - **CryptoBench-SC** (2026-12-17) — We present CryptoBench-SC, a verifiable execution-based benchmark for evaluating agents in symmetric cryptanalysis. [Paper](https://arxiv.org/abs/2612.29063)

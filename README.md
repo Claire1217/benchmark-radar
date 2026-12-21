@@ -26,7 +26,7 @@
 ## Hot this month
 
 <!-- GENERATED_OVERVIEW_START -->
-<sub>Updated 2026-12-20 · benchmarks first released in December 2026</sub>
+<sub>Updated 2026-12-21 · benchmarks first released in December 2026</sub>
 
 | # | Benchmark | Field | Public signals |
 |---:|---|---|---|
@@ -38,8 +38,8 @@
 | 6 | **OpticsLab**<br><sub>[Paper](https://arxiv.org/abs/2612.13082) · [Code](https://github.com/qhjqhj00/OpticsLab)</sub> | Science | 49 HF votes · 44 GitHub stars |
 | 7 | **AS1Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.22634)</sub> | Agent Memory & Personalization | 14 HF votes · 903 dataset downloads |
 | 8 | **TWMI-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.13699) · [Code](https://github.com/lxysl/TWMI-Bench)</sub> | Image & Visual Reasoning | 39 HF votes · 44 GitHub stars |
-| 9 | **HieraSIA-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.16110)</sub> | Image & Visual Reasoning | 517 dataset downloads |
-| 10 | **Cooperation Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.15271)</sub> | Multi-Agent & Games | 2 HF votes · 7,716 dataset downloads |
+| 9 | **BioVirtualCellBench**<br><sub>[Paper](https://arxiv.org/abs/2612.30162)</sub> | Computer Use & GUI Agents | 623 dataset downloads |
+| 10 | **HieraSIA-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.16110)</sub> | Image & Visual Reasoning | 517 dataset downloads |
 
 ### Explore the library
 
