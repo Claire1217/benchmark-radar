@@ -10,7 +10,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 > This is a discovery index, not an endorsement or quality leaderboard. Ambiguous candidates are held for review, and missing resources remain unknown.
 
-**Snapshot:** 2026-12-21 · **Benchmark releases:** 3492
+**Snapshot:** 2026-12-22 · **Benchmark releases:** 3492
 
 ## Contents
 
@@ -1405,7 +1405,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Image & Visual Reasoning
 
-- **VS-Code Bench** (2026-12-21) — To study how well coding agents turn reasoning into visual outputs through code, we introduce ViSual-Code Bench (VS-Code Bench), extending multimodal evaluation beyond visual understanding to visual production and pixel… [Paper](https://arxiv.org/abs/2612.34255) · [Code](https://github.com/Zed-deZ/VS-Code-Bench) · [Data](https://huggingface.co/datasets/galaxyKr/VS-Code-Bench)
+- **VS-Code Bench** (2026-12-21) — To study how well coding agents turn reasoning into visual outputs through code, we introduce ViSual-Code Bench (VS-Code Bench), extending multimodal evaluation beyond visual understanding to visual production and pixel… [Paper](https://arxiv.org/abs/2612.34255) · [HF](https://huggingface.co/papers/2612.34255) · [Code](https://github.com/Zed-deZ/VS-Code-Bench) · [Data](https://huggingface.co/datasets/galaxyKr/VS-Code-Bench)
 - **SpecuSpace** (2026-12-20) — We introduce SpecuSpace, a benchmark for spatial reasoning with reflections, with 14.3K questions over 20 subtasks in five dimensions on lab RGB-D recordings and in-the-wild photos. [Paper](https://arxiv.org/abs/2612.33040)
 - **PlotTwist** (2026-12-20) — We introduce PlotTwist, a benchmark of 178 multiple-choice visual riddles for studying how models weigh such evidence. [Paper](https://arxiv.org/abs/2612.33210) · [Code](https://github.com/ASDAFI/PlotTwist) · [Data](https://huggingface.co/datasets/AliSadafi/PlotTwist)
 - **The Unified IQA Benchmark** (2026-12-16) — We present the Unified IQA Benchmark (UIB), which treats 14 subjective datasets as measurements of one quantity, guided by perceptual sensitivity. [Paper](https://arxiv.org/abs/2612.26873) · [Code](https://github.com/Rietta5/uib-benchmark)
@@ -1566,7 +1566,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Instruction Following
 
-- **RealQ-Bench** (2026-12-21) — We introduce RealQ-Bench, a benchmark of 20 quantum laboratory workflows spanning eight task families. [Paper](https://arxiv.org/abs/2612.34082) · [Data](https://huggingface.co/datasets/RealQ-Bench/RealQ-Bench)
+- **RealQ-Bench** (2026-12-21) — We introduce RealQ-Bench, a benchmark of 20 quantum laboratory workflows spanning eight task families. [Paper](https://arxiv.org/abs/2612.34082) · [HF](https://huggingface.co/papers/2612.34082) · [Data](https://huggingface.co/datasets/RealQ-Bench/RealQ-Bench)
 - **REGENUI-BENCH** (2026-12-11) — We introduce ReGenUI-Bench, an interactive benchmark of 50 counterfactual stable/reversal task pairs that tests whether GenUI agents keep decisions correct as specifications evolve. [Paper](https://arxiv.org/abs/2612.18589)
 - **AgentEOS-Bench** (2026-12-04) — To address these issues, we introduce AgentEOS-Bench, a benchmark for evaluating LLM agents on multi-satellite scheduling. [Paper](https://arxiv.org/abs/2612.07180) · [Code](https://github.com/YYan99/AgentEOS-Bench)
 - **PLAIDEval** (2026-12-03) — To address these gaps, we introduce PLAIDEval, a benchmark of 1,450 items in five splits: Base, Reason, ICL, Agentic, and Unsolvable. [Paper](https://arxiv.org/abs/2612.06258) · [HF](https://huggingface.co/papers/2612.06258) · [Code](https://github.com/IBM/PLAIDEval)
@@ -1782,7 +1782,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Other benchmark tasks
 
-- **SciDet-Bench** (2026-12-21) — To address this gap, we introduce SciDet-Bench, a benchmark in which eight generators perform four academic writing tasks on the same 1,000 human-written paragraphs, and six humanizers independently rewrite the resultin… [Paper](https://arxiv.org/abs/2612.35160)
+- **SciDet-Bench** (2026-12-21) — To address this gap, we introduce SciDet-Bench, a benchmark in which eight generators perform four academic writing tasks on the same 1,000 human-written paragraphs, and six humanizers independently rewrite the resultin… [Paper](https://arxiv.org/abs/2612.35160) · [HF](https://huggingface.co/papers/2612.35160) · [Code](https://github.com/SpeedAI-Lab/SciDet-Bench)
 - **CURB** (2026-12-21) — We present CURB, a continual learning benchmark for vehicle motion forecasting. [Paper](https://arxiv.org/abs/2612.34413)
 - **UConStance** (2026-12-20) — To address this gap, we introduce UConStance, a user-level conversational stance detection benchmark containing 2,250 conversations, 204,803 utterances, 10,328 annotated users, and 19,648 evidence annotations. [Paper](https://arxiv.org/abs/2612.33653) · [Code](https://github.com/xyfyyds/UconStance)
 - **ODADi** (2026-12-18) — We introduce ODADi, the first open benchmark for joint online detection and attribution of forest disturbances, assembling 5.0M Sentinel-1 and 1.5M Sentinel-2 images into expert-annotated, multi-year time series monitor… [Paper](https://arxiv.org/abs/2612.29827)
