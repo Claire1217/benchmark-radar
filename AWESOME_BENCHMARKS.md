@@ -10,7 +10,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 > This is a discovery index, not an endorsement or quality leaderboard. Ambiguous candidates are held for review, and missing resources remain unknown.
 
-**Snapshot:** 2026-12-21 · **Benchmark releases:** 3471
+**Snapshot:** 2026-12-22 · **Benchmark releases:** 3471
 
 ## Contents
 
@@ -400,7 +400,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 ## Agentic Coding & SWE
 
 - **DeeperSWE** (2026-12-18) — Auditing 12,550 failed assertions on our benchmark shows that 89.8% reflect requirements inferable from the issue and remaining code, and we exclude the remaining false-negative tests for accurate scoring. [Paper](https://arxiv.org/abs/2612.30583)
-- **TwinEnv-Bench** (2026-12-17) — We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and single-variable shifted Linux sandboxes under identical explicit-contract prompts, w… [Paper](https://arxiv.org/abs/2612.28863)
+- **TwinEnv-Bench** (2026-12-17) — We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and single-variable shifted Linux sandboxes under identical explicit-contract prompts, w… [Paper](https://arxiv.org/abs/2612.28863) · [HF](https://huggingface.co/papers/2612.28863) · [Code](https://github.com/TraceLite-AI/TwinEnv-Bench)
 - **DriveMirror** (2026-12-17) — We therefore introduce DriveMirror, a benchmark for constructing executable Blender scenes from complex real-world driving clips. [Paper](https://arxiv.org/abs/2612.29442) · [Code](https://github.com/H-EmbodVis/DriveMirror)
 - **SWE-sweep-GUI** (2026-12-15) — We propose SWE-sweep-GUI, a benchmark for evaluating the long-horizon autonomous testing ability of coding agents on real Linux desktop applications. [Paper](http://arxiv.org/abs/2612.23840v1) · [HF](https://huggingface.co/papers/2612.23840)
 - **SWE-Quant** (2026-12-14) — To fill this gap, we introduce SWE-Quant, a PR-grounded benchmark of 200 real-world 2026 tasks across 12 institutional quantitative repositories and 26,847 executable tests, evaluated offline under fail-closed grading w… [Paper](https://arxiv.org/abs/2612.21946) · [HF](https://huggingface.co/papers/2612.21946)
@@ -886,7 +886,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 - **LadderTox** (2026-12-15) — We introduce LadderTox, a benchmark of 2,600 YouTube comments with 15,900 human judgments and 39,000 responses from five open-weight multimodal models. [Paper](http://arxiv.org/abs/2612.24710v1)
 - **CMO-Bench** (2026-12-14) — This paper introduces CMO-Bench, a benchmark designed to evaluate AI agents on decision-time marketing judgment across the full digital campaign lifecycle. [Paper](https://arxiv.org/abs/2612.22656) · [HF](https://huggingface.co/papers/2612.22656)
-- **RoboKata-Bench** (2026-12-07) — To measure demonstration use, we build RoboKata-Bench, which fixes the query scene, changes the demonstration along five axes, and counts a trial as a strict success only if the robot passes the demonstrated waypoints. [Paper](https://arxiv.org/abs/2612.11911)
+- **RoboKata-Bench** (2026-12-07) — To measure demonstration use, we build RoboKata-Bench, which fixes the query scene, changes the demonstration along five axes, and counts a trial as a strict success only if the robot passes the demonstrated waypoints. [Paper](https://arxiv.org/abs/2612.11911) · [HF](https://huggingface.co/papers/2612.11911)
 - **CLoVR-Bench** (2026-12-06) — We introduce CLoVR-Bench, a comprehensive benchmark for Cross-Long-Video Reasoning with 2,000 expert-annotated QA pairs over 400 long-form videos. [Paper](https://arxiv.org/abs/2612.09789) · [HF](https://huggingface.co/papers/2612.09789)
 - **EgoLayout-Bench** (2026-12-05) — To examine whether vision-language models can generate EgoLayout, we introduce EgoLayout-Bench, which evaluates spatial attribute recovery for 7,240 specified objects across 1,584 scenes from two or three egocentric ima… [Paper](https://arxiv.org/abs/2612.08858) · [HF](https://huggingface.co/papers/2612.08858)
 - **DemoShift-Bench** (2026-12-05) — To this end, we introduce DemoShift-Bench, which pairs real human recordings with manipulation tasks and applies controlled shifts along five axes: camera viewpoint (top-view, third-person, and handheld), execution spee… [Paper](https://arxiv.org/abs/2612.08887) · [HF](https://huggingface.co/papers/2612.08887) · [Code](https://github.com/MYMY-young/DemoShift-Bench)
@@ -1138,7 +1138,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 ## Health & Medicine
 
 - **Juno** (2026-12-17) — No benchmark exists for evaluating such models on breast MRI tasks. [Paper](https://arxiv.org/abs/2612.29117) · [HF](https://huggingface.co/papers/2612.29117)
-- **ClinTRACE** (2026-12-17) — To address this gap, we introduce ClinTRACE, a longitudinal clinical reasoning benchmark built from live, multi-expert discussions of real-world cases. [Paper](https://arxiv.org/abs/2612.29148)
+- **ClinTRACE** (2026-12-17) — To address this gap, we introduce ClinTRACE, a longitudinal clinical reasoning benchmark built from live, multi-expert discussions of real-world cases. [Paper](https://arxiv.org/abs/2612.29148) · [HF](https://huggingface.co/papers/2612.29148)
 - **Triptych** (2026-12-16) — We introduce Triptych, a repository-level benchmark that annotates each of 130 RTL bugs with three linked references, namely its root-cause statements, a violation-detecting assertion, and positive/negative stimuli. [Paper](https://arxiv.org/abs/2612.26821)
 - **BrainTRACE v2** (2026-12-16) — To bridge these gaps, we introduce BrainTRACE v2, the first benchmark to evaluate clinical brain MRI reading from initial triage to fact-scored longitudinal reports. [Paper](https://arxiv.org/abs/2612.27086)
 - **CPGTrajBench** (2026-12-15) — For evaluating dynamic decision trajectories, we introduce CPGTrajBench, a multimodal executable benchmark in which evidence is progressively revealed through agent actions. [Paper](http://arxiv.org/abs/2612.23986v1)
@@ -2135,7 +2135,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 - **EmbodiedMonitor** (2026-11-27) — We introduce EmbodiedMonitor, a benchmark for self-monitoring before, during, and after task execution. [Paper](https://arxiv.org/abs/2611.37053)
 - **DUET-Bench** (2026-11-27) — To systematically test planning under heterogeneous uncertainty, we introduce DUET-Bench, a benchmark built on BEHAVIOR-1K with eight household task families, where the initial configuration, the goal interpretation, or… [Paper](https://arxiv.org/abs/2611.37955)
 - **FailPoint-X** (2026-11-25) — We introduce FailPoint-X, a benchmark for offline VLA post-training with human takeovers. [Paper](https://arxiv.org/abs/2611.33769) · [Code](https://github.com/yujieyan81/failpoint-x)
-- **Roboclock** (2026-11-24) — We present RoboClock, a unified benchmark for time-aware robotic manipulation featuring 60 tasks across five application domains. [Paper](https://arxiv.org/abs/2611.32233)
+- **Roboclock** (2026-11-24) — We present RoboClock, a unified benchmark for time-aware robotic manipulation featuring 60 tasks across five application domains. [Paper](https://arxiv.org/abs/2611.32233) · [HF](https://huggingface.co/papers/2611.32233)
 - **MRBench** (2026-11-24) — We introduce MRBench, a benchmark for physical necessity reasoning in heterogeneous multi-robot manipulation. [Paper](https://arxiv.org/abs/2611.32803) · [HF](https://huggingface.co/papers/2611.32803)
 - **Lost on Campus** (2026-11-24) — In light of this, we present Lost on Campus, a benchmark for evaluating ESR in large-scale real-world outdoor 3D environments reconstructed by 3D Gaussian Splatting. [Paper](https://arxiv.org/abs/2611.33145) · [HF](https://huggingface.co/papers/2611.33145) · [Code](https://github.com/dyfcalid/Lost-on-Campus)
 - **Follow-Bench** (2026-11-24) — We introduce Follow-Bench 2.0, an end-to-end 3D benchmark for evaluating socially-aware RPF under coupled perception--planning challenges. [Paper](https://arxiv.org/abs/2611.32579)
@@ -2433,7 +2433,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 ## Science
 
 - **MisLocus** (2026-12-17) — We introduce MisLocus, a single-cell imaging benchmark for variant-induced protein mislocalization. [Paper](https://arxiv.org/abs/2612.29218) · [HF](https://huggingface.co/papers/2612.29218) · [Code](https://github.com/carpenter-shen-lab/mislocus) · [Data](https://huggingface.co/datasets/carpenter-shen-lab/MisLocus)
-- **EarthDataBench** (2026-12-17) — We introduce EarthDataBench, a benchmark of 40 executable, paper-derived tasks spanning seven Earth-science topics and diverse data sources, processing mechanisms, and product types. [Paper](https://arxiv.org/abs/2612.29183)
+- **EarthDataBench** (2026-12-17) — We introduce EarthDataBench, a benchmark of 40 executable, paper-derived tasks spanning seven Earth-science topics and diverse data sources, processing mechanisms, and product types. [Paper](https://arxiv.org/abs/2612.29183) · [HF](https://huggingface.co/papers/2612.29183)
 - **SeeChem** (2026-12-09) — We introduce SeeChem, a diagnostic benchmark for evaluating 3D molecular reasoning in VLMs. [Paper](https://arxiv.org/abs/2612.14655)
 - **OpticsLab** (2026-12-08) — Moving evaluation from reasoning to hands-on experimentation, we introduce OpticsLab, an interactive benchmark testing whether LLM agents can run laboratory experiments. [Paper](https://arxiv.org/abs/2612.13082) · [HF](https://huggingface.co/papers/2612.13082) · [Code](https://github.com/qhjqhj00/OpticsLab)
 - **AI4Sci-Bench** (2026-12-08) — We introduce AI4Sci-Bench, a benchmark of 100 end-to-end analysis tasks built with scientists and principal investigators from more than 10 universities, institutes, and national laboratories. [Paper](https://arxiv.org/abs/2612.13502) · [HF](https://huggingface.co/papers/2612.13502)
