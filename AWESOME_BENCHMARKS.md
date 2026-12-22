@@ -10,7 +10,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 > This is a discovery index, not an endorsement or quality leaderboard. Ambiguous candidates are held for review, and missing resources remain unknown.
 
-**Snapshot:** 2026-12-21 · **Benchmark releases:** 3464
+**Snapshot:** 2026-12-21 · **Benchmark releases:** 3471
 
 ## Contents
 
@@ -28,7 +28,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 - [Cybersecurity & CTF](#cybersecurity--ctf) (38)
 - [Deep Research & Search](#deep-research--search) (64)
 - [Document Understanding & OCR](#document-understanding--ocr) (55)
-- [Engineering & Hardware Design](#engineering--hardware-design) (44)
+- [Engineering & Hardware Design](#engineering--hardware-design) (45)
 - [Factuality & Hallucination](#factuality--hallucination) (43)
 - [Finance & Law](#finance--law) (71)
 - [Forecasting & Time Series](#forecasting--time-series) (24)
@@ -43,11 +43,11 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 - [Multilingual & Translation](#multilingual--translation) (40)
 - [Other benchmark tasks](#other-benchmark-tasks) (226)
 - [Professional & Enterprise Work](#professional--enterprise-work) (87)
-- [Robotics & Embodied AI](#robotics--embodied-ai) (220)
-- [Safety & Alignment](#safety--alignment) (114)
+- [Robotics & Embodied AI](#robotics--embodied-ai) (222)
+- [Safety & Alignment](#safety--alignment) (115)
 - [Science](#science) (157)
-- [Spatial & 3D Reasoning](#spatial--3d-reasoning) (98)
-- [Speech & Audio](#speech--audio) (68)
+- [Spatial & 3D Reasoning](#spatial--3d-reasoning) (100)
+- [Speech & Audio](#speech--audio) (69)
 - [Tool Use & Function Calling](#tool-use--function-calling) (79)
 - [Video Understanding](#video-understanding) (111)
 - [World Models & Physical Understanding](#world-models--physical-understanding) (47)
@@ -942,6 +942,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Engineering & Hardware Design
 
+- **AMHSTrafficLab** (2026-12-19) — We introduce AMHSTrafficLab, an industrial benchmark for reproducibly evaluating routing and regional traffic control in large-scale AMHS. [Paper](https://arxiv.org/abs/2612.32236)
 - **PrimePCB** (2026-12-18) — To bridge this gap, we present PrimePCB, a benchmark derived from real-world open hardware that challenges agents to place and route unrouted, scrambled boards from scratch under strict conjunctive acceptance across fou… [Paper](https://arxiv.org/abs/2612.31262) · [HF](https://huggingface.co/papers/2612.31262)
 - **PeptSol** (2026-12-14) — We introduce PeptSol, an open benchmark of 1388 hand-curated protected-peptide solubility observations with chemistry-aware splits and strong fingerprint baselines. [Paper](https://arxiv.org/abs/2612.22369) · [HF](https://huggingface.co/papers/2612.22369)
 - **DeepPCB** (2026-12-14) — DeepPCB is a benchmark of 14 printed circuit board (PCB) layout tasks drawn from 11 open-source hardware designs. [Paper](https://arxiv.org/abs/2612.22897) · [Code](https://github.com/arx-lab/deeppcb)
@@ -2088,6 +2089,8 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Robotics & Embodied AI
 
+- **UAV-RVOS** (2026-12-19) — To investigate this setting, we introduce UAV-RVOS, a benchmark comprising 671 real-world UAV videos, 1,899 video-text-mask pairs, and 93,178 uniquely annotated sampled frames with human-written referring expressions. [Paper](https://arxiv.org/abs/2612.31850)
+- **TriNav-UAV** (2026-12-19) — To address this limitation, we introduce TriNav-UAV, a unified benchmark connecting the three tasks through paired trajectories. [Paper](https://arxiv.org/abs/2612.32189)
 - **ForceLab** (2026-12-17) — We introduce ForceLab, an eight-task simulation benchmark spanning stable holding, contact sensing and regulation, constrained assembly, and sustained sliding contact. [Paper](https://arxiv.org/abs/2612.28978) · [Code](https://github.com/Linqi-Han/ForceLab)
 - **RoboRookie** (2026-12-16) — We introduce RoboRookie, a photorealistic dual-arm tabletop manipulation benchmark for generalist multimodal agents. [Paper](https://arxiv.org/abs/2612.26252) · [HF](https://huggingface.co/papers/2612.26252)
 - **LIBERO-Belt** (2026-12-16) — We present LIBERO-Belt, a simulated benchmark that extends LIBERO along two time axes to measure where current models stand. [Paper](https://arxiv.org/abs/2612.25945)
@@ -2311,6 +2314,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Safety & Alignment
 
+- **MedBiasBench** (2026-12-19) — We introduce MedBiasBench, a medical benchmark for automatically estimating demographic and social bias in LLMs, comprising 261 clinical prompts written by experts across six bias categories (including gender, age, race… [Paper](https://arxiv.org/abs/2612.32087) · [Code](https://github.com/raduionescu/MedBiasBench/)
 - **CareCall-Bench** (2026-12-10) — We introduce CareCall-Bench, an open benchmark of simulated hospital front-desk calls built on $\tau^2$-bench. [Paper](https://arxiv.org/abs/2612.16375) · [Code](https://github.com/surgy-health/carecall-bench)
 - **ScamWeb** (2026-12-01) — We present ScamWeb, a high-quality multimodal and multilingual benchmark for cyber-enabled fraud webpages. [Paper](https://arxiv.org/abs/2612.01254)
 - **TACT-Bench** (2026-11-24) — To fill this gap, we introduce TACT-Bench, a stateful benchmark built around scenario-specific stories, personas, manipulation tactics, and response-adaptive escalation. [Paper](https://arxiv.org/abs/2611.31756) · [Code](https://github.com/IliaHashemiRad/TACTBench)
@@ -2588,6 +2592,8 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Spatial & 3D Reasoning
 
+- **MTS-Bench** (2026-12-20) — We introduce MTS-Bench (Mind the Space Benchmark), which evaluates this distinction through interventions whose task-supported spatial consequences are not fully narrated in the prompt. [Paper](https://arxiv.org/abs/2612.32905)
+- **NetSpace-Bench** (2026-12-19) — To support these practical applications, we introduce NetSpace-Bench, an application-oriented benchmark that identifies modeling weaknesses of existing methods and guides the further direction by jointly evaluating mode… [Paper](https://arxiv.org/abs/2612.31914)
 - **WellLogBench** (2026-12-17) — We introduce WellLogBench, the first expert-reviewed benchmark for this task, built with over 1,000 hours of expert review: 1,075 validated QA pairs across six petrophysical categories and three reasoning levels, from s… [Paper](https://arxiv.org/abs/2612.29327) · [HF](https://huggingface.co/papers/2612.29327) · [Code](https://github.com/sambalshikhar/WelllLogBench) · [Data](https://huggingface.co/datasets/EnergyAI-MBZUAI/WellLogBench)
 - **SeaRaV** (2026-12-17) — To address these issues, this paper introduces SeaRaV, a maritime radar-vision benchmark, and proposes a geometry-guided radar-centric fusion framework. [Paper](https://arxiv.org/abs/2612.28132)
 - **ARC-AGI-3D** (2026-12-17) — We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. [Paper](https://arxiv.org/abs/2612.28817) · [HF](https://huggingface.co/papers/2612.28817) · [Code](https://github.com/Tulirous/ARC-AGI-3D)
@@ -2689,6 +2695,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Speech & Audio
 
+- **DuplexCUA-Bench** (2026-12-19) — We introduce DuplexCUA-Bench, a bilingual benchmark for evaluating full-duplex voice agents across 15 Web and 14 native macOS applications. [Paper](https://arxiv.org/abs/2612.32416)
 - **DECIDE Benchmark** (2026-12-17) — We introduce DECIDE, a benchmark for evaluating audio decision models on grounded tasks with real-world complexity. [Paper](https://arxiv.org/abs/2612.28106) · [HF](https://huggingface.co/papers/2612.28106) · [Code](https://github.com/tazolabs/DECIDE)
 - **FluentS2STBench** (2026-12-16) — We introduce \textbf{FluentS2STBench}, a benchmark for playback continuity covering 13 subsets of RealSI, ACL~60/60, and FLEURS. [Paper](https://arxiv.org/abs/2612.26159) · [HF](https://huggingface.co/papers/2612.26159)
 - **CRMVoiceBench** (2026-12-15) — We introduce CRMVoiceBench, an executable benchmark of 160 scenarios spanning sales, service, and workflows that continue across calls. [Paper](http://arxiv.org/abs/2612.23753v1)
