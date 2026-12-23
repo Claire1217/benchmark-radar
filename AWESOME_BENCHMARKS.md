@@ -10,7 +10,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 > This is a discovery index, not an endorsement or quality leaderboard. Ambiguous candidates are held for review, and missing resources remain unknown.
 
-**Snapshot:** 2026-12-22 · **Benchmark releases:** 3508
+**Snapshot:** 2026-12-23 · **Benchmark releases:** 3508
 
 ## Contents
 
@@ -362,8 +362,8 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Agent Skills & Self-Improvement
 
-- **VAgentX** (2026-12-22) — We introduce VAgentX, a process-aware benchmark for video-generation agents built on 150 original task specifications and on repair cases derived from 30 base films. [Paper](https://arxiv.org/abs/2612.37373) · [Code](https://github.com/YeyingLab/VAgentX-Bench)
-- **RUA-Arena** (2026-12-22) — We introduce RUA-Arena, a harness-centric benchmark for embodied recursive self-improvement that compares seven harnesses on three base models across four robots and eight indoor scenes, totaling 4,410 evaluation episod… [Paper](https://arxiv.org/abs/2612.37516) · [Code](https://github.com/xwzhang221/RUA-Arena)
+- **VAgentX** (2026-12-22) — We introduce VAgentX, a process-aware benchmark for video-generation agents built on 150 original task specifications and on repair cases derived from 30 base films. [Paper](https://arxiv.org/abs/2612.37373) · [HF](https://huggingface.co/papers/2612.37373) · [Code](https://github.com/YeyingLab/VAgentX-Bench)
+- **RUA-Arena** (2026-12-22) — We introduce RUA-Arena, a harness-centric benchmark for embodied recursive self-improvement that compares seven harnesses on three base models across four robots and eight indoor scenes, totaling 4,410 evaluation episod… [Paper](https://arxiv.org/abs/2612.37516) · [HF](https://huggingface.co/papers/2612.37516) · [Code](https://github.com/xwzhang221/RUA-Arena)
 - **BoleBench** (2026-12-21) — We introduce BoleBench, a benchmark that grades foresight with hindsight. [Paper](https://arxiv.org/abs/2612.35887)
 - **CHARM** (2026-12-18) — To investigate this phenomenon, we introduce CHARM (Capability-to-Harm Assessment of Robotic Manipulation), a benchmark for evaluating capability-to-harm generalization using matched benign-hazardous task pairs that rel… [Paper](https://arxiv.org/abs/2612.30271)
 - **FalseLead** (2026-12-14) — We introduce FALSELEAD, a benchmark that evaluates this ability using experimental records from a real language model training project. [Paper](https://arxiv.org/abs/2612.23467)
@@ -2465,7 +2465,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Science
 
-- **AlienLab** (2026-12-22) — We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. [Paper](https://arxiv.org/abs/2612.37602)
+- **AlienLab** (2026-12-22) — We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. [Paper](https://arxiv.org/abs/2612.37602) · [HF](https://huggingface.co/papers/2612.37602) · [Code](https://github.com/AlienLab-Bench/AlienLab)
 - **MatMicroBench** (2026-12-21) — We introduce MatMicroBench, a benchmark toward realistic agentic materials microstructural characterization, where agents operate over experimentally acquired data and complete long-horizon scientific analysis with mult… [Paper](https://arxiv.org/abs/2612.34108)
 - **MisLocus** (2026-12-17) — We introduce MisLocus, a single-cell imaging benchmark for variant-induced protein mislocalization. [Paper](https://arxiv.org/abs/2612.29218) · [HF](https://huggingface.co/papers/2612.29218) · [Code](https://github.com/carpenter-shen-lab/mislocus) · [Data](https://huggingface.co/datasets/carpenter-shen-lab/MisLocus)
 - **EarthDataBench** (2026-12-17) — We introduce EarthDataBench, a benchmark of 40 executable, paper-derived tasks spanning seven Earth-science topics and diverse data sources, processing mechanisms, and product types. [Paper](https://arxiv.org/abs/2612.29183) · [HF](https://huggingface.co/papers/2612.29183)
