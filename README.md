@@ -26,20 +26,20 @@
 ## Hot this month
 
 <!-- GENERATED_OVERVIEW_START -->
-<sub>Updated 2026-12-23 · benchmarks first released in December 2026</sub>
+<sub>Updated 2026-12-24 · benchmarks first released in December 2026</sub>
 
 | # | Benchmark | Field | Public signals |
 |---:|---|---|---|
 | 1 | **3AGameFactory-GameBench**<br><sub>[Paper](https://arxiv.org/abs/2612.01413) · [Code](https://github.com/OpenDCAI/GameFactory-3A)</sub> | Multi-Agent & Games | 61 HF votes · 1,957 GitHub stars |
-| 2 | **EmbodiVerse**<br><sub>[Paper](https://arxiv.org/abs/2612.04362) · [Code](https://github.com/MirroS-Lab/EmbodiVerse)</sub> | Document Understanding & OCR | 83 HF votes · 476 GitHub stars |
-| 3 | **RSI-Exam 1.0**<br><sub>[Paper](https://arxiv.org/abs/2612.12838) · [Code](https://github.com/aiming-lab/RSI-Exam)</sub> | Knowledge & Expert QA | 87 HF votes · 281 GitHub stars |
-| 4 | **PrevisWorld**<br><sub>[Paper](https://arxiv.org/abs/2612.02018) · [Code](https://github.com/PrevisWorld/PrevisWorld)</sub> | Instruction Following | 45 HF votes · 273 GitHub stars |
-| 5 | **WorldAtlas**<br><sub>[Paper](https://arxiv.org/abs/2612.29238) · [Code](https://github.com/OpenEnvision/WorldAtlas)</sub> | Factuality & Hallucination | 61 HF votes · 180 GitHub stars |
-| 6 | **CyberPlayground**<br><sub>[Paper](https://arxiv.org/abs/2612.18102) · [Code](https://github.com/cyberplayground-bench/cyberplayground)</sub> | Cybersecurity & CTF | 168 HF votes · 82 GitHub stars |
-| 7 | **AutoCV-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.29408) · [Code](https://github.com/mbzuai-oryx/autocv-bench)</sub> | Other benchmark tasks | 50 HF votes · 50 GitHub stars |
-| 8 | **AS1Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.22634)</sub> | Agent Memory & Personalization | 14 HF votes · 1,424 dataset downloads |
-| 9 | **OpticsLab**<br><sub>[Paper](https://arxiv.org/abs/2612.13082) · [Code](https://github.com/qhjqhj00/OpticsLab)</sub> | Science | 49 HF votes · 44 GitHub stars |
-| 10 | **TWMI-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.13699) · [Code](https://github.com/lxysl/TWMI-Bench)</sub> | Image & Visual Reasoning | 39 HF votes · 45 GitHub stars |
+| 2 | **WebsiteBench**<br><sub>[Paper](https://arxiv.org/abs/2612.39766) · [Code](https://github.com/TIGER-AI-Lab/WebsiteBench)</sub> | Other benchmark tasks | 29 HF votes · 1,193 GitHub stars |
+| 3 | **EmbodiVerse**<br><sub>[Paper](https://arxiv.org/abs/2612.04362) · [Code](https://github.com/MirroS-Lab/EmbodiVerse)</sub> | Document Understanding & OCR | 83 HF votes · 476 GitHub stars |
+| 4 | **RSI-Exam 1.0**<br><sub>[Paper](https://arxiv.org/abs/2612.12838) · [Code](https://github.com/aiming-lab/RSI-Exam)</sub> | Knowledge & Expert QA | 87 HF votes · 281 GitHub stars |
+| 5 | **PrevisWorld**<br><sub>[Paper](https://arxiv.org/abs/2612.02018) · [Code](https://github.com/PrevisWorld/PrevisWorld)</sub> | Instruction Following | 45 HF votes · 273 GitHub stars |
+| 6 | **WorldAtlas**<br><sub>[Paper](https://arxiv.org/abs/2612.29238) · [Code](https://github.com/OpenEnvision/WorldAtlas)</sub> | Factuality & Hallucination | 61 HF votes · 180 GitHub stars |
+| 7 | **CyberPlayground**<br><sub>[Paper](https://arxiv.org/abs/2612.18102) · [Code](https://github.com/cyberplayground-bench/cyberplayground)</sub> | Cybersecurity & CTF | 168 HF votes · 82 GitHub stars |
+| 8 | **AutoCV-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.29408) · [Code](https://github.com/mbzuai-oryx/autocv-bench)</sub> | Other benchmark tasks | 50 HF votes · 50 GitHub stars |
+| 9 | **AS1Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.22634)</sub> | Agent Memory & Personalization | 14 HF votes · 1,424 dataset downloads |
+| 10 | **OpticsLab**<br><sub>[Paper](https://arxiv.org/abs/2612.13082) · [Code](https://github.com/qhjqhj00/OpticsLab)</sub> | Science | 49 HF votes · 44 GitHub stars |
 
 ### Explore the library
 
