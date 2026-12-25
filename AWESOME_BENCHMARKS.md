@@ -10,13 +10,13 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 > This is a discovery index, not an endorsement or quality leaderboard. Ambiguous candidates are held for review, and missing resources remain unknown.
 
-**Snapshot:** 2026-12-24 · **Benchmark releases:** 3520
+**Snapshot:** 2026-12-24 · **Benchmark releases:** 3529
 
 ## Contents
 
 - [AI R&D & ML Engineering](#ai-rd--ml-engineering) (53)
 - [AI-Content Detection & Forensics](#ai-content-detection--forensics) (26)
-- [Abstract Reasoning & Planning](#abstract-reasoning--planning) (72)
+- [Abstract Reasoning & Planning](#abstract-reasoning--planning) (73)
 - [Agent Memory & Personalization](#agent-memory--personalization) (67)
 - [Agent Security & Prompt Injection](#agent-security--prompt-injection) (75)
 - [Agent Skills & Self-Improvement](#agent-skills--self-improvement) (40)
@@ -24,7 +24,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 - [Chat, Writing & Preference](#chat,-writing--preference) (51)
 - [Code Generation](#code-generation) (96)
 - [Composite Indexes](#composite-indexes) (2)
-- [Computer Use & GUI Agents](#computer-use--gui-agents) (77)
+- [Computer Use & GUI Agents](#computer-use--gui-agents) (78)
 - [Cybersecurity & CTF](#cybersecurity--ctf) (38)
 - [Deep Research & Search](#deep-research--search) (65)
 - [Document Understanding & OCR](#document-understanding--ocr) (57)
@@ -34,19 +34,19 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 - [Forecasting & Time Series](#forecasting--time-series) (24)
 - [Health & Medicine](#health--medicine) (139)
 - [Image & Video Generation](#image--video-generation) (117)
-- [Image & Visual Reasoning](#image--visual-reasoning) (159)
+- [Image & Visual Reasoning](#image--visual-reasoning) (160)
 - [Instruction Following](#instruction-following) (26)
 - [Knowledge & Expert QA](#knowledge--expert-qa) (33)
 - [Long Context](#long-context) (8)
 - [Math Reasoning](#math-reasoning) (38)
 - [Multi-Agent & Games](#multi-agent--games) (55)
-- [Multilingual & Translation](#multilingual--translation) (40)
-- [Other benchmark tasks](#other-benchmark-tasks) (238)
+- [Multilingual & Translation](#multilingual--translation) (41)
+- [Other benchmark tasks](#other-benchmark-tasks) (239)
 - [Professional & Enterprise Work](#professional--enterprise-work) (89)
-- [Robotics & Embodied AI](#robotics--embodied-ai) (227)
+- [Robotics & Embodied AI](#robotics--embodied-ai) (229)
 - [Safety & Alignment](#safety--alignment) (115)
-- [Science](#science) (159)
-- [Spatial & 3D Reasoning](#spatial--3d-reasoning) (102)
+- [Science](#science) (160)
+- [Spatial & 3D Reasoning](#spatial--3d-reasoning) (103)
 - [Speech & Audio](#speech--audio) (70)
 - [Tool Use & Function Calling](#tool-use--function-calling) (79)
 - [Video Understanding](#video-understanding) (111)
@@ -139,6 +139,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Abstract Reasoning & Planning
 
+- **VegBench** (2026-12-24) — We introduce VegBench, the first geospatial benchmark to focus on how well models recover hierarchical categorization of ecosystems, from coarse groupings (i.e. [Paper](https://arxiv.org/abs/2612.40122)
 - **LiveGeneBench** (2026-12-21) — We introduce LiveGeneBench, an extensible benchmark comprising 71 tasks from experimental and clinical discoveries (2022-2026), together with a 40 GB research environment. [Paper](https://arxiv.org/abs/2612.34691) · [Code](https://github.com/ShuqiLu/LiveGeneBench) · [Data](https://huggingface.co/datasets/shuqi/LiveGeneBench)
 - **FrontierAnimation** (2026-12-20) — We introduce FrontierAnimation, the first comprehensive animation generation benchmark tailored to models' empirical weaknesses, unifying 115 event- and fact-grounded 2D and 3D tasks across fourteen domains, four render… [Paper](https://arxiv.org/abs/2612.33372)
 - **SafeEnvBench** (2026-12-18) — Furthermore, we construct SafeEnvBench, a new benchmark to evaluate embodied LVLMs' safety across diverse multimodal environments, with human-curated, high-quality samples. [Paper](https://arxiv.org/abs/2612.29963) · [Code](https://github.com/Daisy-Zhang/CoEnv)
@@ -708,6 +709,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Computer Use & GUI Agents
 
+- **TropiX** (2026-12-23) — We introduce TropiX, a benchmark for fine-grained species classification via cross-scale distillation, pairing spatially-aligned crown-view and close-up images, along with unlabeled cross-scale pairs, at two tropical si… [Paper](https://arxiv.org/abs/2612.40073)
 - **MobiCLI** (2026-12-22) — To bridge this gap, we introduce MobiCLI, a benchmark for evaluating CLI and hybrid GUI--CLI interaction on mobile devices. [Paper](https://arxiv.org/abs/2612.37049)
 - **BadPhoneAgent** (2026-12-21) — In this work, we take a pioneering step toward systematically evaluating this risk with BadPhoneAgent, a benchmark dedicated to misuse of phone-use agents on social media. [Paper](https://arxiv.org/abs/2612.34327)
 - **BioVirtualCellBench** (2026-12-18) — We introduce BioVirtualCellBench, a benchmark of 100 single-gene and two-gene perturbation tasks drawn from 15 public single-cell datasets across 9 studies, spanning CRISPR interference, CRISPR activation, open reading… [Paper](https://arxiv.org/abs/2612.30162) · [Data](https://huggingface.co/datasets/human-intelligence-ai/BioVirtualCellBench)
@@ -1415,6 +1417,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Image & Visual Reasoning
 
+- **InpaintTrace** (2026-12-24) — We introduce InpaintTrace, a benchmark of 24,000 object-level manipulations produced by six inpainting and image-editing models. [Paper](https://arxiv.org/abs/2612.40548) · [Code](https://github.com/MI-BioLab/InpaintTrace)
 - **UAV-MapVQA** (2026-12-23) — We introduce UAV-MapVQA, the first benchmark for cross-view instance-level grounding and geospatial reasoning between UAV images and vector maps. [Paper](https://arxiv.org/abs/2612.38404)
 - **VS-Code Bench** (2026-12-21) — To study how well coding agents turn reasoning into visual outputs through code, we introduce ViSual-Code Bench (VS-Code Bench), extending multimodal evaluation beyond visual understanding to visual production and pixel… [Paper](https://arxiv.org/abs/2612.34255) · [Code](https://github.com/Zed-deZ/VS-Code-Bench) · [Data](https://huggingface.co/datasets/galaxyKr/VS-Code-Bench)
 - **SpecuSpace** (2026-12-20) — We introduce SpecuSpace, a benchmark for spatial reasoning with reflections, with 14.3K questions over 20 subtasks in five dimensions on lab RGB-D recordings and in-the-wild photos. [Paper](https://arxiv.org/abs/2612.33040)
@@ -1606,7 +1609,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Knowledge & Expert QA
 
-- **Raster-200k** (2026-12-23) — We introduce Raster-200k, a Chinese-English visually-rendered question-answering benchmark comprising 206,889 question records across six capabilities, for paired evaluation across languages, domains, and page layouts. [Paper](https://arxiv.org/abs/2612.38821) · [HF](https://huggingface.co/papers/2612.38821) · [Code](https://github.com/HonokaLLY/MP-OPD) · [Data](https://huggingface.co/datasets/CNhow/Raster-200k)
+- **Raster-200k** (2026-12-23) — We introduce Raster-200k, a Chinese-English visually-rendered question-answering benchmark comprising 206,889 question records across six capabilities, for paired evaluation across languages, domains, and page layouts. [Paper](https://arxiv.org/abs/2612.38821) · [Code](https://github.com/HonokaLLY/MP-OPD) · [Data](https://huggingface.co/datasets/CNhow/Raster-200k)
 - **SonoArena** (2026-12-18) — Building on this formulation, we introduce SonoArena, an interactive benchmark in which ultrasound agents sequentially acquire diagnostic evidence and decide what to report. [Paper](https://arxiv.org/abs/2612.30897) · [Code](https://github.com/ale256/SonoArena)
 - **Patch-Bench** (2026-12-18) — Following Workflow Analyzer, we present Patch-Bench, which contains 100 synthetic coding tasks constructed from existing skill-use tasks with functionally benign but security-relevant minimization requirements. [Paper](https://arxiv.org/abs/2612.30302) · [Code](https://github.com/teapotliid/patchbench)
 - **SMF-Bench** (2026-12-15) — We introduce SMF-Bench, the first LLM knowledge benchmark for sheet metal forming, with 2,839 questions that are each traced to a page of their source, and use it to assess ten proprietary and open-weight LLMs. [Paper](http://arxiv.org/abs/2612.23759v1)
@@ -1752,6 +1755,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Multilingual & Translation
 
+- **Code Migration Benchmark** (2026-12-23) — We introduce Code Migration, a benchmark that evaluates whether AI models can autonomously reproduce an existing program's behavior in a new language. [Paper](https://arxiv.org/abs/2612.40054)
 - **TripitakaBench** (2026-12-08) — We introduce TripitakaBench, a unified benchmark of 5,413 paragraphs from 1,010 sutras of the Taisho canon for translator attribution, period classification, and canonical-division classification. [Paper](https://arxiv.org/abs/2612.12664)
 - **WISDOM** (2026-11-28) — WISDOM is a multilingual benchmark for evaluating whether large language models can interpret culturally grounded figurative language rather than merely translate it. [Paper](https://arxiv.org/abs/2611.38711) · [HF](https://huggingface.co/papers/2611.38711)
 - **VESTIGE** (2026-11-27) — We present VESTIGE, a multilingual benchmark for evaluating automated de-identification and auditing re-identification risk in healthcare-related free text. [Paper](https://arxiv.org/abs/2611.37235) · [HF](https://huggingface.co/papers/2611.37235)
@@ -1796,9 +1800,10 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 ## Other benchmark tasks
 
 - **myFineNER** (2026-12-23) — We introduce myFineNER, a fine-grained Burmese NER benchmark with parallel POS annotation, covering 18 entity types across formal news-style and spoken/colloquial Burmese. [Paper](https://arxiv.org/abs/2612.39351)
-- **WebsiteBench** (2026-12-23) — We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. [Paper](https://arxiv.org/abs/2612.39766) · [HF](https://huggingface.co/papers/2612.39766) · [Code](https://github.com/TIGER-AI-Lab/WebsiteBench)
+- **WebsiteBench** (2026-12-23) — We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. [Paper](https://arxiv.org/abs/2612.39766)
 - **TwIntent-Bench** (2026-12-23) — We introduce TwIntent-Bench, a benchmark of 2,226 multimodal requests over lists of 66.2 released tools on average. [Paper](https://arxiv.org/abs/2612.39366)
-- **See2Work** (2026-12-23) — We introduce See2Work, a benchmark of 120 visual working tasks across nine occupational domains and 24 scenarios. [Paper](https://arxiv.org/abs/2612.39200) · [HF](https://huggingface.co/papers/2612.39200) · [Code](https://github.com/CostaliyA/See2Work)
+- **See2Work** (2026-12-23) — We introduce See2Work, a benchmark of 120 visual working tasks across nine occupational domains and 24 scenarios. [Paper](https://arxiv.org/abs/2612.39200)
+- **PlanSight** (2026-12-23) — We introduce PlanSight, a benchmark with 3,039 multistep questions in 50 task types, using one to three architectural, HVAC, lighting or structural drawings. [Paper](https://arxiv.org/abs/2612.39969)
 - **Video2Commentary-Bench** (2026-12-22) — We introduce Video2Commentary-Bench, a clue-grounded benchmark for streaming sports commentary, comprising 81 sports videos totaling 932.5 minutes. [Paper](https://arxiv.org/abs/2612.37119)
 - **RoamBench** (2026-12-22) — We introduce RoamBench, a closed-loop benchmark with 90 real-world scenes reconstructed using 3D Gaussian Splatting. [Paper](https://arxiv.org/abs/2612.36406)
 - **CFR-bench** (2026-12-22) — We introduce CFR-bench, a benchmark for complex code reasoning that asks LLMs to predict the value of a variable at a specified point in a program. [Paper](https://arxiv.org/abs/2612.36165)
@@ -2128,7 +2133,9 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Robotics & Embodied AI
 
-- **DexGauge** (2026-12-23) — We introduce DexGauge, a simulation benchmark for evaluating vision-tactile-language-action policies in dexterous manipulation. [Paper](https://arxiv.org/abs/2612.38303) · [HF](https://huggingface.co/papers/2612.38303)
+- **WEDex** (2026-12-24) — We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. [Paper](https://arxiv.org/abs/2612.40532) · [Code](https://github.com/worldEngineDev/WEDex-Harness)
+- **QuickGameBench** (2026-12-23) — We introduce QuickGameBench, a benchmark of 20 short browser games (at most one minute each) where humans and AI play through the same screen and controls without pausing. [Paper](https://arxiv.org/abs/2612.40075)
+- **DexGauge** (2026-12-23) — We introduce DexGauge, a simulation benchmark for evaluating vision-tactile-language-action policies in dexterous manipulation. [Paper](https://arxiv.org/abs/2612.38303)
 - **CoMeBench** (2026-12-22) — We introduce CoMeBench, a hierarchical benchmark for humanoid loco-manipulation that incorporates explicit planning and execution semantics. [Paper](https://arxiv.org/abs/2612.36576)
 - **DRIBench** (2026-12-21) — We introduce DRIBench, a simulation benchmark that uses two-robot tasks as a controlled setting for comparing and diagnosing the interaction capabilities of individual policies. [Paper](https://arxiv.org/abs/2612.34176)
 - **AgriVFMBench** (2026-12-21) — We introduce AgriVFMBench, an open benchmark of five in-field tasks on nine datasets from ground robots, unmanned aerial vehicles (UAVs), and handheld and fixed cameras. [Paper](https://arxiv.org/abs/2612.35027)
@@ -2476,6 +2483,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Science
 
+- **DogmaBench** (2026-12-24) — We introduce DogmaBench, an open-source benchmark of 46 long-horizon tasks built from published wet-lab experiments across DNA, RNA, protein, and cross-modal complexes, evaluated in isolated containers with offline veri… [Paper](https://arxiv.org/abs/2612.40388) · [Code](https://github.com/SEEK-Bio/DogmaBench) · [Data](https://huggingface.co/datasets/SEEK-Bio/DogmaBench)
 - **AlienLab** (2026-12-22) — We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. [Paper](https://arxiv.org/abs/2612.37602)
 - **MatMicroBench** (2026-12-21) — We introduce MatMicroBench, a benchmark toward realistic agentic materials microstructural characterization, where agents operate over experimentally acquired data and complete long-horizon scientific analysis with mult… [Paper](https://arxiv.org/abs/2612.34108)
 - **MisLocus** (2026-12-17) — We introduce MisLocus, a single-cell imaging benchmark for variant-induced protein mislocalization. [Paper](https://arxiv.org/abs/2612.29218) · [HF](https://huggingface.co/papers/2612.29218) · [Code](https://github.com/carpenter-shen-lab/mislocus) · [Data](https://huggingface.co/datasets/carpenter-shen-lab/MisLocus)
@@ -2638,6 +2646,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Spatial & 3D Reasoning
 
+- **Spatial Coding First Exam** (2026-12-23) — We introduce Spatial Coding First Exam, a benchmark for evaluating the native spatial coding capabilities of vision-language models (VLMs) in metric space. [Paper](https://arxiv.org/abs/2612.39846)
 - **RoboVIF** (2026-12-21) — This calls for a benchmark that systematically varies both visual instructions and execution environments. [Paper](https://arxiv.org/abs/2612.35352)
 - **ObjectIP-Bench** (2026-12-21) — To systematically evaluate this, we introduce ObjectIP-Bench, a diverse benchmark of paired images capturing controlled IP transformations. [Paper](https://arxiv.org/abs/2612.35491)
 - **MTS-Bench** (2026-12-20) — We introduce MTS-Bench (Mind the Space Benchmark), which evaluates this distinction through interventions whose task-supported spatial consequences are not fully narrated in the prompt. [Paper](https://arxiv.org/abs/2612.32905)
@@ -2743,7 +2752,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Speech & Audio
 
-- **NextDuplex** (2026-12-23) — We present NextDuplex, a three-tier benchmark for Chinese contact-center voice agents. [Paper](https://arxiv.org/abs/2612.39541) · [HF](https://huggingface.co/papers/2612.39541) · [Code](https://github.com/zhivita/NextDuplex) · [Data](https://huggingface.co/datasets/ZhiVita/NextDuplex)
+- **NextDuplex** (2026-12-23) — We present NextDuplex, a three-tier benchmark for Chinese contact-center voice agents. [Paper](https://arxiv.org/abs/2612.39541) · [Code](https://github.com/zhivita/NextDuplex) · [Data](https://huggingface.co/datasets/ZhiVita/NextDuplex)
 - **DuplexCUA-Bench** (2026-12-19) — We introduce DuplexCUA-Bench, a bilingual benchmark for evaluating full-duplex voice agents across 15 Web and 14 native macOS applications. [Paper](https://arxiv.org/abs/2612.32416)
 - **DECIDE Benchmark** (2026-12-17) — We introduce DECIDE, a benchmark for evaluating audio decision models on grounded tasks with real-world complexity. [Paper](https://arxiv.org/abs/2612.28106) · [HF](https://huggingface.co/papers/2612.28106) · [Code](https://github.com/tazolabs/DECIDE)
 - **FluentS2STBench** (2026-12-16) — We introduce \textbf{FluentS2STBench}, a benchmark for playback continuity covering 13 subsets of RealSI, ACL~60/60, and FLEURS. [Paper](https://arxiv.org/abs/2612.26159) · [HF](https://huggingface.co/papers/2612.26159)
