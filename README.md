@@ -26,12 +26,12 @@
 ## Hot this month
 
 <!-- GENERATED_OVERVIEW_START -->
-<sub>Updated 2026-12-26 · benchmarks first released in December 2026</sub>
+<sub>Updated 2026-12-25 · benchmarks first released in December 2026</sub>
 
 | # | Benchmark | Field | Public signals |
 |---:|---|---|---|
 | 1 | **3AGameFactory-GameBench**<br><sub>[Paper](https://arxiv.org/abs/2612.01413) · [Code](https://github.com/OpenDCAI/GameFactory-3A)</sub> | Multi-Agent & Games | 61 HF votes · 1,957 GitHub stars |
-| 2 | **WebsiteBench**<br><sub>[Paper](https://arxiv.org/abs/2612.39766) · [Code](https://github.com/TIGER-AI-Lab/WebsiteBench)</sub> | Other benchmark tasks | 29 HF votes · 1,193 GitHub stars |
+| 2 | **WebsiteBench**<br><sub>[Paper](https://arxiv.org/abs/2612.39766)</sub> | Other benchmark tasks | 29 HF votes · 1,193 GitHub stars |
 | 3 | **EmbodiVerse**<br><sub>[Paper](https://arxiv.org/abs/2612.04362) · [Code](https://github.com/MirroS-Lab/EmbodiVerse)</sub> | Document Understanding & OCR | 80 HF votes · 530 GitHub stars |
 | 4 | **RSI-Exam 1.0**<br><sub>[Paper](https://arxiv.org/abs/2612.12838) · [Code](https://github.com/aiming-lab/RSI-Exam)</sub> | Knowledge & Expert QA | 88 HF votes · 289 GitHub stars |
 | 5 | **PrevisWorld**<br><sub>[Paper](https://arxiv.org/abs/2612.02018) · [Code](https://github.com/PrevisWorld/PrevisWorld)</sub> | Instruction Following | 45 HF votes · 273 GitHub stars |

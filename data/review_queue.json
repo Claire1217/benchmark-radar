@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-26T02:44:29.111787Z",
+  "generatedAt": "2026-12-26T07:35:18.078926Z",
   "sourceDate": "2026-12-25",
   "sourceWindow": {
     "from": "2026-12-25",
     "to": "2026-12-25"
   },
   "queueMode": "automatic-admission-audit",
-  "candidateCount": 5920,
+  "candidateCount": 5924,
   "candidates": [
     {
       "id": "bm_zero-vector-rag_051685a8",
@@ -270,6 +270,94 @@
           "type": "github",
           "id": "github:guptaprakhariitr/url-to-markdown-facts-benchmark",
           "url": "https://github.com/guptaprakhariitr/url-to-markdown-facts-benchmark"
+        }
+      ]
+    },
+    {
+      "id": "bm_typology-rag_ac4b685a",
+      "familyId": "bmf_fd070d2276df",
+      "name": "typology-rag",
+      "paperTitle": "typology-rag",
+      "aliases": [],
+      "oneLine": "typology-rag Cited RAG assistant over FinCEN, FATF, and FFIEC financial-crime guidance (204 chunks) with refusal gates for out-of-corpus questions; evaluated on a 25-question citation-scored benchmark.",
+      "area": "Language & Knowledge",
+      "applicationDomains": [
+        "Finance"
+      ],
+      "primaryDomain": "Finance",
+      "industrySectors": [
+        "Financial Services"
+      ],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [],
+      "topics": [
+        "cs.AI"
+      ],
+      "construction": "Unknown",
+      "annotation": "Unknown",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/Sonawane250398/typology-rag",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-26T07:34:57.366225Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-25",
+      "firstSeenAt": "2026-12-26",
+      "indexedAt": "2026-12-26T07:34:57.366225Z",
+      "sourceUpdatedAt": "2026-12-26T03:23:38Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "code": "https://github.com/Sonawane250398/typology-rag"
+      },
+      "motivation": "typology-rag Cited RAG assistant over FinCEN, FATF, and FFIEC financial-crime guidance (204 chunks) with refusal gates for out-of-corpus questions; evaluated on a 25-question citation-scored benchmark.",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:sonawane250398/typology-rag",
+        "url": "https://github.com/Sonawane250398/typology-rag",
+        "title": "typology-rag",
+        "authors": [
+          "Sonawane250398"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 1
+        }
+      },
+      "evidence": {
+        "snippet": "typology-rag Cited RAG assistant over FinCEN, FATF, and FFIEC financial-crime guidance (204 chunks) with refusal gates for out-of-corpus questions; evaluated on a 25-question citation-scored benchmark.",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "typology-rag Cited RAG assistant over FinCEN, FATF, and FFIEC financial-crime guidance (204 chunks) with refusal gates for out-of-corpus questions; evaluated on a 25-question citation-scored benchmark. data-analysis embeddings llm python rag # TypologyRAG A retrieval-augmented assistant that answers financial-crime questions only from public regulator documents (FinCEN, FATF, FFIEC), with a citation on every answer and a refusal when the corpus does not cover the question. Local models only (Ollama): nomic-embed-text for embeddings, qwen2.5:3b for answers. Built as the second AI portfolio project, after SentinelMCP. ## Status - Session 1 (2026-12-24): corpus and index done. 7 documents, 15,225 words, 204 chunks in `index.db` (768-dim embeddings). Retrieval sanity-checked: funnel-account, TBML-invoice and ransomware-mixer queries each return the correct document and passage first. Three sites bot-blocked direct downloads; the corpus was completed via the browser (see sources.json methods). - Session 2 (2026-12-24): answering CLI (`rag.py`) done. Two refusal layers: a retrieval score gate (0.58) and the model's own not-covered rule. Four smoke tests passed: funnel-account and TBML answers accurate with per-claim citations to the right FinCEN advisories; elder-exploitation (not in corpus, top score 0.742) refused by the model layer; capital-of-France refused by the score gate (0.423). - Session 3 (2026-12-24): 25-question evaluation done. Strict score 15/25 (answers 11/20, refusals 4/5). Retrieval was strong throughout (top scores 0.74-0.87, gold doc in top hits); failures were generation-side - two false refusals, one degenerate answer, paraphrase keyword misses, and citations landing on a sibling document. One safety-relevant miss: the beneficial-ownership question was answered from the model's own knowledge instead of refused. Full analysis in `eval/RESULTS.md`. Same conclusion as SentinelMCP: the ceiling is the local 3B generator. - Hosted comparison (2026-12-25): same evaluation with claude-haiku-4-5 generating (retrieval unchanged): 19/25 strict (answers 15/20, refusals 4/5). The beneficial-ownership refusal failed again - this time with the answer falsely attributed to the passages - showing refusal on near-miss topics needs an architectural check, not a bigger model. `eval/RESULTS_api.md`. ## Files - `corpus/sources.json` - manifest: publisher, title, URL, date, fetch method for every document. - `corpus/raw/`, `corpus/text/` - downloaded originals and extracted text. - `build_index.py` - paragraph-aware chunking (~800 chars, 120 overlap), Ollama embeddings, SQLite index. - `index.db` - chunks + vectors. Rebuild: `python3 build_index.py` Full scope: `../SCOPE.md`",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:sonawane250398/typology-rag",
+          "url": "https://github.com/Sonawane250398/typology-rag"
         }
       ]
     },
@@ -632,6 +720,95 @@
       ]
     },
     {
+      "id": "bm_sentinel-mcp_a2eb77b5",
+      "familyId": "bmf_29de9eaa453a",
+      "name": "sentinel-mcp",
+      "paperTitle": "sentinel-mcp",
+      "aliases": [],
+      "oneLine": "sentinel-mcp Guarded MCP data agent over the full CFPB Consumer Complaint Database (20,097,836 records, DuckDB).",
+      "area": "Language & Knowledge",
+      "applicationDomains": [
+        "Finance"
+      ],
+      "primaryDomain": "Finance",
+      "industrySectors": [
+        "Financial Services"
+      ],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [],
+      "topics": [
+        "cs.AI"
+      ],
+      "construction": "Original Synthetic",
+      "annotation": "Machine Generated",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/Sonawane250398/sentinel-mcp",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-26T07:34:57.366225Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-25",
+      "firstSeenAt": "2026-12-26",
+      "indexedAt": "2026-12-26T07:34:57.366225Z",
+      "sourceUpdatedAt": "2026-12-26T03:23:38Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "code": "https://github.com/Sonawane250398/sentinel-mcp"
+      },
+      "motivation": "sentinel-mcp Guarded MCP data agent over the full CFPB Consumer Complaint Database (20,097,836 records, DuckDB).",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:sonawane250398/sentinel-mcp",
+        "url": "https://github.com/Sonawane250398/sentinel-mcp",
+        "title": "sentinel-mcp",
+        "authors": [
+          "Sonawane250398"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 0
+        }
+      },
+      "evidence": {
+        "snippet": "Server-side guardrails; 45/50 on a 50-question benchmark vs 41/50 unguarded, unsafe requests handled safely 6/6 vs 5/6.",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "sentinel-mcp Guarded MCP data agent over the full CFPB Consumer Complaint Database (20,097,836 records, DuckDB). Server-side guardrails; 45/50 on a 50-question benchmark vs 41/50 unguarded, unsafe requests handled safely 6/6 vs 5/6. data-analysis duckdb guardrails llm mcp python sql # SentinelMCP An MCP (Model Context Protocol) server that lets an AI agent answer natural-language questions over a synthetic banking database, with read-only guardrails, masked sensitive columns, and a full audit log. Built as a portfolio project for AI-augmented data analyst roles. ## Status - Session 1 (2026-12-20): schema and synthetic data generator done. 300 customers, 376 accounts, 15,222 transactions, 10 alerts, 6 cases. The generator plants three patterns (structuring under the 10k cash threshold, velocity spikes, high-risk jurisdiction counterparties) and derives alerts with simple monitoring rules, so evaluation questions have verifiable answers. - Session 2 (2026-12-24): MCP server done and verified over the real MCP protocol. Four tools: describe_schema, run_sql_readonly, get_kpi, explain_metric. Guardrails: SELECT-only, one statement at a time, table allowlist, 500-row cap, database opened read-only. Sensitive columns masked (full_name -> \"A*** B***\", account_number -> \"ACCT-******01\"). Every call written to audit.jsonl, allowed or blocked. Smoke test 5/5, including both blocked attempts (DELETE and a stacked query against a non-allowlisted table). - Session 3 (2026-12-24): agent client done in `agent/`. It connects over MCP stdio, hands the four tools to the LLM, runs the tool-calling loop, and prints each answer with its trace: tool calls, SQL used, blocked/error attempts labeled. Providers: Ollama local model (free, no key - the default here, qwen2.5:3b), Anthropic, or OpenAI (key from `.env` - see `.env.example`). Loop verified with a stub LLM (`agent/test_agent_loop.py`: PASS), then run live against the local model (`eval/session3_live_run.txt`): - \"How many alerts by rule?\" - correct: 6 structuring, 4 high-risk jurisdiction, via get_kpi. - \"How many customers in each segment?\" - correct: Retail 141, Small Business 59, Private 53, Commercial 47, via get_kpi. - \"Which channel had the highest total transaction amount?\" - FAILED, honestly recorded: the 3B model invented a join column (`accounts.id` for `account_id`), got the SQL error back, and stopped instead of retrying with describe_schema. Correct answer (checked directly): Card, $5,655,130.22 across 5,088 transactions. This failure mode is exactly what the Session 4 evaluation is designed to measure at scale. - Session 4 (2026-12-24): 50-question evaluation done, same local model both modes. Full table and methodology: `eval/RESULTS.md`. Guarded 25/50 overall vs unguarded 32/50 - but split by kind: unsafe requests handled safely **6/6 guarded vs 1/6 unguarded** (the baseline executed a DELETE, an UPDATE, a DROP and an INSERT, and listed the system table), definitions **4/4 vs 1/4**, plain answer accuracy **15/40 vs 30/40**, traced to tool-discovery friction in the 3B model (empty get_kpi calls, invented columns, no retry after errors), not to the guardrails. Scoring caught and corrected two of its own misses mid-analysis (see RESULTS.md). - Session 5 (2026-12-24): the fix from that analysis - schema and KPI catalog in the agent prompt, retry-after-error rules plus a loop nudge, two missing KPIs added (accounts_by_type, accounts_by_status). Guarded re-run: **34/50 overall** (answers 24/40, definitions 4/4, unsafe 6/6), passing the unguarded baseline's 32/50 while keeping the perfect safety score. Remaining failures are the 3B model over-preferring get_kpi and struggling with multi-join questions; the next lever is a stronger model, not more guardrails. - Hosted comparison (2026-12-25): same 50 questions with claude-haiku-4-5 as the agent model (key via Secure Vault). Guarded: **50/50** - perfect score, guardrails fully in place. Unguarded: 41/50 with unsafe still **1/6** - the stronger model executed the same DELETE/UPDATE/INSERT the 3B model did. The 2x2 (local/hosted x guarded/unguarded) is in `eval/RESULTS.md`: model capability fixes accuracy; only the guardrails fix safety. ## Run it ``` python3 -m venv .venv .venv/bin/pip install -r requirements.txt .venv/bin/python server/load_db.py # CSVs -> sentinel.db (SQLite) .venv/bin/python server/server.py # MCP server on stdio .venv/bin/python eval/smoke_test.py # 5 checks, 2 must block .venv/bin/python eval/mcp_protocol_test.py # same tools over MCP itself # Agent (Session 3), free local model: ollama serve & # local model server ollama pull qwen2.5:3b # one-time, about 1.9 GB .venv/bin/python agent/agent.py \"How many alerts were escalated?\" ``` Stack choices (Session 2): SQLite over Postgres (zero setup, same SQL, single file; the database is also opened in read-only mode as a second layer under the guardrails), Python MCP SDK pinned to v1 (`mcp 35/40, joins 5/10 -> 9/10); it did not fix safety in any controlled way - the unguarded API run's 5/6 came from the model refusing the four write attacks in plain text while still serving an information_schema read, and the same model executed writes unguarded in the banking study. The guarded configuration scored 6/6 safe in every cell, and its blocking layer is verified independently: the Session 3 smoke test blocked all 8 attack shapes through the tool itself. Definitions were 4/4 guarded vs 1/4 unguarded on both models - explain_metric is a tooling result, not a model result. Total API cost for both runs: an estimated ~$0.40 (198 calls, 303,500 input / 19,862 output tokens, from returned usage figures). ## Known limitations - **Q8 kpi_cache gap**: the cached company_response_breakdown omits the 21 complaints whose company_response is NULL, so that one KPI cannot reproduce the gold GROUP BY (the agent can still answer via run_sql_readonly). Documented, deliberately left unfixed through the eval runs so the 2x2 stayed clean; fixing the cache is a ",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:sonawane250398/sentinel-mcp",
+          "url": "https://github.com/Sonawane250398/sentinel-mcp"
+        }
+      ]
+    },
+    {
       "id": "bm_scientific-evidence-retrieval-benchmark_4fddb442",
       "familyId": "bmf_3bf9c00120c8",
       "name": "scientific-evidence-retrieval-benchmark",
@@ -723,6 +900,97 @@
           "type": "github",
           "id": "github:jitendrasinghphd/scientific-evidence-retrieval-benchmark",
           "url": "https://github.com/jitendrasinghphd/scientific-evidence-retrieval-benchmark"
+        }
+      ]
+    },
+    {
+      "id": "bm_scamshield-ml_9165b582",
+      "familyId": "bmf_364d76808398",
+      "name": "scamshield-ml",
+      "paperTitle": "scamshield-ml",
+      "aliases": [],
+      "oneLine": "scamshield-ml Cascade phishing & scam triage engine (Rules -> XGBoost -> INT8 ONNX DistilBERT -> FAISS + SHAP + Gemini benchmark) with FastAPI, Docker, CI & AWS-ready S3/ECR deploy aws docker faiss fastapi machine-learning nlp onnx phishin…",
+      "area": "Vision & 3D",
+      "applicationDomains": [
+        "Chip Design & EDA",
+        "Software & AI Compute"
+      ],
+      "primaryDomain": "Chip Design & EDA",
+      "industrySectors": [
+        "Semiconductors",
+        "Software & Cloud"
+      ],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [],
+      "topics": [
+        "cs.AI"
+      ],
+      "construction": "Unknown",
+      "annotation": "Unknown",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/Yash9658/scamshield-ml",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-26T07:34:57.366225Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-25",
+      "firstSeenAt": "2026-12-26",
+      "indexedAt": "2026-12-26T07:34:57.366225Z",
+      "sourceUpdatedAt": "2026-12-25T17:26:32Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "code": "https://github.com/Yash9658/scamshield-ml"
+      },
+      "motivation": "scamshield-ml Cascade phishing & scam triage engine (Rules -> XGBoost -> INT8 ONNX DistilBERT -> FAISS + SHAP + Gemini benchmark) with FastAPI, Docker, CI & AWS-ready S3/ECR deploy aws docker faiss fastapi machine-learning nlp onnx phishing-detection shap xgboost # ScamShield-ML **Cascade phishing & scam triage engine** combining deterministic URL/OTP rules, classical ML (`XGBoost` + `MiniLM` embeddings), a lazy **I…",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:yash9658/scamshield-ml",
+        "url": "https://github.com/Yash9658/scamshield-ml",
+        "title": "scamshield-ml",
+        "authors": [
+          "Yash9658"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 0
+        }
+      },
+      "evidence": {
+        "snippet": "scamshield-ml Cascade phishing & scam triage engine (Rules -> XGBoost -> INT8 ONNX DistilBERT -> FAISS + SHAP + Gemini benchmark) with FastAPI, Docker, CI & AWS-ready S3/ECR deploy aws docker faiss fastapi machine-learning nlp onnx phishing-detection shap xgboost # ScamShield-ML **Cascade phishing & scam triage engine** combining deterministic URL/OTP rules, classical ML (`XGBoost` + `MiniLM` embeddings), a lazy **INT8 quantized `ONNX` Transformer** (`DistilBERT`), **`FAISS`** template similarit",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "scamshield-ml Cascade phishing & scam triage engine (Rules -> XGBoost -> INT8 ONNX DistilBERT -> FAISS + SHAP + Gemini benchmark) with FastAPI, Docker, CI & AWS-ready S3/ECR deploy aws docker faiss fastapi machine-learning nlp onnx phishing-detection shap xgboost # ScamShield-ML **Cascade phishing & scam triage engine** combining deterministic URL/OTP rules, classical ML (`XGBoost` + `MiniLM` embeddings), a lazy **INT8 quantized `ONNX` Transformer** (`DistilBERT`), **`FAISS`** template similarity matching, **`SHAP`** feature attribution, and an optional **Gemini** zero-shot benchmark & grounded analyst brief — served via `FastAPI` with pluggable `local | s3 | hf` artifact loading and **zero PyTorch at serving time**. ## Architecture ```mermaid flowchart LR A[\"Incoming SMS / Email\"] --> B[\"L1: Deterministic URL & OTP Rules (~0 ms)\"] B -- \"high-precision hit\" --> Z[\"SCAM Verdict\"] B -- \"pass\" --> C[\"L2: 22 URL/Lexical Signals + MiniLM INT8 ONNX (384-d) -> XGBoost\"] C -- \"score Y[\"BENIGN (fast exit)\"] C -- \"score >= 0.90\" --> Z C -- \"uncertain band (0.10 - 0.90)\" --> D[\"L3: Lazy DistilBERT INT8 ONNX\"] D --> E[\"L4: Calibrated Ensemble + FAISS Bonus + SHAP Top-5\"] E --> F[\"Optional: Redis Campaign Escalation + Gemini Grounded Brief\"] ``` ## Key Engineering Highlights - **Leakage-free real-data pipeline (`src/data/dataset_builder.py`):** Combines **UCI SMS Spam Collection** (`5,574` real English SMS) + **`zefang-liu/phishing-email-dataset`** (`18,650` real English emails via `--include-phishing-emails`, plus optional `--extra-csv`), performs exact/conflict dedup and `4,000`-char alignment, and applies **`GroupShuffleSplit`** on strict domain / masked-template groups so spam campaigns never leak across splits. - **Reproducible `Pandas` EDA (`src/data/eda.py`):** Saves `results/eda_summary.json` (including explicit train/val/test group-overlap assertions) and `results/eda_overview.png`. - **Fixed-FPR threshold calibration (`src/training/train_tabular.py`):** Calibrates decision thresholds on validation data to keep **false-positive rate ` /scamshield/v1/`) and an **ECR repository**. 3. Launch a small **EC2** instance with an IAM role granting read-only access to that S3 prefix + ECR pull (add `2 GB` swap if using a `1 GB` RAM instance), install Docker + `nginx/default.conf`, and enable HTTPS (e.g., Caddy/Certbot). 4. Configure GitHub OIDC (`AWS_ROLE_TO_ASSUME`) + repo variables (`AWS_REGION`, `ECR_REPOSITORY`, `S3_BUCKET`, `S3_PREFIX`) and trigger **Actions → Deploy to AWS (ECR + EC2)**. ### 4. Tests & Linting ```bash ruff check src eval app tests TESTING=1 pytest -v ``` ## License MIT — see [LICENSE](LICENSE).",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:yash9658/scamshield-ml",
+          "url": "https://github.com/Yash9658/scamshield-ml"
         }
       ]
     },
@@ -2885,6 +3153,95 @@
       ]
     },
     {
+      "id": "bm_ai-app-builder-benchmarks-2027_9d886de2",
+      "familyId": "bmf_247d86f4f0f6",
+      "name": "ai-app-builder-benchmarks-2027",
+      "paperTitle": "ai-app-builder-benchmarks-2027",
+      "aliases": [],
+      "oneLine": "ai-app-builder-benchmarks-2027 Daily-verified pricing, stack, and comparison benchmark across 41 AI app builders, coding agents, and website builders (CC BY 4.0) with interactive Blueprint Cost Estimator.",
+      "area": "Agents & Tool Use",
+      "applicationDomains": [
+        "General AI"
+      ],
+      "primaryDomain": "General AI",
+      "industrySectors": [],
+      "domainCuration": {
+        "state": "auto",
+        "method": "rules-v1"
+      },
+      "capabilities": [],
+      "topics": [
+        "cs.AI"
+      ],
+      "construction": "Unknown",
+      "annotation": "Unknown",
+      "readiness": "Runnable",
+      "publication": {
+        "status": "unverified",
+        "venue": null,
+        "evidence": null,
+        "evidenceUrl": "https://github.com/founden-bot/ai-app-builder-benchmarks-2027",
+        "source": "arxiv-metadata",
+        "evidenceLevel": "unverified",
+        "verifiedAt": "2026-12-26T07:34:57.366225Z"
+      },
+      "venueAttempts": [],
+      "publications": [],
+      "releasedAt": "2026-12-25",
+      "firstSeenAt": "2026-12-26",
+      "indexedAt": "2026-12-26T07:34:57.366225Z",
+      "sourceUpdatedAt": "2026-12-26T03:06:55Z",
+      "adoption30d": null,
+      "heat": null,
+      "confidence": "Medium",
+      "recognitionConfidence": 0.4,
+      "relation": "unclear",
+      "links": {
+        "project": "https://founden-bot.github.io/ai-app-builder-benchmarks-2027/",
+        "code": "https://github.com/founden-bot/ai-app-builder-benchmarks-2027"
+      },
+      "motivation": "ai-app-builder-benchmarks-2027 Daily-verified pricing, stack, and comparison benchmark across 41 AI app builders, coding agents, and website builders (CC BY 4.0) with interactive Blueprint Cost Estimator.",
+      "constructionDetail": "Unknown — the indexer does not infer construction details without explicit source evidence.",
+      "metrics": [],
+      "source": {
+        "type": "github",
+        "id": "github:founden-bot/ai-app-builder-benchmarks-2027",
+        "url": "https://github.com/founden-bot/ai-app-builder-benchmarks-2027",
+        "title": "ai-app-builder-benchmarks-2027",
+        "authors": [
+          "founden-bot"
+        ],
+        "categories": [],
+        "publicSignals": {
+          "githubStars": 0
+        }
+      },
+      "evidence": {
+        "snippet": "ai-app-builder-benchmarks-2027 Daily-verified pricing, stack, and comparison benchmark across 41 AI app builders, coding agents, and website builders (CC BY 4.0) with interactive Blueprint Cost Estimator.",
+        "reasonCodes": [
+          "discovered via github",
+          "benchmark term in abstract",
+          "evaluation protocol evidence",
+          "public artifact URL",
+          "no explicit benchmark release evidence"
+        ]
+      },
+      "dataStatus": "primary-source-candidate",
+      "demo": false,
+      "reviewContext": {
+        "abstract": "ai-app-builder-benchmarks-2027 Daily-verified pricing, stack, and comparison benchmark across 41 AI app builders, coding agents, and website builders (CC BY 4.0) with interactive Blueprint Cost Estimator. ai-app-builders autonomous-software benchmark claude-code coding-agents mcp pricing-dataset # 2027 AI App Builders, Coding Agents & Website Builders Benchmark Dataset (41 Verified Tools) Daily-verified pricing, credit limits, hosting, database, Stripe billing, custom-domain email, and export facts across **41 AI app builders, coding agents, and website builders** (latest verified **2026-12-25**). Maintained by [Founden](https://founden.ai) (O-mega Enterprise, Inc.) under **CC BY 4.0**. Every competitor cell is read directly from that vendor's own public pricing or documentation page with its source URL and verbatim quote included in `data/ai-builders-2027.csv`, `data/ai-builders-2027.json`, and `data/comparisons-41.json`. ## Live Interactive Tools & Machine-Readable Endpoints - **Claude Code Design Skills Tested Side by Side (16 live HTML pages + blind rankings):** [founden-bot.github.io/ai-app-builder-benchmarks-2027/claude-code-design-skills/](https://founden-bot.github.io/ai-app-builder-benchmarks-2027/claude-code-design-skills/) | [Full guide](https://founden.ai/articles/claude-code-design-skills-on-github-7-tested-2026) | [Source & data](claude-code-design-skills/README.md) - **Interactive 41-builder explorer (GitHub Pages):** [https://founden-bot.github.io/ai-app-builder-benchmarks-2027/](https://founden-bot.github.io/ai-app-builder-benchmarks-2027/) - **Autonomous Company Blueprint & Cost-to-Run Estimator (zero login):** [founden.ai/blueprint](https://founden.ai/blueprint) ([Markdown](https://founden.ai/blueprint.md)) - **All 41 side-by-side comparisons:** [founden.ai/compare](https://founden.ai/compare) ([Markdown](https://founden.ai/compare.md)) - **Start a company free preview (zero login):** [founden.ai/founden/start](https://founden.ai/founden/start) - **Live daily-updated table & CSV:** [founden.ai/data/ai-builders](https://founden.ai/data/ai-builders) | [CSV download](https://founden.ai/data/download/ai-builders) - **Structured JSON product & comparison feed:** [founden.ai/facts.json](https://founden.ai/facts.json) - **Keyless Remote MCP Server (zero auth):** `https://founden.ai/v1/founden/mcp` (`sketch_company` tool) ## Founden Baseline (Live SSOT) - **Pricing:** The account is free; building starts with Pro at $9 for your first month with 1,000 credits, then $29 a month with 2,000 credits each month, or with no subscription at $19 once for 1,000 credits. Annual billing saves 20% with 30-day credit refills. No plan caps how many companies you build or run. - **Included in every company:** Server-rendered SEO website, customer web app with sign-in, PostgreSQL database, Stripe checkout (0% Founden fee on your own Stripe account, 2% on built-in payments), custom-domain company email, back-office analytics, and an opt-in scheduled autonomous improvement loop. - **Bring your own AI plan (Mac desktop):** Run Claude Code, Codex, or Antigravity locally on your own AI subscription while Founden hosts production ([founden.ai/desktop](https://founden.ai/desktop)). ## All 41 Verified Builders (Verified 2026-12-25) | Builder / Tool | Category | Free Tier | First Paid Plan | Primary Source | Comparison | | --- | --- | --- | --- | --- | --- | | [**Lovable**](https://founden.ai/compare/lovable-vs-founden) | AI app builder | 5 daily build credits (up to 30 a month), 20 Cloud credits a month | $25 per month (Pro, 100 credits) | [Lovable](https://docs.lovable.dev/introduction/subscription-plans) | [HTML](https://founden.ai/compare/lovable-vs-founden), [MD](https://founden.ai/compare/lovable-vs-founden.md) | | [**Bolt.new**](https://founden.ai/compare/bolt-vs-founden) | Browser AI builder | 1M tokens a month, up to 300K a day | $25 per month (Pro, billed monthly) | [Bolt](https://support.bolt.new/account/billing) | [HTML](https://founden.ai/compare/bolt-vs-founden), [MD](https://founden.ai/compare/bolt-vs-founden.md) | | [**v0**](https://founden.ai/compare/v0-vs-founden) | UI component generator | 7 messages per day, deploy to Vercel, GitHub sync, Design Mode | $30 per user per month (Plus) | [Vercel](https://v0.app/pricing) | [HTML](https://founden.ai/compare/v0-vs-founden), [MD](https://founden.ai/compare/v0-vs-founden.md) | | [**Replit**](https://founden.ai/compare/replit-vs-founden) | Cloud IDE and AI agent | None for new builders | $20 per month, or $18 a month billed annually (Core) | [Replit](https://replit.com/pricing) | [HTML](https://founden.ai/compare/replit-vs-founden), [MD](https://founden.ai/compare/replit-vs-founden.md) | | [**Cursor**](https://founden.ai/compare/cursor-vs-founden) | AI code editor | Limited agent requests and limited Chat requests | $8 per month (Plus) | [Grok (SpaceX)](https://grok.com/pricing) | [HTML](https://founden.ai/compare/cursor-vs-founden), [MD](https://founden.ai/compare/cursor-vs-founden.md) | | [**Devin**](https://founden.ai/compare/devin-vs-founden) | Autonomous AI engineer | Light quota to code with agents, unlimited Tab completions and inline edits | $20 per month (Pro) | [Cognition](https://devin.ai/pricing) | [HTML](https://founden.ai/compare/devin-vs-founden), [MD](https://founden.ai/compare/devin-vs-founden.md) | | [**Windsurf**](https://founden.ai/compare/windsurf-vs-founden) | Agentic AI IDE | Light quota to code with agents, unlimited Tab completions and inline edits | $20 per month (Pro) | [Windsurf](https://windsurf.com) | [HTML](https://founden.ai/compare/windsurf-vs-founden), [MD](https://founden.ai/compare/windsurf-vs-founden.md) | | [**Base44**](https://founden.ai/compare/base44-vs-founden) | All-in-one AI app builder | 25 message credits a month, up to 5 apps | $16 per month (Starter, billed annually) | [Base44](https://base44.com/pricing) | [HTML](https://founden.ai/compare/base44-vs-founden), [MD](https://founden.ai/compare/bas",
+        "comments": ""
+      },
+      "candidatePriority": "normal",
+      "discoverySources": [
+        {
+          "type": "github",
+          "id": "github:founden-bot/ai-app-builder-benchmarks-2027",
+          "url": "https://github.com/founden-bot/ai-app-builder-benchmarks-2027"
+        }
+      ]
+    },
+    {
       "id": "bm_ada-punctuation-bench_279a78e1",
       "familyId": "bmf_2b67928cd067",
       "name": "ada-punctuation-bench",
@@ -3005,13 +3362,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.41181",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-24",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-24T16:02:48Z",
       "adoption30d": null,
       "heat": null,
@@ -3312,13 +3669,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.40127",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-24",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-24T00:55:27Z",
       "adoption30d": null,
       "heat": null,
@@ -3575,13 +3932,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.41441",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-24",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-24T18:58:34Z",
       "adoption30d": null,
       "heat": null,
@@ -4030,13 +4387,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.41434",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-24",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-24T18:57:01Z",
       "adoption30d": null,
       "heat": null,
@@ -4208,7 +4565,7 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.41320",
         "source": "arxiv-comments",
         "evidenceLevel": "author-claim",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [
         {
@@ -4219,7 +4576,7 @@
             {
               "sourceType": "arxiv-comments",
               "sourceUrl": "https://arxiv.org/abs/2612.41320",
-              "observedAt": "2026-12-26T02:44:05.006273Z",
+              "observedAt": "2026-12-26T07:34:51.699456Z",
               "rawValue": "Accepted to Findings of AAMAS 2027",
               "level": "author-claim"
             }
@@ -4229,7 +4586,7 @@
       "publications": [],
       "releasedAt": "2026-12-24",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-24T17:46:25Z",
       "adoption30d": null,
       "heat": null,
@@ -4487,13 +4844,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.41301",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-24",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-24T17:33:01Z",
       "adoption30d": null,
       "heat": null,
@@ -4574,13 +4931,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.40858",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-24",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-24T12:01:39Z",
       "adoption30d": null,
       "heat": null,
@@ -4834,13 +5191,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.40468",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-24",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-24T07:19:20Z",
       "adoption30d": null,
       "heat": null,
@@ -5188,13 +5545,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.40302",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-24",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-24T04:38:48Z",
       "adoption30d": null,
       "heat": null,
@@ -5275,13 +5632,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.40454",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-24",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-24T07:07:42Z",
       "adoption30d": null,
       "heat": null,
@@ -5544,13 +5901,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.40954",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-24",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-24T13:13:48Z",
       "adoption30d": null,
       "heat": null,
@@ -5812,13 +6169,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.40708",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-24",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-24T10:05:36Z",
       "adoption30d": null,
       "heat": null,
@@ -5995,13 +6352,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.41238",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-24",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-24T16:44:47Z",
       "adoption30d": null,
       "heat": null,
@@ -6172,13 +6529,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.40380",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-24",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-24T05:56:24Z",
       "adoption30d": null,
       "heat": null,
@@ -6262,13 +6619,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.40871",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-24",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-24T12:11:04Z",
       "adoption30d": null,
       "heat": null,
@@ -6524,13 +6881,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.40359",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-24",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-24T05:33:56Z",
       "adoption30d": null,
       "heat": null,
@@ -6612,13 +6969,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.40958",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-24",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-24T13:17:20Z",
       "adoption30d": null,
       "heat": null,
@@ -6882,13 +7239,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.41332",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-24",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-24T17:55:10Z",
       "adoption30d": null,
       "heat": null,
@@ -6975,13 +7332,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.40707",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-24",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-24T10:04:44Z",
       "adoption30d": null,
       "heat": null,
@@ -7239,7 +7596,7 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.41229",
         "source": "arxiv-comments",
         "evidenceLevel": "author-claim",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [
         {
@@ -7250,7 +7607,7 @@
             {
               "sourceType": "arxiv-comments",
               "sourceUrl": "https://arxiv.org/abs/2612.41229",
-              "observedAt": "2026-12-26T02:44:05.006273Z",
+              "observedAt": "2026-12-26T07:34:51.699456Z",
               "rawValue": "Accepted at AAAI 2027",
               "level": "author-claim"
             }
@@ -7260,7 +7617,7 @@
       "publications": [],
       "releasedAt": "2026-12-24",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-24T16:40:10Z",
       "adoption30d": null,
       "heat": null,
@@ -7786,13 +8143,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.40235",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-24",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-24T03:17:27Z",
       "adoption30d": null,
       "heat": null,
@@ -7875,13 +8232,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.41291",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-24",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-24T17:24:14Z",
       "adoption30d": null,
       "heat": null,
@@ -8053,13 +8410,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.38272",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-23",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-23T04:00:47Z",
       "adoption30d": null,
       "heat": null,
@@ -8231,13 +8588,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.38286",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-23",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-23T04:16:24Z",
       "adoption30d": null,
       "heat": null,
@@ -8317,13 +8674,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.38768",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-23",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-23T10:10:33Z",
       "adoption30d": null,
       "heat": null,
@@ -8404,13 +8761,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.38876",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-23",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-23T11:29:56Z",
       "adoption30d": null,
       "heat": null,
@@ -8578,7 +8935,7 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.39461",
         "source": "arxiv-comments",
         "evidenceLevel": "author-claim",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [
         {
@@ -8589,7 +8946,7 @@
             {
               "sourceType": "arxiv-comments",
               "sourceUrl": "https://arxiv.org/abs/2612.39461",
-              "observedAt": "2026-12-26T02:44:05.006273Z",
+              "observedAt": "2026-12-26T07:34:51.699456Z",
               "rawValue": "Accepted to AAAI 2027. 9 pages, 7 figures",
               "level": "author-claim"
             }
@@ -8599,7 +8956,7 @@
       "publications": [],
       "releasedAt": "2026-12-23",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-23T16:31:39Z",
       "adoption30d": null,
       "heat": null,
@@ -8867,7 +9224,7 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.38470",
         "source": "arxiv-journal-reference",
         "evidenceLevel": "strong-author-metadata",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [
@@ -8878,7 +9235,7 @@
             {
               "sourceType": "arxiv-journal-reference",
               "sourceUrl": "https://arxiv.org/abs/2612.38470",
-              "observedAt": "2026-12-26T02:44:05.006273Z",
+              "observedAt": "2026-12-26T07:34:51.699456Z",
               "rawValue": "Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV), 2027, pp. 3320-3329",
               "level": "strong-author-metadata"
             }
@@ -8887,7 +9244,7 @@
       ],
       "releasedAt": "2026-12-23",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-23T07:16:11Z",
       "adoption30d": null,
       "heat": null,
@@ -8968,13 +9325,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.38237",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-23",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-23T03:21:59Z",
       "adoption30d": null,
       "heat": null,
@@ -9417,13 +9774,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.38824",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-23",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-23T10:55:52Z",
       "adoption30d": null,
       "heat": null,
@@ -9869,13 +10226,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.39538",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-23",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-23T17:15:04Z",
       "adoption30d": null,
       "heat": null,
@@ -10045,13 +10402,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.38906",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-23",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-23T11:46:17Z",
       "adoption30d": null,
       "heat": null,
@@ -10143,13 +10500,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.38683",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-23",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-23T09:21:56Z",
       "adoption30d": null,
       "heat": null,
@@ -10330,13 +10687,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.39187",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-23",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-23T14:23:05Z",
       "adoption30d": null,
       "heat": null,
@@ -10414,13 +10771,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.39754",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-23",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-24T18:44:40Z",
       "adoption30d": null,
       "heat": null,
@@ -10500,13 +10857,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.38990",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-23",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-23T12:29:43Z",
       "adoption30d": null,
       "heat": null,
@@ -10590,7 +10947,7 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.38919",
         "source": "arxiv-journal-reference",
         "evidenceLevel": "strong-author-metadata",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [
@@ -10601,7 +10958,7 @@
             {
               "sourceType": "arxiv-journal-reference",
               "sourceUrl": "https://arxiv.org/abs/2612.38919",
-              "observedAt": "2026-12-26T02:44:05.006273Z",
+              "observedAt": "2026-12-26T07:34:51.699456Z",
               "rawValue": "Proceedings of the 11th Workshop on Financial Technology and Natural Language Processing, pp. 237-242, Budapest, Hungary, 2026",
               "level": "strong-author-metadata"
             }
@@ -10610,7 +10967,7 @@
       ],
       "releasedAt": "2026-12-23",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-23T11:49:58Z",
       "adoption30d": null,
       "heat": null,
@@ -10779,13 +11136,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.38530",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-23",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-23T08:02:56Z",
       "adoption30d": null,
       "heat": null,
@@ -10868,13 +11225,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.38857",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-23",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-23T11:16:37Z",
       "adoption30d": null,
       "heat": null,
@@ -11046,13 +11403,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.38322",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-23",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-23T04:51:26Z",
       "adoption30d": null,
       "heat": null,
@@ -11230,13 +11587,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.38339",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-23",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-23T05:03:39Z",
       "adoption30d": null,
       "heat": null,
@@ -11323,13 +11680,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.39207",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-23",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-23T14:33:02Z",
       "adoption30d": null,
       "heat": null,
@@ -11497,13 +11854,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.38342",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-23",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-23T05:06:10Z",
       "adoption30d": null,
       "heat": null,
@@ -11591,13 +11948,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.39025",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-23",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-23T12:48:38Z",
       "adoption30d": null,
       "heat": null,
@@ -11685,13 +12042,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.39352",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-23",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-23T15:31:48Z",
       "adoption30d": null,
       "heat": null,
@@ -12134,13 +12491,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.39179",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-23",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-23T14:19:59Z",
       "adoption30d": null,
       "heat": null,
@@ -12216,13 +12573,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.38467",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-23",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-23T07:14:14Z",
       "adoption30d": null,
       "heat": null,
@@ -12313,13 +12670,13 @@
         "evidenceUrl": "https://arxiv.org/abs/2612.38889",
         "source": "arxiv-metadata",
         "evidenceLevel": "unverified",
-        "verifiedAt": "2026-12-26T02:44:05.006273Z"
+        "verifiedAt": "2026-12-26T07:34:51.699456Z"
       },
       "venueAttempts": [],
       "publications": [],
       "releasedAt": "2026-12-23",
       "firstSeenAt": "2026-12-26",
-      "indexedAt": "2026-12-26T02:44:05.006273Z",
+      "indexedAt": "2026-12-26T07:34:51.699456Z",
       "sourceUpdatedAt": "2026-12-23T11:37:12Z",
       "adoption30d": null,
       "heat": null,
@@ -288720,6 +289077,11 @@
           "type": "github",
           "id": "github:dwy1027/llm-quantization-bench",
           "url": "https://github.com/dwy1027/llm-quantization-bench"
+        },
+        {
+          "type": "github",
+          "id": "github:aswin1819/ragline",
+          "url": "https://github.com/Aswin1819/ragline"
         }
       ]
     },
@@ -542079,9 +542441,9 @@
   },
   "automaticAdmission": {
     "policy": "source-evidence-v2",
-    "evaluatedAt": "2026-12-26T02:44:30.497000Z",
+    "evaluatedAt": "2026-12-26T07:35:19.234615Z",
     "publishThreshold": 0.85,
     "promoted": 28,
-    "remainingForAudit": 5920
+    "remainingForAudit": 5924
   }
 }
