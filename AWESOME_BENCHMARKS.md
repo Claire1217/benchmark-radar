@@ -364,7 +364,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Agent Skills & Self-Improvement
 
-- **RSIBench** (2026-12-24) — To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. [Paper](https://arxiv.org/abs/2612.41450) · [HF](https://huggingface.co/papers/2612.41450) · [Code](https://github.com/AgentExams/RSIBench)
+- **RSIBench** (2026-12-24) — To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. [Paper](https://arxiv.org/abs/2612.41450)
 - **VAgentX** (2026-12-22) — We introduce VAgentX, a process-aware benchmark for video-generation agents built on 150 original task specifications and on repair cases derived from 30 base films. [Paper](https://arxiv.org/abs/2612.37373) · [Code](https://github.com/YeyingLab/VAgentX-Bench)
 - **RUA-Arena** (2026-12-22) — We introduce RUA-Arena, a harness-centric benchmark for embodied recursive self-improvement that compares seven harnesses on three base models across four robots and eight indoor scenes, totaling 4,410 evaluation episod… [Paper](https://arxiv.org/abs/2612.37516) · [Code](https://github.com/xwzhang221/RUA-Arena)
 - **BoleBench** (2026-12-21) — We introduce BoleBench, a benchmark that grades foresight with hindsight. [Paper](https://arxiv.org/abs/2612.35887)
@@ -2138,8 +2138,8 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Robotics & Embodied AI
 
-- **WEDex** (2026-12-24) — We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. [Paper](https://arxiv.org/abs/2612.40532) · [HF](https://huggingface.co/papers/2612.40532) · [Code](https://github.com/worldEngineDev/WEDex-Harness)
-- **Seasoned Place** (2026-12-24) — We introduce Seasoned Place, a real-world benchmark spanning two rooms, 180 chronologically ordered sessions, and 362 object instances. [Paper](https://arxiv.org/abs/2612.41439) · [HF](https://huggingface.co/papers/2612.41439)
+- **WEDex** (2026-12-24) — We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. [Paper](https://arxiv.org/abs/2612.40532) · [Code](https://github.com/worldEngineDev/WEDex-Harness)
+- **Seasoned Place** (2026-12-24) — We introduce Seasoned Place, a real-world benchmark spanning two rooms, 180 chronologically ordered sessions, and 362 object instances. [Paper](https://arxiv.org/abs/2612.41439)
 - **AWKN-Mark** (2026-12-24) — We introduce AWKN-Mark, the first diagnostic simulation benchmark for whole-body loco-manipulation on the EngineAI T800 Pro. [Paper](https://arxiv.org/abs/2612.41209)
 - **QuickGameBench** (2026-12-23) — We introduce QuickGameBench, a benchmark of 20 short browser games (at most one minute each) where humans and AI play through the same screen and controls without pausing. [Paper](https://arxiv.org/abs/2612.40075)
 - **DexGauge** (2026-12-23) — We introduce DexGauge, a simulation benchmark for evaluating vision-tactile-language-action policies in dexterous manipulation. [Paper](https://arxiv.org/abs/2612.38303)
@@ -2491,7 +2491,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Science
 
-- **DogmaBench** (2026-12-24) — We introduce DogmaBench, an open-source benchmark of 46 long-horizon tasks built from published wet-lab experiments across DNA, RNA, protein, and cross-modal complexes, evaluated in isolated containers with offline veri… [Paper](https://arxiv.org/abs/2612.40388) · [HF](https://huggingface.co/papers/2612.40388) · [Code](https://github.com/SEEK-Bio/DogmaBench) · [Data](https://huggingface.co/datasets/SEEK-Bio/DogmaBench)
+- **DogmaBench** (2026-12-24) — We introduce DogmaBench, an open-source benchmark of 46 long-horizon tasks built from published wet-lab experiments across DNA, RNA, protein, and cross-modal complexes, evaluated in isolated containers with offline veri… [Paper](https://arxiv.org/abs/2612.40388) · [Code](https://github.com/SEEK-Bio/DogmaBench) · [Data](https://huggingface.co/datasets/SEEK-Bio/DogmaBench)
 - **AlienLab** (2026-12-22) — We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. [Paper](https://arxiv.org/abs/2612.37602)
 - **MatMicroBench** (2026-12-21) — We introduce MatMicroBench, a benchmark toward realistic agentic materials microstructural characterization, where agents operate over experimentally acquired data and complete long-horizon scientific analysis with mult… [Paper](https://arxiv.org/abs/2612.34108)
 - **MisLocus** (2026-12-17) — We introduce MisLocus, a single-cell imaging benchmark for variant-induced protein mislocalization. [Paper](https://arxiv.org/abs/2612.29218) · [HF](https://huggingface.co/papers/2612.29218) · [Code](https://github.com/carpenter-shen-lab/mislocus) · [Data](https://huggingface.co/datasets/carpenter-shen-lab/MisLocus)
