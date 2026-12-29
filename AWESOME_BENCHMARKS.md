@@ -10,7 +10,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 > This is a discovery index, not an endorsement or quality leaderboard. Ambiguous candidates are held for review, and missing resources remain unknown.
 
-**Snapshot:** 2026-12-28 · **Benchmark releases:** 3542
+**Snapshot:** 2026-12-29 · **Benchmark releases:** 3542
 
 ## Contents
 
@@ -139,10 +139,10 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Abstract Reasoning & Planning
 
-- **VegBench** (2026-12-24) — We introduce VegBench, the first geospatial benchmark to focus on how well models recover hierarchical categorization of ecosystems, from coarse groupings (i.e. [Paper](https://arxiv.org/abs/2612.40122)
+- **VegBench** (2026-12-24) — We introduce VegBench, the first geospatial benchmark to focus on how well models recover hierarchical categorization of ecosystems, from coarse groupings (i.e. [Paper](https://arxiv.org/abs/2612.40122) · [HF](https://huggingface.co/papers/2612.40122)
 - **ComplexLU** (2026-12-24) — ComplexLU provides a unified benchmark for developing more accurate and generalizable vision-language models for remote-sensing thematic mapping. [Paper](https://arxiv.org/abs/2612.40959)
 - **LiveGeneBench** (2026-12-21) — We introduce LiveGeneBench, an extensible benchmark comprising 71 tasks from experimental and clinical discoveries (2022-2026), together with a 40 GB research environment. [Paper](https://arxiv.org/abs/2612.34691) · [HF](https://huggingface.co/papers/2612.34691) · [Code](https://github.com/ShuqiLu/LiveGeneBench) · [Data](https://huggingface.co/datasets/shuqi/LiveGeneBench)
-- **FrontierAnimation** (2026-12-20) — We introduce FrontierAnimation, the first comprehensive animation generation benchmark tailored to models' empirical weaknesses, unifying 115 event- and fact-grounded 2D and 3D tasks across fourteen domains, four render… [Paper](https://arxiv.org/abs/2612.33372)
+- **FrontierAnimation** (2026-12-20) — We introduce FrontierAnimation, the first comprehensive animation generation benchmark tailored to models' empirical weaknesses, unifying 115 event- and fact-grounded 2D and 3D tasks across fourteen domains, four render… [Paper](https://arxiv.org/abs/2612.33372) · [HF](https://huggingface.co/papers/2612.33372)
 - **SafeEnvBench** (2026-12-18) — Furthermore, we construct SafeEnvBench, a new benchmark to evaluate embodied LVLMs' safety across diverse multimodal environments, with human-curated, high-quality samples. [Paper](https://arxiv.org/abs/2612.29963) · [Code](https://github.com/Daisy-Zhang/CoEnv)
 - **RiverBio** (2026-12-14) — We introduce RiverBio, a counterfactual benchmark built from 3,267 fish environmental DNA samples across 1,300 Chinese river sites, paired with Sentinel-2 imagery and river-network records. [Paper](https://arxiv.org/abs/2612.21481)
 - **vEM-Bench** (2026-12-08) — To address this gap, we introduce vEM-Bench, a benchmark with 235 tasks from 16 data sources spanning five structural categories, including neurons, mitochondria, and synapses. [Paper](https://arxiv.org/abs/2612.12808) · [HF](https://huggingface.co/papers/2612.12808) · [Code](https://github.com/fenglingbai/vEM-Bench)
@@ -410,7 +410,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 ## Agentic Coding & SWE
 
 - **DeepSWE-Pro** (2026-12-22) — We introduce DeepSWE-Pro, a long-horizon software engineering benchmark that extends DeepSWE with more demanding repository-level tasks centered on interdependent requirements. [Paper](https://arxiv.org/abs/2612.37611)
-- **GRACE-Bench** (2026-12-21) — To test whether coding agents can meet such complete game-development requirements, we introduce GRACE-Bench: 60 extension and repair tasks in existing Godot 2D projects, with 1,268 scored executable checks organized in… [Paper](https://arxiv.org/abs/2612.34164)
+- **GRACE-Bench** (2026-12-21) — To test whether coding agents can meet such complete game-development requirements, we introduce GRACE-Bench: 60 extension and repair tasks in existing Godot 2D projects, with 1,268 scored executable checks organized in… [Paper](https://arxiv.org/abs/2612.34164) · [HF](https://huggingface.co/papers/2612.34164)
 - **QFEA-Bench** (2026-12-20) — We introduce QFEA-Bench, comprising 117 real feature requests from 11 quantum repositories, with reproducible Docker environments and executable tests covering quantum semantics, classical behavior, and interface contra… [Paper](https://arxiv.org/abs/2612.33073)
 - **DeeperSWE** (2026-12-18) — Auditing 12,550 failed assertions on our benchmark shows that 89.8% reflect requirements inferable from the issue and remaining code, and we exclude the remaining false-negative tests for accurate scoring. [Paper](https://arxiv.org/abs/2612.30583)
 - **TwinEnv-Bench** (2026-12-17) — We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and single-variable shifted Linux sandboxes under identical explicit-contract prompts, w… [Paper](https://arxiv.org/abs/2612.28863) · [HF](https://huggingface.co/papers/2612.28863) · [Code](https://github.com/TraceLite-AI/TwinEnv-Bench)
@@ -1807,7 +1807,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Other benchmark tasks
 
-- **FactorLLM-Bench** (2026-12-24) — To evaluate both factor-mining knowledge and the quality of generated factors, we present FactorLLM-Benchmark, built from our data and our Alpha-Kernel backtesting engine. [Paper](https://arxiv.org/abs/2612.41077)
+- **FactorLLM-Bench** (2026-12-24) — To evaluate both factor-mining knowledge and the quality of generated factors, we present FactorLLM-Benchmark, built from our data and our Alpha-Kernel backtesting engine. [Paper](https://arxiv.org/abs/2612.41077) · [HF](https://huggingface.co/papers/2612.41077)
 - **myFineNER** (2026-12-23) — We introduce myFineNER, a fine-grained Burmese NER benchmark with parallel POS annotation, covering 18 entity types across formal news-style and spoken/colloquial Burmese. [Paper](https://arxiv.org/abs/2612.39351) · [HF](https://huggingface.co/papers/2612.39351)
 - **WebsiteBench** (2026-12-23) — We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. [Paper](https://arxiv.org/abs/2612.39766) · [HF](https://huggingface.co/papers/2612.39766) · [Code](https://github.com/TIGER-AI-Lab/WebsiteBench)
 - **TwIntent-Bench** (2026-12-23) — We introduce TwIntent-Bench, a benchmark of 2,226 multimodal requests over lists of 66.2 released tools on average. [Paper](https://arxiv.org/abs/2612.39366) · [HF](https://huggingface.co/papers/2612.39366)
@@ -2661,7 +2661,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 - **Spatial Coding First Exam** (2026-12-23) — We introduce Spatial Coding First Exam, a benchmark for evaluating the native spatial coding capabilities of vision-language models (VLMs) in metric space. [Paper](https://arxiv.org/abs/2612.39846) · [HF](https://huggingface.co/papers/2612.39846)
 - **RoboVIF** (2026-12-21) — This calls for a benchmark that systematically varies both visual instructions and execution environments. [Paper](https://arxiv.org/abs/2612.35352) · [HF](https://huggingface.co/papers/2612.35352)
-- **ObjectIP-Bench** (2026-12-21) — To systematically evaluate this, we introduce ObjectIP-Bench, a diverse benchmark of paired images capturing controlled IP transformations. [Paper](https://arxiv.org/abs/2612.35491)
+- **ObjectIP-Bench** (2026-12-21) — To systematically evaluate this, we introduce ObjectIP-Bench, a diverse benchmark of paired images capturing controlled IP transformations. [Paper](https://arxiv.org/abs/2612.35491) · [HF](https://huggingface.co/papers/2612.35491)
 - **MTS-Bench** (2026-12-20) — We introduce MTS-Bench (Mind the Space Benchmark), which evaluates this distinction through interventions whose task-supported spatial consequences are not fully narrated in the prompt. [Paper](https://arxiv.org/abs/2612.32905) · [HF](https://huggingface.co/papers/2612.32905)
 - **NetSpace-Bench** (2026-12-19) — To support these practical applications, we introduce NetSpace-Bench, an application-oriented benchmark that identifies modeling weaknesses of existing methods and guides the further direction by jointly evaluating mode… [Paper](https://arxiv.org/abs/2612.31914)
 - **WellLogBench** (2026-12-17) — We introduce WellLogBench, the first expert-reviewed benchmark for this task, built with over 1,000 hours of expert review: 1,075 validated QA pairs across six petrophysical categories and three reasoning levels, from s… [Paper](https://arxiv.org/abs/2612.29327) · [HF](https://huggingface.co/papers/2612.29327) · [Code](https://github.com/sambalshikhar/WelllLogBench) · [Data](https://huggingface.co/datasets/EnergyAI-MBZUAI/WellLogBench)
