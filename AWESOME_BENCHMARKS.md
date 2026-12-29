@@ -10,7 +10,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 > This is a discovery index, not an endorsement or quality leaderboard. Ambiguous candidates are held for review, and missing resources remain unknown.
 
-**Snapshot:** 2026-12-27 · **Benchmark releases:** 3537
+**Snapshot:** 2026-12-28 · **Benchmark releases:** 3542
 
 ## Contents
 
@@ -18,7 +18,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 - [AI-Content Detection & Forensics](#ai-content-detection--forensics) (26)
 - [Abstract Reasoning & Planning](#abstract-reasoning--planning) (74)
 - [Agent Memory & Personalization](#agent-memory--personalization) (67)
-- [Agent Security & Prompt Injection](#agent-security--prompt-injection) (75)
+- [Agent Security & Prompt Injection](#agent-security--prompt-injection) (76)
 - [Agent Skills & Self-Improvement](#agent-skills--self-improvement) (41)
 - [Agentic Coding & SWE](#agentic-coding--swe) (142)
 - [Chat, Writing & Preference](#chat,-writing--preference) (51)
@@ -29,21 +29,21 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 - [Deep Research & Search](#deep-research--search) (66)
 - [Document Understanding & OCR](#document-understanding--ocr) (57)
 - [Engineering & Hardware Design](#engineering--hardware-design) (46)
-- [Factuality & Hallucination](#factuality--hallucination) (43)
+- [Factuality & Hallucination](#factuality--hallucination) (44)
 - [Finance & Law](#finance--law) (71)
 - [Forecasting & Time Series](#forecasting--time-series) (24)
 - [Health & Medicine](#health--medicine) (139)
 - [Image & Video Generation](#image--video-generation) (117)
-- [Image & Visual Reasoning](#image--visual-reasoning) (160)
+- [Image & Visual Reasoning](#image--visual-reasoning) (161)
 - [Instruction Following](#instruction-following) (26)
 - [Knowledge & Expert QA](#knowledge--expert-qa) (34)
 - [Long Context](#long-context) (8)
-- [Math Reasoning](#math-reasoning) (38)
+- [Math Reasoning](#math-reasoning) (39)
 - [Multi-Agent & Games](#multi-agent--games) (55)
 - [Multilingual & Translation](#multilingual--translation) (41)
 - [Other benchmark tasks](#other-benchmark-tasks) (240)
 - [Professional & Enterprise Work](#professional--enterprise-work) (89)
-- [Robotics & Embodied AI](#robotics--embodied-ai) (231)
+- [Robotics & Embodied AI](#robotics--embodied-ai) (232)
 - [Safety & Alignment](#safety--alignment) (116)
 - [Science](#science) (160)
 - [Spatial & 3D Reasoning](#spatial--3d-reasoning) (103)
@@ -286,6 +286,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Agent Security & Prompt Injection
 
+- **FakeWorldEval400** (2026-12-27) — To address this evaluation challenge, we introduce FakeWorldEval400, a contract-grounded benchmark for evaluating multi-user coordination in language agents. [Paper](https://arxiv.org/abs/2612.43175)
 - **Agent Money Benchmark** (2026-11-02) — Evaluates AI agents operating with real money across financial research and adversarial marketplace tasks, measuring wasted spend, task success, money errors, scam rates, and answer quality. [Data](https://huggingface.co/datasets/BlockRunAI/agent-money-bench)
 - **MemHarmBench** (2026-11-01) — Evaluates cross-session prompt injection in memory-persistent AI agents using 288 executable cases across 12 objectives and 3 victim classes. [Paper](https://arxiv.org/abs/2611.01700) · [Code](https://github.com/Kirito14IT/MemHarmBench)
 - **AgentDecept** (2026-10-29) — Evaluates deceptive behavior in tool-using LLM agents under pressure using 477 pressure variants derived from 257 source tasks, with full-trajectory scoring based on user-facing claims versus executed outcomes. [Paper](https://arxiv.org/abs/2610.39377)
@@ -1011,6 +1012,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Factuality & Hallucination
 
+- **Seen2Known** (2026-12-26) — To this end, we introduce Seen2Known, a knowledge-grounded video captioning benchmark of 671 knowledge-intensive videos across nine domains that tests whether captions identify and explain what is seen. [Paper](https://arxiv.org/abs/2612.42496) · [Code](https://github.com/yizzz927/Seen2known)
 - **WorldAtlas** (2026-12-17) — We present WorldAtlas, a unified benchmark with 5,000 core image-conditioned world specifications, 960 duration-specific memory inputs, and 4,961 evaluator-side reference videos. [Paper](https://arxiv.org/abs/2612.29238) · [HF](https://huggingface.co/papers/2612.29238) · [Code](https://github.com/OpenEnvision/WorldAtlas)
 - **IMDisBench** (2026-12-17) — To study this threat, we introduce IMDisBench, a benchmark of 10,000 human-centric news pairs for misleadingness detection and harmful intent attribution, half transformed by a coordinated pipeline that injects one of f… [Paper](https://arxiv.org/abs/2612.28186)
 - **Beyond Recall** (2026-12-11) — We introduce Beyond Recall, a fine-grained benchmark for long-term agent memory containing 1,865 unique images, 85 multi-page PDF documents, and 314 videos. [Paper](https://arxiv.org/abs/2612.18117)
@@ -1420,6 +1422,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Image & Visual Reasoning
 
+- **Rank-Bench** (2026-12-27) — We introduce Rank-Bench, a benchmark that recasts reward-model evaluation as tie-aware ranking over candidate sets, comprising 902 rankings over 6,236 images across 11 diagnostic dimensions. [Paper](https://arxiv.org/abs/2612.43233)
 - **InpaintTrace** (2026-12-24) — We introduce InpaintTrace, a benchmark of 24,000 object-level manipulations produced by six inpainting and image-editing models. [Paper](https://arxiv.org/abs/2612.40548) · [Code](https://github.com/MI-BioLab/InpaintTrace)
 - **UAV-MapVQA** (2026-12-23) — We introduce UAV-MapVQA, the first benchmark for cross-view instance-level grounding and geospatial reasoning between UAV images and vector maps. [Paper](https://arxiv.org/abs/2612.38404) · [HF](https://huggingface.co/papers/2612.38404)
 - **VS-Code Bench** (2026-12-21) — To study how well coding agents turn reasoning into visual outputs through code, we introduce ViSual-Code Bench (VS-Code Bench), extending multimodal evaluation beyond visual understanding to visual production and pixel… [Paper](https://arxiv.org/abs/2612.34255) · [HF](https://huggingface.co/papers/2612.34255) · [Code](https://github.com/Zed-deZ/VS-Code-Bench) · [Data](https://huggingface.co/datasets/galaxyKr/VS-Code-Bench)
@@ -1660,6 +1663,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Math Reasoning
 
+- **VMathCube** (2026-12-27) — We introduce VMathCube, a curriculum-grounded benchmark of 2,400 authentic Vietnamese mathematics problems spanning Grades 9--12, 10 domains, 38 subdomains, and three cognitive-demand levels across 28 curriculum-valid G… [Paper](https://arxiv.org/abs/2612.43147)
 - **MIRA-MINT** (2026-12-17) — This paper presents MIRA-MINT, an open benchmark of 280 reviewed items for mathematics, physics, chemistry and biology in grades 7 to 10. [Paper](https://arxiv.org/abs/2612.29149) · [HF](https://huggingface.co/papers/2612.29149) · [Code](https://github.com/stefanpietrusky/mira-mint) · [Data](https://huggingface.co/datasets/pietrusky/mira-mint)
 - **LeanNTBench** (2026-12-10) — We introduce \bench{}, a Lean~4 benchmark of 474 source-attributed problems with 707 public proof obligations from 12 textbooks and monographs. [Paper](https://arxiv.org/abs/2612.16713)
 - **MathClarify** (2026-12-07) — In this work, we reframe the task under a proactive clarification paradigm and introduce MathClarify, a benchmark of 2,421 authentic high-school math problems paired with an interactive evaluation framework that scores… [Paper](https://arxiv.org/abs/2612.10588)
@@ -2138,6 +2142,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Robotics & Embodied AI
 
+- **LIBERO-Lens** (2026-12-26) — We introduce LIBERO-Lens, a benchmark that adds seeded, lens-attached contamination to LIBERO while keeping its tasks, initial states, dynamics, and official success criterion. [Paper](https://arxiv.org/abs/2612.42555)
 - **WEDex** (2026-12-24) — We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. [Paper](https://arxiv.org/abs/2612.40532) · [HF](https://huggingface.co/papers/2612.40532) · [Code](https://github.com/worldEngineDev/WEDex-Harness)
 - **Seasoned Place** (2026-12-24) — We introduce Seasoned Place, a real-world benchmark spanning two rooms, 180 chronologically ordered sessions, and 362 object instances. [Paper](https://arxiv.org/abs/2612.41439) · [HF](https://huggingface.co/papers/2612.41439)
 - **AWKN-Mark** (2026-12-24) — We introduce AWKN-Mark, the first diagnostic simulation benchmark for whole-body loco-manipulation on the EngineAI T800 Pro. [Paper](https://arxiv.org/abs/2612.41209)
