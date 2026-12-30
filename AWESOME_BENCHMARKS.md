@@ -10,7 +10,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 > This is a discovery index, not an endorsement or quality leaderboard. Ambiguous candidates are held for review, and missing resources remain unknown.
 
-**Snapshot:** 2026-12-30 · **Benchmark releases:** 3570
+**Snapshot:** 2026-12-29 · **Benchmark releases:** 3574
 
 ## Contents
 
@@ -20,7 +20,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 - [Agent Memory & Personalization](#agent-memory--personalization) (67)
 - [Agent Security & Prompt Injection](#agent-security--prompt-injection) (76)
 - [Agent Skills & Self-Improvement](#agent-skills--self-improvement) (42)
-- [Agentic Coding & SWE](#agentic-coding--swe) (144)
+- [Agentic Coding & SWE](#agentic-coding--swe) (145)
 - [Chat, Writing & Preference](#chat,-writing--preference) (52)
 - [Code Generation](#code-generation) (96)
 - [Composite Indexes](#composite-indexes) (2)
@@ -39,14 +39,14 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 - [Knowledge & Expert QA](#knowledge--expert-qa) (34)
 - [Long Context](#long-context) (8)
 - [Math Reasoning](#math-reasoning) (39)
-- [Multi-Agent & Games](#multi-agent--games) (55)
+- [Multi-Agent & Games](#multi-agent--games) (56)
 - [Multilingual & Translation](#multilingual--translation) (41)
-- [Other benchmark tasks](#other-benchmark-tasks) (250)
+- [Other benchmark tasks](#other-benchmark-tasks) (251)
 - [Professional & Enterprise Work](#professional--enterprise-work) (89)
 - [Robotics & Embodied AI](#robotics--embodied-ai) (235)
 - [Safety & Alignment](#safety--alignment) (116)
 - [Science](#science) (161)
-- [Spatial & 3D Reasoning](#spatial--3d-reasoning) (105)
+- [Spatial & 3D Reasoning](#spatial--3d-reasoning) (106)
 - [Speech & Audio](#speech--audio) (72)
 - [Tool Use & Function Calling](#tool-use--function-calling) (79)
 - [Video Understanding](#video-understanding) (111)
@@ -411,6 +411,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Agentic Coding & SWE
 
+- **TUIBench** (2026-12-29) — To bridge this gap, we present TUIBench, a reproducible benchmark for understanding and evaluating real-world TUI issue resolution. [Paper](https://arxiv.org/abs/2612.46986)
 - **webProgramBench** (2026-12-28) — To address these limitations, we introduce webProgramBench, the first execution-based benchmark for evaluating whether LLMs can reconstruct real-world live applications from scratch through black-box interaction. [Paper](https://arxiv.org/abs/2612.44359) · [Code](https://github.com/NJUNLP/webProgramBench)
 - **BlenderWorks** (2026-12-27) — We introduce BlenderWorks, a benchmark grounded in real engineering practice for end-to-end 3D work in Blender. [Paper](https://arxiv.org/abs/2612.43824) · [Code](https://github.com/nopnor/BlenderWorks) · [Data](https://huggingface.co/datasets/rentianfei122/BlenderWorks)
 - **DeepSWE-Pro** (2026-12-22) — We introduce DeepSWE-Pro, a long-horizon software engineering benchmark that extends DeepSWE with more demanding repository-level tasks centered on interdependent requirements. [Paper](https://arxiv.org/abs/2612.37611)
@@ -1715,6 +1716,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Multi-Agent & Games
 
+- **MAS-World** (2026-12-29) — To address this gap, we propose MAS-World, a long-horizon benchmark for collaborative construction in a shared Minecraft world. [Paper](https://arxiv.org/abs/2612.46738)
 - **vFedBench** (2026-12-22) — We introduce vFedBench, a federated, auditable image-to-video benchmark, in which independent institutions generate private test items from a shared seeded prompt template, collect blind pairwise votes alongside an eigh… [Paper](https://arxiv.org/abs/2612.37224)
 - **ShiftBench** (2026-12-20) — We introduce ShiftBench, a diagnostic benchmark that isolates these two dimensions on a shared recurrent Q-learning backbone. [Paper](https://arxiv.org/abs/2612.33029)
 - **Cooperation Bench** (2026-12-09) — We introduce Cooperation Bench, a benchmark that grades these three things in tasks where an employee is away and leaves one request behind. [Paper](https://arxiv.org/abs/2612.15271) · [HF](https://huggingface.co/papers/2612.15271) · [Data](https://huggingface.co/datasets/ScaleAI/cooperation-bench)
@@ -1817,6 +1819,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Other benchmark tasks
 
+- **RealCodeBench** (2026-12-29) — We introduce RealCodeBench, an interactive benchmark of 100 multi-turn scenarios reconstructed from recorded contributor-agent sessions. [Paper](https://arxiv.org/abs/2612.46964)
 - **OpenGradeBench** (2026-12-29) — We introduce OpenGradeBench, a reference-free benchmark for grading handwritten Chinese K-12 responses from images. [Paper](https://arxiv.org/abs/2612.46110)
 - **RespExBench** (2026-12-28) — We introduce RespExBench (Response Experience Benchmark), a benchmark for response experience grounded in Chinese-language online interactions across presentation, content organization, interaction strategy, and affecti… [Paper](https://arxiv.org/abs/2612.44511)
 - **RGBT-ZeroShot-Bench** (2026-12-28) — To characterize these capabilities and their limits, we present RGBT-ZeroShot-Bench, a large-scale evaluation of 76 vision-language models, spanning general-purpose MLLMs and specialized grounding models, on RefFLIR, Re… [Paper](https://arxiv.org/abs/2612.45206)
@@ -2683,6 +2686,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Spatial & 3D Reasoning
 
+- **MiDA-Bench** (2026-12-29) — We introduce MiDA-Bench, a benchmark covering six assessment types, 1,359 training scenes, and 500 evaluation scenes. [Paper](https://arxiv.org/abs/2612.46636)
 - **CRAFT-4D** (2026-12-29) — To expose and address these issues, we propose CRAFT-4D, an evolution-aware benchmark that deliberately tests temporal chirality, phase-order sensitivity, subtle local geometry, and evolving human-object relationships. [Paper](https://arxiv.org/abs/2612.45961)
 - **LeGend-Bench** (2026-12-28) — We introduce LeGend-Bench to close this evaluation gap through complete organ-scoped lesion discovery and joint assessment of judgments and their spatial evidence. [Paper](https://arxiv.org/abs/2612.44471)
 - **Spatial Coding First Exam** (2026-12-23) — We introduce Spatial Coding First Exam, a benchmark for evaluating the native spatial coding capabilities of vision-language models (VLMs) in metric space. [Paper](https://arxiv.org/abs/2612.39846) · [HF](https://huggingface.co/papers/2612.39846)
