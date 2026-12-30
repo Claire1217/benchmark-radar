@@ -10,7 +10,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 > This is a discovery index, not an endorsement or quality leaderboard. Ambiguous candidates are held for review, and missing resources remain unknown.
 
-**Snapshot:** 2026-12-29 · **Benchmark releases:** 3574
+**Snapshot:** 2026-12-30 · **Benchmark releases:** 3574
 
 ## Contents
 
@@ -2795,7 +2795,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Speech & Audio
 
-- **VisualFD-Bench** (2026-12-29) — To evaluate this capability, we introduce VisualFD-Bench, a benchmark for visually grounded full-duplex interaction, and fine-tune MiniCPM-o 4.5 on VisualFD-27k. [Paper](https://arxiv.org/abs/2612.46430) · [Code](https://github.com/SLAI-AITP-Team/VisualFD-27K) · [Data](https://huggingface.co/datasets/HIT-TMG/VisualFD-27k)
+- **VisualFD-Bench** (2026-12-29) — To evaluate this capability, we introduce VisualFD-Bench, a benchmark for visually grounded full-duplex interaction, and fine-tune MiniCPM-o 4.5 on VisualFD-27k. [Paper](https://arxiv.org/abs/2612.46430) · [HF](https://huggingface.co/papers/2612.46430) · [Code](https://github.com/SLAI-AITP-Team/VisualFD-27K) · [Data](https://huggingface.co/datasets/HIT-TMG/VisualFD-27k)
 - **RagSQA-Bench** (2026-12-29) — We introduce RagSQA-Bench for live web-rollout evaluation with 1,189 held-out samples spanning Direct Answer, Single Retrieval and Multiple Retrieval questions. [Paper](https://arxiv.org/abs/2612.46021)
 - **NextDuplex** (2026-12-23) — We present NextDuplex, a three-tier benchmark for Chinese contact-center voice agents. [Paper](https://arxiv.org/abs/2612.39541) · [HF](https://huggingface.co/papers/2612.39541) · [Code](https://github.com/zhivita/NextDuplex) · [Data](https://huggingface.co/datasets/ZhiVita/NextDuplex)
 - **DuplexCUA-Bench** (2026-12-19) — We introduce DuplexCUA-Bench, a bilingual benchmark for evaluating full-duplex voice agents across 15 Web and 14 native macOS applications. [Paper](https://arxiv.org/abs/2612.32416)
