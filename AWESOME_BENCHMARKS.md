@@ -10,7 +10,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 > This is a discovery index, not an endorsement or quality leaderboard. Ambiguous candidates are held for review, and missing resources remain unknown.
 
-**Snapshot:** 2026-12-30 · **Benchmark releases:** 3588
+**Snapshot:** 2026-12-31 · **Benchmark releases:** 3588
 
 ## Contents
 
@@ -1437,7 +1437,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 ## Image & Visual Reasoning
 
 - **InfoContext-Bench** (2026-12-30) — We introduce InfoContext-Bench, a human-annotated benchmark spanning the three tasks. [Paper](https://arxiv.org/abs/2612.48212)
-- **FidOpt** (2026-12-30) — We present FidOpt, an AI agent-enabled dynamic benchmark built to be that exchange for biomedical image analysis. [Paper](https://arxiv.org/abs/2612.48856) · [Code](https://github.com/fideus-labs/fidopt)
+- **FidOpt** (2026-12-30) — We present FidOpt, an AI agent-enabled dynamic benchmark built to be that exchange for biomedical image analysis. [Paper](https://arxiv.org/abs/2612.48856) · [HF](https://huggingface.co/papers/2612.48856) · [Code](https://github.com/fideus-labs/fidopt)
 - **ArtEmotion-28** (2026-12-30) — In this work, we introduce ArtEmotion-28, a benchmark that tests this assumption with emotional responses to the same paintings from native speakers of 28 languages, most of them African and Asian. [Paper](https://arxiv.org/abs/2612.48866)
 - **Rank-Bench** (2026-12-27) — We introduce Rank-Bench, a benchmark that recasts reward-model evaluation as tie-aware ranking over candidate sets, comprising 902 rankings over 6,236 images across 11 diagnostic dimensions. [Paper](https://arxiv.org/abs/2612.43233)
 - **InpaintTrace** (2026-12-24) — We introduce InpaintTrace, a benchmark of 24,000 object-level manipulations produced by six inpainting and image-editing models. [Paper](https://arxiv.org/abs/2612.40548) · [Code](https://github.com/MI-BioLab/InpaintTrace)
@@ -1632,7 +1632,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Knowledge & Expert QA
 
-- **VisuoSelf** (2026-12-30) — We present VisuoSelf, a controlled benchmark of embodied self-recognition through visuomotor contingencies: given a motor-command stream, models either select the controlled arm from two candidates or judge whether a si… [Paper](https://arxiv.org/abs/2612.48206) · [Code](https://github.com/ImagineerFeng/VisuoSelf) · [Data](https://huggingface.co/datasets/ImagineerFeng/VisuoSelf)
+- **VisuoSelf** (2026-12-30) — We present VisuoSelf, a controlled benchmark of embodied self-recognition through visuomotor contingencies: given a motor-command stream, models either select the controlled arm from two candidates or judge whether a si… [Paper](https://arxiv.org/abs/2612.48206) · [HF](https://huggingface.co/papers/2612.48206) · [Code](https://github.com/ImagineerFeng/VisuoSelf) · [Data](https://huggingface.co/datasets/ImagineerFeng/VisuoSelf)
 - **TailNLG** (2026-12-24) — We introduce TailNLG, a new multilingual benchmark in English, Italian, and Spanish, built from Wikidata and covering entities with varying levels of popularity. [Paper](https://arxiv.org/abs/2612.40836)
 - **Raster-200k** (2026-12-23) — We introduce Raster-200k, a Chinese-English visually-rendered question-answering benchmark comprising 206,889 question records across six capabilities, for paired evaluation across languages, domains, and page layouts. [Paper](https://arxiv.org/abs/2612.38821) · [HF](https://huggingface.co/papers/2612.38821) · [Code](https://github.com/HonokaLLY/MP-OPD) · [Data](https://huggingface.co/datasets/CNhow/Raster-200k)
 - **SonoArena** (2026-12-18) — Building on this formulation, we introduce SonoArena, an interactive benchmark in which ultrasound agents sequentially acquire diagnostic evidence and decide what to report. [Paper](https://arxiv.org/abs/2612.30897) · [Code](https://github.com/ale256/SonoArena)
@@ -2174,7 +2174,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Robotics & Embodied AI
 
-- **TOWER** (2026-12-30) — We introduce TOWER, a physically grounded benchmark for contact-rich, long-horizon bimanual manipulation, in which actions alter object contacts, structural stability, and the feasibility of subsequent interactions. [Paper](https://arxiv.org/abs/2612.47800)
+- **TOWER** (2026-12-30) — We introduce TOWER, a physically grounded benchmark for contact-rich, long-horizon bimanual manipulation, in which actions alter object contacts, structural stability, and the feasibility of subsequent interactions. [Paper](https://arxiv.org/abs/2612.47800) · [HF](https://huggingface.co/papers/2612.47800) · [Code](https://github.com/tower-benchmark/TOWER)
 - **RoboMurphy** (2026-12-30) — We introduce RoboMurphy, a benchmark measuring whether RUAs can detect such failures, infer their physical cause, and recover through pure continuous control. [Paper](https://arxiv.org/abs/2612.47970)
 - **RobotEQ 4.0** (2026-12-29) — To address this limitation, we introduce RobotEQ 4.0, a benchmark for evaluating whether multimodal models appropriately respond to decision-relevant counterfactual changes across diverse embodied scenarios by examining… [Paper](https://arxiv.org/abs/2612.45889)
 - **EMBSOCIALBENCH** (2026-12-29) — We present EMBSOCIALBENCH, a benchmark that tests whether an embodied agent, given only a household task, responds appropriately to the people around it. [Paper](https://arxiv.org/abs/2612.46056)
