@@ -26,20 +26,10 @@
 ## Hot this month
 
 <!-- GENERATED_OVERVIEW_START -->
-<sub>Updated 2026-12-31 · benchmarks first released in December 2026</sub>
+<sub>Updated 2027-01-01 · benchmarks first released in January 2027</sub>
 
 | # | Benchmark | Field | Public signals |
 |---:|---|---|---|
-| 1 | **WebsiteBench**<br><sub>[Paper](https://arxiv.org/abs/2612.39766) · [Code](https://github.com/TIGER-AI-Lab/WebsiteBench)</sub> | Other benchmark tasks | 245 HF votes · 1,260 GitHub stars |
-| 2 | **3AGameFactory-GameBench**<br><sub>[Paper](https://arxiv.org/abs/2612.01413) · [Code](https://github.com/OpenDCAI/GameFactory-3A)</sub> | Multi-Agent & Games | 62 HF votes · 2,002 GitHub stars |
-| 3 | **EmbodiVerse**<br><sub>[Paper](https://arxiv.org/abs/2612.04362) · [Code](https://github.com/MirroS-Lab/EmbodiVerse)</sub> | Document Understanding & OCR | 83 HF votes · 655 GitHub stars |
-| 4 | **RSI-Exam 1.0**<br><sub>[Paper](https://arxiv.org/abs/2612.12838) · [Code](https://github.com/aiming-lab/RSI-Exam)</sub> | Knowledge & Expert QA | 93 HF votes · 293 GitHub stars |
-| 5 | **CyberPlayground**<br><sub>[Paper](https://arxiv.org/abs/2612.18102) · [Code](https://github.com/cyberplayground-bench/cyberplayground)</sub> | Cybersecurity & CTF | 147 HF votes · 167 GitHub stars |
-| 6 | **PrevisWorld**<br><sub>[Paper](https://arxiv.org/abs/2612.02018) · [Code](https://github.com/PrevisWorld/PrevisWorld)</sub> | Instruction Following | 45 HF votes · 273 GitHub stars |
-| 7 | **RSIBench**<br><sub>[Paper](https://arxiv.org/abs/2612.41450) · [Code](https://github.com/AgentExams/RSIBench)</sub> | Agent Skills & Self-Improvement | 204 HF votes · 133 GitHub stars |
-| 8 | **WorldAtlas**<br><sub>[Paper](https://arxiv.org/abs/2612.29238) · [Code](https://github.com/OpenEnvision/WorldAtlas)</sub> | Factuality & Hallucination | 63 HF votes · 183 GitHub stars |
-| 9 | **LiveGeneBench**<br><sub>[Paper](https://arxiv.org/abs/2612.34691) · [Code](https://github.com/ShuqiLu/LiveGeneBench)</sub> | Abstract Reasoning & Planning | 33 HF votes · 25 GitHub stars · 11,682 dataset downloads |
-| 10 | **AutoCV-Bench**<br><sub>[Paper](https://arxiv.org/abs/2612.29408) · [Code](https://github.com/mbzuai-oryx/autocv-bench)</sub> | Other benchmark tasks | 53 HF votes · 55 GitHub stars |
 
 ### Explore the library
 
