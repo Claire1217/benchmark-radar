@@ -26,7 +26,7 @@
 ## Hot this month
 
 <!-- GENERATED_OVERVIEW_START -->
-<sub>Updated 2027-01-02 · benchmarks first released in January 2027</sub>
+<sub>Updated 2027-01-01 · benchmarks first released in January 2027</sub>
 
 | # | Benchmark | Field | Public signals |
 |---:|---|---|---|

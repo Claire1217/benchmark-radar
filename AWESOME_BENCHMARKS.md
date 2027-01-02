@@ -10,7 +10,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 > This is a discovery index, not an endorsement or quality leaderboard. Ambiguous candidates are held for review, and missing resources remain unknown.
 
-**Snapshot:** 2027-01-02 · **Benchmark releases:** 3605
+**Snapshot:** 2027-01-01 · **Benchmark releases:** 3605
 
 ## Contents
 
@@ -416,7 +416,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 - **WebDevHorizon** (2026-12-31) — In this paper, we introduce WebDevHorizon, a benchmark for long-horizon, full-stack Web feature delivery. [Paper](https://arxiv.org/abs/2612.50184)
 - **SWE-Unship** (2026-12-31) — We introduce SWE-Unship, a benchmark of 160 tasks across 11 programming languages. [Paper](https://arxiv.org/abs/2612.50871)
 - **SWE-Steer** (2026-12-31) — We propose SWE-Steer, a benchmark of 164 tasks derived from 82 authentic solving failures of GPT-6.1 Sol across four long-horizon benchmarks (E2E-SWE, SWEeper-Bench, SWE-Refactor-Bench, and DeepSWE). [Paper](https://arxiv.org/abs/2612.50907)
-- **MontageBench** (2026-12-30) — We introduce and release MontageBench, a benchmark of 57 closed-source web, SaaS, and desktop applications with 25 to 379 recordings each. [Paper](https://arxiv.org/abs/2612.49163) · [HF](https://huggingface.co/papers/2612.49163) · [Code](https://github.com/Zeo-Xu/MontageBench)
+- **MontageBench** (2026-12-30) — We introduce and release MontageBench, a benchmark of 57 closed-source web, SaaS, and desktop applications with 25 to 379 recordings each. [Paper](https://arxiv.org/abs/2612.49163) · [Code](https://github.com/Zeo-Xu/MontageBench)
 - **TUIBench** (2026-12-29) — To bridge this gap, we present TUIBench, a reproducible benchmark for understanding and evaluating real-world TUI issue resolution. [Paper](https://arxiv.org/abs/2612.46986)
 - **webProgramBench** (2026-12-28) — To address these limitations, we introduce webProgramBench, the first execution-based benchmark for evaluating whether LLMs can reconstruct real-world live applications from scratch through black-box interaction. [Paper](https://arxiv.org/abs/2612.44359) · [HF](https://huggingface.co/papers/2612.44359) · [Code](https://github.com/NJUNLP/webProgramBench)
 - **BlenderWorks** (2026-12-27) — We introduce BlenderWorks, a benchmark grounded in real engineering practice for end-to-end 3D work in Blender. [Paper](https://arxiv.org/abs/2612.43824) · [HF](https://huggingface.co/papers/2612.43824) · [Code](https://github.com/nopnor/BlenderWorks) · [Data](https://huggingface.co/datasets/rentianfei122/BlenderWorks)
@@ -1445,7 +1445,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 ## Image & Visual Reasoning
 
 - **InfoContext-Bench** (2026-12-30) — We introduce InfoContext-Bench, a human-annotated benchmark spanning the three tasks. [Paper](https://arxiv.org/abs/2612.48212)
-- **FidOpt** (2026-12-30) — We present FidOpt, an AI agent-enabled dynamic benchmark built to be that exchange for biomedical image analysis. [Paper](https://arxiv.org/abs/2612.48856) · [HF](https://huggingface.co/papers/2612.48856) · [Code](https://github.com/fideus-labs/fidopt)
+- **FidOpt** (2026-12-30) — We present FidOpt, an AI agent-enabled dynamic benchmark built to be that exchange for biomedical image analysis. [Paper](https://arxiv.org/abs/2612.48856) · [Code](https://github.com/fideus-labs/fidopt)
 - **DrstiBench** (2026-12-30) — We introduce DrstiBench, a diagnostic benchmark built from 469 redistributable Creative Commons images of dense, culturally rich crowd scenes, each containing at least 6 individually localizable, attribute-varied instan… [Paper](https://arxiv.org/abs/2612.49252) · [Code](https://github.com/NoviceCoderInfinity/DrstiBench) · [Data](https://huggingface.co/datasets/Anupam_Rawat-IITB/DrstiBench)
 - **AuthActBench** (2026-12-30) — We propose AuthActBench, a diagnostic benchmark measuring whether a vision-language model agent weighs its visual uncertainty against its delegation. [Paper](https://arxiv.org/abs/2612.49213)
 - **ArtEmotion-28** (2026-12-30) — In this work, we introduce ArtEmotion-28, a benchmark that tests this assumption with emotional responses to the same paintings from native speakers of 28 languages, most of them African and Asian. [Paper](https://arxiv.org/abs/2612.48866)
@@ -1644,7 +1644,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 ## Knowledge & Expert QA
 
 - **CellExam** (2026-12-31) — Here we present CellExam, a benchmark of 6,803 questions in five tasks from 18 public human and mouse datasets, and we evaluate ten LLMs, two single-cell foundation models, and two linear models. [Paper](https://arxiv.org/abs/2612.49864) · [Code](https://github.com/Zehong-Wang/CellExam)
-- **VisuoSelf** (2026-12-30) — We present VisuoSelf, a controlled benchmark of embodied self-recognition through visuomotor contingencies: given a motor-command stream, models either select the controlled arm from two candidates or judge whether a si… [Paper](https://arxiv.org/abs/2612.48206) · [HF](https://huggingface.co/papers/2612.48206) · [Code](https://github.com/ImagineerFeng/VisuoSelf) · [Data](https://huggingface.co/datasets/ImagineerFeng/VisuoSelf)
+- **VisuoSelf** (2026-12-30) — We present VisuoSelf, a controlled benchmark of embodied self-recognition through visuomotor contingencies: given a motor-command stream, models either select the controlled arm from two candidates or judge whether a si… [Paper](https://arxiv.org/abs/2612.48206) · [Code](https://github.com/ImagineerFeng/VisuoSelf) · [Data](https://huggingface.co/datasets/ImagineerFeng/VisuoSelf)
 - **TailNLG** (2026-12-24) — We introduce TailNLG, a new multilingual benchmark in English, Italian, and Spanish, built from Wikidata and covering entities with varying levels of popularity. [Paper](https://arxiv.org/abs/2612.40836)
 - **Raster-200k** (2026-12-23) — We introduce Raster-200k, a Chinese-English visually-rendered question-answering benchmark comprising 206,889 question records across six capabilities, for paired evaluation across languages, domains, and page layouts. [Paper](https://arxiv.org/abs/2612.38821) · [HF](https://huggingface.co/papers/2612.38821) · [Code](https://github.com/HonokaLLY/MP-OPD) · [Data](https://huggingface.co/datasets/CNhow/Raster-200k)
 - **SonoArena** (2026-12-18) — Building on this formulation, we introduce SonoArena, an interactive benchmark in which ultrasound agents sequentially acquire diagnostic evidence and decide what to report. [Paper](https://arxiv.org/abs/2612.30897) · [Code](https://github.com/ale256/SonoArena)
@@ -2189,7 +2189,7 @@ A daily-updated discovery index grouped by the same categories as Radar, Library
 
 ## Robotics & Embodied AI
 
-- **TOWER** (2026-12-30) — We introduce TOWER, a physically grounded benchmark for contact-rich, long-horizon bimanual manipulation, in which actions alter object contacts, structural stability, and the feasibility of subsequent interactions. [Paper](https://arxiv.org/abs/2612.47800) · [HF](https://huggingface.co/papers/2612.47800) · [Code](https://github.com/tower-benchmark/TOWER)
+- **TOWER** (2026-12-30) — We introduce TOWER, a physically grounded benchmark for contact-rich, long-horizon bimanual manipulation, in which actions alter object contacts, structural stability, and the feasibility of subsequent interactions. [Paper](https://arxiv.org/abs/2612.47800)
 - **RoboMurphy** (2026-12-30) — We introduce RoboMurphy, a benchmark measuring whether RUAs can detect such failures, infer their physical cause, and recover through pure continuous control. [Paper](https://arxiv.org/abs/2612.47970)
 - **RobotEQ 4.0** (2026-12-29) — To address this limitation, we introduce RobotEQ 4.0, a benchmark for evaluating whether multimodal models appropriately respond to decision-relevant counterfactual changes across diverse embodied scenarios by examining… [Paper](https://arxiv.org/abs/2612.45889)
 - **EMBSOCIALBENCH** (2026-12-29) — We present EMBSOCIALBENCH, a benchmark that tests whether an embodied agent, given only a household task, responds appropriately to the people around it. [Paper](https://arxiv.org/abs/2612.46056)
